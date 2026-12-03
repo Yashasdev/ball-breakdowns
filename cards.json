@@ -2257,5 +2257,412 @@
    "https://www.basketball-reference.com/boxscores/201501230GSW.html",
    "https://www.nba.com/warriors/news-blogs/tdiwh-klay37"
   ]
+ },
+ {
+  "id": "cap-09",
+  "format": "cap",
+  "sport": "mlb",
+  "who": "a Cubs fan",
+  "send": "Send this to a Cubs fan who says he watched every pitch in 2016.",
+  "reason": "tease",
+  "hook": "The Cubs finally won it all in 2016. One of these four never played for them.",
+  "group": "The 2016 champion Cubs",
+  "names": [
+   {
+    "name": "Matt Szczur",
+    "line": "OF · 2016 Cubs"
+   },
+   {
+    "name": "Miguel Montero",
+    "line": "C · 2016 Cubs"
+   },
+   {
+    "name": "Ryan Vossberg",
+    "line": "P · 2016 Cubs"
+   },
+   {
+    "name": "Mike Montgomery",
+    "line": "P · 2016 Cubs"
+   }
+  ],
+  "fake": 2,
+  "proof": "Mike Montgomery got the final out of the 2016 World Series.",
+  "ask": "Which one did you pick? Be honest.",
+  "sources": [
+   "https://www.baseball-reference.com/teams/CHC/2016.shtml",
+   "https://www.baseball-reference.com/boxes/CLE/CLE201611020.shtml",
+   "https://www.baseball-reference.com/postseason/2016_WS.shtml"
+  ]
+ },
+ {
+  "id": "cap-10",
+  "format": "cap",
+  "sport": "cfb",
+  "who": "the college football fan in the group chat",
+  "send": "Send this to the college football fan in the group chat.",
+  "reason": "tease",
+  "hook": "Three of these quarterbacks won the Heisman. One never existed.",
+  "group": "Heisman-winning quarterbacks",
+  "names": [
+   {
+    "name": "Cody Ashcombe",
+    "line": "QB · Arizona · 1995"
+   },
+   {
+    "name": "Gino Torretta",
+    "line": "QB · Miami · 1992"
+   },
+   {
+    "name": "Eric Crouch",
+    "line": "QB · Nebraska · 2001"
+   },
+   {
+    "name": "Jason White",
+    "line": "QB · Oklahoma · 2003"
+   }
+  ],
+  "fake": 0,
+  "proof": "Gino Torretta won the 1992 Heisman as Miami's quarterback.",
+  "ask": "Which one did you pick? Be honest.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Heisman_Trophy_winners",
+   "https://www.ncaa.com/news/football/article/2024-12-14/heisman-trophy-winners-and-runners-each-year-1935"
+  ]
+ },
+ {
+  "id": "cap-11",
+  "format": "cap",
+  "sport": "nfl",
+  "who": "a Bears fan",
+  "send": "Send this to a Bears fan. He's sat through all of them.",
+  "reason": "tease",
+  "hook": "The Bears have started a lot of quarterbacks. One of these four is made up.",
+  "group": "Bears starting QBs",
+  "names": [
+   {
+    "name": "Craig Krenzel",
+    "line": "Started at QB · 2004"
+   },
+   {
+    "name": "Henry Burris",
+    "line": "Started at QB · 2002"
+   },
+   {
+    "name": "Jonathan Quinn",
+    "line": "Started at QB · 2004"
+   },
+   {
+    "name": "Kyle Tolland",
+    "line": "Started at QB · 2003"
+   }
+  ],
+  "fake": 3,
+  "proof": "Craig Krenzel started 5 games for the 2004 Bears.",
+  "ask": "Which one did you pick? Be honest.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Chicago_Bears_starting_quarterbacks",
+   "https://www.espn.com/nfl/boxscore/_/gameId/241024027",
+   "https://www.espn.com/nfl/boxscore/_/gameId/221229003",
+   "https://www.pro-football-reference.com/teams/chi/2004.htm"
+  ]
+ },
+ {
+  "id": "cap-12",
+  "format": "cap",
+  "sport": "nba",
+  "who": "a Pistons fan",
+  "send": "Send this to a Pistons fan. Ask who came off the bench in 2004.",
+  "reason": "tease",
+  "hook": "Everyone knows the 2004 Pistons starters. One of these bench guys never existed.",
+  "group": "2004 Pistons: the title bench",
+  "names": [
+   {
+    "name": "Lindsey Hunter",
+    "line": "G · 2004 Pistons"
+   },
+   {
+    "name": "Andre Pellham",
+    "line": "F · 2004 Pistons"
+   },
+   {
+    "name": "Elden Campbell",
+    "line": "C · 2004 Pistons"
+   },
+   {
+    "name": "Darvin Ham",
+    "line": "F · 2004 Pistons"
+   }
+  ],
+  "fake": 1,
+  "proof": "Lindsey Hunter played all 23 of Detroit's 2004 playoff games.",
+  "ask": "Which one did you pick? Be honest.",
+  "sources": [
+   "https://www.basketball-reference.com/teams/DET/2004.html",
+   "https://www.basketball-reference.com/players/h/hunteli01.html",
+   "https://www.basketball-reference.com/playoffs/NBA_2004.html"
+  ]
+ },
+ {
+  "id": "pain-09",
+  "format": "pain",
+  "sport": "nfl",
+  "who": "a Colts fan",
+  "send": "Send this to a Colts fan. Don't say anything. Just type 33-0.",
+  "reason": "tease",
+  "hook": "Up 33-0 at halftime. Guess how it ended.",
+  "kicker": "COLTS AT VIKINGS · DEC 17, 2022",
+  "teams": [
+   {
+    "abbr": "IND",
+    "color": "#003b7b"
+   },
+   {
+    "abbr": "MIN",
+    "color": "#4f2683"
+   }
+  ],
+  "lead": {
+   "score": [
+    33,
+    0
+   ],
+   "clock": "2ND 0:08",
+   "line": "Up 33. At halftime."
+  },
+  "steps": [
+   {
+    "score": [
+     33,
+     7
+    ],
+    "clock": "3RD 8:22"
+   },
+   {
+    "score": [
+     36,
+     7
+    ],
+    "clock": "3RD 4:53"
+   },
+   {
+    "score": [
+     36,
+     14
+    ],
+    "clock": "3RD 1:13"
+   },
+   {
+    "score": [
+     36,
+     21
+    ],
+    "clock": "4TH 12:53"
+   },
+   {
+    "score": [
+     36,
+     28
+    ],
+    "clock": "4TH 5:30"
+   },
+   {
+    "score": [
+     36,
+     36
+    ],
+    "clock": "4TH 2:15"
+   }
+  ],
+  "final": {
+   "score": [
+    36,
+    39
+   ],
+   "clock": "FINAL / OT"
+  },
+  "record": "The biggest comeback in NFL history.",
+  "jabs": [
+   "Up 26. Relax.",
+   "Up 29. See? Fine.",
+   "Up 22. Still fine.",
+   "Up 15. Breathe.",
+   "Up 8. Uh oh.",
+   "Tied. How?"
+  ],
+  "spoken": [
+   0,
+   4
+  ],
+  "stinger": "Up 33 at halftime. Lost in overtime. Nobody had ever blown more.",
+  "meter": "Colts lead",
+  "ask": "What's the worst loss your team ever took?",
+  "sources": [
+   "https://www.espn.com/nfl/playbyplay/_/gameId/401437904",
+   "https://profootballarchives.com/nflboxscores2/2022nfl259.html",
+   "https://en.wikipedia.org/wiki/2022_Indianapolis_Colts%E2%80%93Minnesota_Vikings_game"
+  ]
+ },
+ {
+  "id": "pain-10",
+  "format": "pain",
+  "sport": "cfb",
+  "who": "a Georgia fan",
+  "send": "Send this to a Georgia fan. Then just whisper: 2nd and 26.",
+  "reason": "tease",
+  "hook": "Up 13 at halftime of the national title game. Guess how it ended.",
+  "kicker": "CFP TITLE GAME · JAN 8, 2018",
+  "teams": [
+   {
+    "abbr": "UGA",
+    "color": "#ba0c2f"
+   },
+   {
+    "abbr": "ALA",
+    "color": "#828a8f"
+   }
+  ],
+  "lead": {
+   "score": [
+    13,
+    0
+   ],
+   "clock": "2ND 0:07",
+   "line": "Up 13. Title on the line."
+  },
+  "steps": [
+   {
+    "score": [
+     13,
+     7
+    ],
+    "clock": "3RD 8:52"
+   },
+   {
+    "score": [
+     20,
+     7
+    ],
+    "clock": "3RD 6:52"
+   },
+   {
+    "score": [
+     20,
+     10
+    ],
+    "clock": "3RD 5:15"
+   },
+   {
+    "score": [
+     20,
+     13
+    ],
+    "clock": "4TH 9:24"
+   },
+   {
+    "score": [
+     20,
+     20
+    ],
+    "clock": "4TH 3:49"
+   },
+   {
+    "score": [
+     23,
+     20
+    ],
+    "clock": "OT"
+   }
+  ],
+  "final": {
+   "score": [
+    23,
+    26
+   ],
+   "clock": "FINAL / OT"
+  },
+  "record": "Alabama won it on 2nd and 26 in overtime.",
+  "jabs": [
+   "Up 6. Fine.",
+   "Up 13 again. Relax.",
+   "Up 10. Still good.",
+   "Up 7. Hmm.",
+   "Tied. Oh no.",
+   "Up 3 in OT. Phew."
+  ],
+  "spoken": [
+   1,
+   4
+  ],
+  "stinger": "Up 13 at the half. Then 2nd and 26. Georgia fans still flinch.",
+  "stinger_say": "Up 13 at the half. Then second and 26. Georgia fans still flinch.",
+  "meter": "Georgia lead",
+  "ask": "What's the worst loss your team ever took?",
+  "sources": [
+   "https://www.espn.com/college-football/playbyplay/_/gameId/400953415",
+   "https://en.wikipedia.org/wiki/2018_College_Football_Playoff_National_Championship"
+  ]
+ },
+ {
+  "id": "boxscore-09",
+  "format": "boxscore",
+  "sport": "cfb",
+  "who": "the friend who says defense wins championships",
+  "send": "Send this to the friend who says defense wins championships.",
+  "reason": "disbelief",
+  "hook": "7 touchdown passes. In one half. In a playoff game.",
+  "stats": [
+   {
+    "v": "7",
+    "k": "TD PASSES"
+   },
+   {
+    "v": "1",
+    "k": "HALF"
+   }
+  ],
+  "context": [
+   "Joe Burrow. LSU vs Oklahoma.",
+   "CFP semifinal. Dec. 28, 2019.",
+   "LSU led 49-14 at halftime."
+  ],
+  "twist": "Then he ran one in for an 8th TD. LSU won 63-28.",
+  "ask": "Best single-game performance you've ever seen?",
+  "sources": [
+   "https://www.espn.com/college-football/playbyplay/_/gameId/401135278",
+   "https://www.espn.com/college-football/boxscore/_/gameId/401135278",
+   "https://en.wikipedia.org/wiki/2019_Peach_Bowl"
+  ]
+ },
+ {
+  "id": "boxscore-10",
+  "format": "boxscore",
+  "sport": "nfl",
+  "who": "the friend who says sacks win games",
+  "send": "Send this to the friend who says sacks win games.",
+  "reason": "disbelief",
+  "hook": "7 sacks in one game. Still the NFL record. His team lost.",
+  "stats": [
+   {
+    "v": "7",
+    "k": "SACKS"
+   },
+   {
+    "v": "16-17",
+    "k": "CHIEFS LOST"
+   }
+  ],
+  "context": [
+   "Derrick Thomas vs Seattle.",
+   "Nov. 11, 1990. At Arrowhead.",
+   "Still the NFL single-game record."
+  ],
+  "twist": "The QB he sacked 7 times threw the winning TD with 4 seconds left.",
+  "ask": "Best game you've ever seen in a loss?",
+  "sources": [
+   "https://profootballarchives.com/nflboxscores2/1990nfl121.html",
+   "https://www.profootballhof.com/news/sack-machine",
+   "https://www.statmuse.com/nfl/ask/most-sacks-in-a-game",
+   "https://www.pro-football-reference.com/boxscores/199011110kan.htm"
+  ]
  }
 ]
