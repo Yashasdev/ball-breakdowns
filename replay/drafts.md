@@ -1,0 +1,65 @@
+# 3D Replay drafts (to be blind fact-checked before they go in replays.json)
+
+Every spoken claim below must be true. Positions in the 3D scene are a recreation; the lines are facts.
+
+## replay-02 The Music City Miracle (AFC Wild Card, Jan 8, 2000, Titans vs Bills, Nashville)
+1. Bills up sixteen to fifteen. Sixteen seconds left. Titans have to return a kickoff.
+2. Lorenzo Neal catches it and hands it to Frank Wycheck.
+3. Wycheck turns and throws it back across the field to Kevin Dyson.
+4. And Dyson has nothing but grass in front of him.
+5. Seventy-five yards. Touchdown. Titans win twenty-two to sixteen.
+6. Replay said the throw was a lateral, not a forward pass. Was it? Comment.
+
+## replay-03 The Miami Miracle (Dec 9, 2018, Dolphins vs Patriots, Miami)
+1. Patriots up thirty-three to twenty-eight. Seven seconds left. Miami is sixty-nine yards away.
+2. Tannehill throws to Kenny Stills over the middle.
+3. Stills laterals to DeVante Parker. Parker laterals to Kenyan Drake.
+4. Drake cuts to the sideline and the whole defense is behind him.
+5. Touchdown. No time left. Dolphins win thirty-four to thirty-three.
+6. Sixty-nine yards, two laterals, zero seconds. Best walk-off ever?
+
+## replay-04 The Philly Special (Super Bowl LII, Feb 4, 2018, Eagles vs Patriots, Minneapolis)
+1. Super Bowl. Fourth and goal from the one. Thirty-eight seconds left in the first half.
+2. The Eagles go for it, and the snap goes to the running back, Corey Clement.
+3. Clement pitches to tight end Trey Burton, a former college quarterback.
+4. And the quarterback, Nick Foles, is wide open in the end zone.
+5. Touchdown. The Eagles won that Super Bowl forty-one to thirty-three.
+6. Gutsiest call in Super Bowl history? Comment yours.
+
+## replay-05 The Helmet Catch (Super Bowl XLII, Feb 3, 2008, Giants vs Patriots, Glendale)
+1. The Patriots were eighteen and oh. One win from a perfect season.
+2. Giants down fourteen to ten. Third and five. Seventy-five seconds left.
+3. Eli Manning is grabbed from every side, and somehow breaks free.
+4. He throws it deep to David Tyree, who pins it against his helmet.
+5. Thirty-two yards. Four plays later, Plaxico Burress scores. Giants win seventeen to fourteen.
+6. Nineteen and oh, gone. Send this to a Patriots fan.
+
+## replay-06 Second and goal (Super Bowl XLIX, Feb 1, 2015, Seahawks vs Patriots, Glendale)
+1. Seahawks down twenty-eight to twenty-four. Second and goal from the one. Twenty-six seconds left.
+2. They have Marshawn Lynch in the backfield. They throw it.
+3. Undrafted rookie Malcolm Butler jumps the route.
+4. Interception. Patriots win the Super Bowl.
+5. One yard. Three tries left. Worst call ever, or just bad luck?
+
+## replay-07 The Prayer at Jordan-Hare (Nov 16, 2013, Auburn vs Georgia)
+1. Auburn down thirty-eight to thirty-seven. Fourth and eighteen. Thirty-six seconds left.
+2. Nick Marshall throws it deep down the middle.
+3. Two Georgia defenders go up, and it bounces off them.
+4. Right into the hands of Ricardo Louis.
+5. Seventy-three yards. Touchdown. Auburn wins forty-three to thirty-eight.
+6. Two weeks later, Auburn did it again with the Kick Six.
+
+## replay-08 The longest play in football (109 yards)
+1. The longest play possible in football is one hundred and nine yards.
+2. In NFL history it's been done three times.
+3. Antonio Cromartie, 2007: a missed field goal, caught nine yards deep in the end zone.
+4. Cordarrelle Patterson, 2013: a kickoff.
+5. Jamal Agnew, 2021: another missed field goal.
+6. You can't run farther than that. Can you name another one? Comment.
+
+## replay-09 Hail Flutie (Nov 23, 1984, Boston College vs Miami, Orange Bowl stadium)
+1. Boston College down forty-five to forty-one. Six seconds left. Forty-eight yards to go.
+2. Doug Flutie scrambles back and throws it as far as he can.
+3. Everyone is in the end zone. The ball sails over all of them.
+4. Gerard Phelan catches it. Touchdown. Boston College wins forty-seven to forty-five.
+5. Flutie won the Heisman that season.

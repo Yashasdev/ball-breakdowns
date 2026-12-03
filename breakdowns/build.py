@@ -356,8 +356,11 @@ def refresh_info(stories: list[dict], index: dict[str, dict]) -> list[str]:
 
 
 def publish_index(items: list[dict], index: dict[str, dict]) -> None:
-    """index.json: every published video, stories in items.json order, then cards in cards.json order."""
-    listing = [index[i["id"]] for i in items if i["id"] in index]
+    """index.json: every published video: the 3D Replays first (replays.json; rendered and uploaded on Yashas's Mac by
+    replay/publish.py, never by GitHub's build; listed as "format": "crazy" so Ball's 17:30 story slot posts them
+    before the remaining flat stories), then stories in items.json order, then cards in cards.json order."""
+    replays = json.loads((ROOT / "replays.json").read_text()) if (ROOT / "replays.json").exists() else []
+    listing = [index[i["id"]] for i in [*replays, *items] if i["id"] in index]
     (OUT / "index.json").write_text(json.dumps(listing, indent=1, ensure_ascii=False))
     subprocess.run(["gh", "release", "upload", RELEASE, "-R", REPO, "--clobber", str(OUT / "index.json")], check=True)
 

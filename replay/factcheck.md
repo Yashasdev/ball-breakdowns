@@ -1,0 +1,302 @@
+# 3D Replay fact-check (replay-01 to replay-09)
+
+Checked Dec 2, 2026. NFL plays were checked against the official NFL play-by-play (GSIS text, as published in the
+nflverse `play_by_play_<season>.csv.gz` releases: https://github.com/nflverse/nflverse-data/releases/tag/pbp).
+Pro-Football-Reference blocks automated fetches (HTTP 403), so the nflverse copy of the same league feed was used.
+College plays were checked against ESPN's play-by-play feed
+(`site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=<id>`), plus AP / SI / team-site
+accounts. Wikipedia was only used as a pointer to its cited sources.
+
+Verdicts: TRUE / IMPRECISE / FALSE. Geometry is a recreation guide: "offense's view" means looking from the team
+with the ball toward the end zone it is attacking. Confidence: high / medium / low.
+
+Sensitivity check (all items): nothing mocks a player's character, injuries or off-field life, and nothing touches
+gambling. Roasts are about teams, results and play calls ("Worst call ever" is about the coaching decision; "Send
+this to a Patriots fan" is a team roast). Keep it that way if lines are rewritten: e.g. say "Gronk can't catch him",
+not jokes about any player personally.
+
+---
+
+## replay-01 The Kick Six (Iron Bowl, Nov 30, 2013, Auburn)
+
+| # | Claim | Verdict | Correct fact |
+|---|-------|---------|--------------|
+| 1 | No. 1 Alabama, No. 4 Auburn | TRUE | AP poll: Alabama 1 (11-0), Auburn 4 (10-1). |
+| 1 | Tied at 28, one second left | TRUE | ESPN PBP: 28-28; Yeldon's run to the Auburn 38 ended at 0:01 after review, Auburn timeout at 0:01. |
+| 2 | Alabama tries a 57-yard field goal to win it | TRUE | ESPN PBP: "Adam Griffith 57 yard field goal MISSED returned by Chris Davis for a TOUCHDOWN." |
+| 3 | It's short; Davis waiting nine yards deep | TRUE | AP (via Yahoo) and Columbus Ledger-Enquirer: fielded nine yards deep, just in front of the goalposts. |
+| 4 | Touchdown, no time left, Auburn wins 34-28 | TRUE | ESPN: clock 0:00, final Auburn 34, Alabama 28. No PAT was needed. |
+| 5 | About 109 yards, end zone to end zone | TRUE | 109 yards on the field (radio call and most reports). Note: NCAA stats credit it as a 100-yard return, because college measures end-zone returns from the goal line; "about a hundred and nine yards" is fine as the distance run. |
+
+Lines ready to voice: keep as written.
+
+Geometry:
+- Line of scrimmage: Auburn 38 (ESPN spot). A 57-yard try normally means a hold about 7 yards back (Auburn 45-47);
+  put the hold at the Auburn 46 or 47 and it reads right. (High on LOS, medium on the exact hold spot.)
+- Davis: caught about 9 yards deep (one yard inside the end line), roughly centered under the goalposts. (High.)
+- Run: he angled to his left and ran up the left sideline (his left) the length of the field into the opposite
+  end zone. (Medium-high: Wikipedia citing Ledger-Enquirer; SI clip description "up the left sideline".)
+
+Sources: https://www.espn.com/college-football/playbyplay/_/gameId/333340002 ;
+https://en.wikipedia.org/wiki/Kick_Six (pointer to AP "No. 4 Auburn beats No. 1 Alabama on rare play" and Ledger-Enquirer) ;
+https://www.theblaze.com/news/2013/11/30/hard-to-fathom-finish-check-out-last-second-109-yard-touchdown-return-that-just-toppled-college-footballs-1-team
+
+---
+
+## replay-02 The Music City Miracle (AFC Wild Card, Jan 8, 2000, Nashville)
+
+Official PBP: "(:20) S.Christie 41 yard field goal is GOOD" (BUF 16-15). "(0:16) S.Christie kicks 46 yards from BUF 30
+to TEN 24. L.Neal to TEN 25 for 1 yard. Lateral to F.Wycheck to TEN 25 for no gain. Lateral to K.Dyson for 75 yards,
+TOUCHDOWN." Clock after: 0:03. Del Greco PAT good, 22-16 final.
+
+| # | Claim | Verdict | Correct fact |
+|---|-------|---------|--------------|
+| 1 | Bills up 16-15, 16 seconds left, Titans return a kickoff | TRUE | Christie FG with 0:20 left; kickoff at 0:16. |
+| 2 | Neal catches it and hands it to Wycheck | TRUE | Neal fielded it at the 24-25 and handed it to Wycheck (scored as a lateral). |
+| 3 | Wycheck turns and throws it back across the field to Dyson | TRUE | Cross-field throw from the right side to Dyson on the left. |
+| 4 | Dyson has nothing but grass in front of him | IMPRECISE (hype) | He had a wall of blockers and ran the sideline untouched; "nothing but grass" is fine as a broadcast-style line. Optional: "And Dyson has a wall of blockers and an open sideline." |
+| 5 | 75 yards, touchdown, Titans win 22-16 | TRUE | 75-yard TD with 3 seconds left, PAT made it 22-16 (one source says 76; the official book says 75). |
+| 6 | Replay said the throw was a lateral | TRUE | Referee Phil Luckett's review upheld the on-field ruling (lateral). Precise wording: "Replay upheld it as a lateral." |
+
+Lines ready to voice: keep as written (optional softer line 4 above).
+
+Geometry:
+- Kickoff from the Buffalo 30, landing at the Tennessee 24. (High.)
+- Neal fields it at the Titans 24-25, middle of the field, slightly right (offense's view), and hands to Wycheck
+  at the 25. (Medium.)
+- Wycheck drifts toward the right sideline, turns and throws across to Dyson near the left numbers around the
+  Titans 25 (ball roughly level / slightly backward). (High on direction.)
+- Dyson runs 75 yards up the left sideline (offense's view) into the far end zone. (High: AP "down the left sideline".)
+
+Sources: https://github.com/nflverse/nflverse-data/releases/tag/pbp (1999 season, game 1999_18_BUF_TEN) ;
+https://www.ksl.com/article/46648865/nfl-at-100-ap-was-there-music-city-miracle ;
+https://www.espn.com/nfl/story/_/id/28441088/music-city-miracle-turns-20-how-happened-where-players-now
+
+---
+
+## replay-03 The Miami Miracle (Dec 9, 2018, Miami)
+
+Official PBP: "(:07) (Shotgun) 17-R.Tannehill pass short right to 10-K.Stills to MIA 45 for 14 yards. Lateral to
+11-D.Parker to MIA 48 for 3 yards. Lateral to 32-K.Drake for 52 yards, TOUCHDOWN." Before: NE 33-28, ball at MIA 31.
+After: 34-33, END GAME (no PAT).
+
+| # | Claim | Verdict | Correct fact |
+|---|-------|---------|--------------|
+| 1 | Patriots up 33-28, 7 seconds left, 69 yards away | TRUE | Ball at the Miami 31, snap at 0:07. |
+| 2 | Tannehill throws to Stills over the middle | IMPRECISE | Official: "pass short right". Stills lined up wide right and cut in toward the middle, catching it at his own 45. |
+| 3 | Stills to Parker, Parker to Drake | TRUE | Two laterals: Stills to Parker (MIA 45), Parker to Drake (MIA 48). |
+| 4 | Drake cuts to the sideline and the whole defense is behind him | FALSE | Drake got the ball already near the right sideline. He had to cut inside around Patrick Chung near the 40, then back outside, and Gronkowski and Duron Harmon were still in front of him until Gronk stumbled around the 10. |
+| 5 | Touchdown, no time left, 34-33 | TRUE | Time expired; Miami skipped the PAT. |
+| 6 | 69 yards, two laterals, zero seconds | TRUE | (The play itself lasted about 17 seconds of real time.) |
+
+Corrected lines:
+- 2: "Tannehill hits Kenny Stills at his own forty-five."
+- 4: "Drake takes it up the right sideline. Only Gronk is left, and he can't catch him."
+
+Geometry:
+- Snap: Miami 31, shotgun. Stills splits wide right, Amendola in the right slot. (High.)
+- Stills catches it at the Miami 45, inside the right numbers, after cutting toward the middle. (High.)
+- Parker takes the pitch around the 45-46 and drifts diagonally toward the right sideline, pitching at about the
+  Miami 48 / midfield. (High.)
+- Drake catches it near the right sideline at the Miami 48, runs up the right side, veers inside the numbers just
+  inside the New England 40 (around Chung), loops back outside, beats Gronkowski's stumble near the 10 and scores
+  near the right pylon. (High: Dolphins All-22 film review.)
+
+Sources: https://github.com/nflverse/nflverse-data/releases/tag/pbp (2018_14_NE_MIA) ;
+https://miamidolphins.com/news/all-22-film-review-the-miami-miracle ;
+https://www.miamidolphins.com/news/the-miami-miracle-an-oral-history
+
+---
+
+## replay-04 The Philly Special (Super Bowl LII, Feb 4, 2018, Minneapolis)
+
+Official PBP: "(:38) (Shotgun) 88-T.Burton pass short right to 9-N.Foles for 1 yard, TOUCHDOWN." Before: 4th and 1 at
+the NE 1, PHI 15-12. Elliott PAT made it 22-12. Final: Eagles 41, Patriots 33.
+
+| # | Claim | Verdict | Correct fact |
+|---|-------|---------|--------------|
+| 1 | Fourth and goal from the one, 38 seconds left in the half | TRUE | Snap at 0:38 (34 seconds were left after the play; that's why some sources say 34). |
+| 2 | The snap goes to running back Corey Clement | TRUE | Direct snap to Clement; Foles had walked up behind right tackle Lane Johnson. |
+| 3 | Clement pitches to tight end Trey Burton, "a former college quarterback" | IMPRECISE | Burton was a dual-threat high school QB, recruited to Florida as a quarterback, and played some quarterback (wildcat) there among several positions. "Former college quarterback" overstates it. |
+| 4 | Foles wide open in the end zone | TRUE | Pass "short right"; Foles caught it over his right shoulder. |
+| 5 | Eagles won 41-33 | TRUE | |
+
+Corrected line 3: "Clement flips it to tight end Trey Burton, who came to college as a quarterback."
+(Also true and simpler: "...Trey Burton, a high school quarterback.")
+
+Geometry:
+- Ball at the New England 1, shotgun; Clement is the deep back about 5-6 yards behind the center (the 6-7 yard
+  line); Foles starts in shotgun then walks up behind the right tackle. (High on Foles; medium on Clement's spot.)
+- Clement takes the snap and runs left; Burton comes back the other way and takes the pitch, rolling to the right.
+  (Medium: it's a reverse; exact pre-snap alignment of Burton not confirmed in text sources, check the video.)
+- Foles releases out the right side into the right half of the end zone, about 1-3 yards deep, ball over his
+  right shoulder. (High on side.)
+
+Sources: https://github.com/nflverse/nflverse-data/releases/tag/pbp (2017_21_PHI_NE) ;
+https://en.wikipedia.org/wiki/Philly_Special (pointer) ;
+https://www.nbcsportsphiladelphia.com/nfl/looking-at-differences-between-philly-special-and-philly-philly-on-film/341752/ ;
+https://floridagators.com/sports/football/roster/trey-burton/1549 ;
+https://floridagators.com/news/2025/11/5/football-from-prized-recruit-to-super-bowl-champ-trey-burton-now-cherishes-hall-of-fame-nod-as-a-family-man-florida-gators-eagles-super-bowl
+
+---
+
+## replay-05 The Helmet Catch (Super Bowl XLII, Feb 3, 2008, Glendale)
+
+Official PBP (final drive):
+- (1:15) 3rd and 5, NYG 44: "E.Manning pass deep middle to 85-D.Tyree to NE 24 for 32 yards (37-R.Harrison)."
+- (:59) sacked at NE 25 for -1 (A.Thomas). (:51) incomplete short left to Tyree. (:45) pass short right to
+  S.Smith pushed out at NE 13 for 12. (:39) "pass short left to 17-P.Burress for 13 yards, TOUCHDOWN." Final 17-14.
+
+| # | Claim | Verdict | Correct fact |
+|---|-------|---------|--------------|
+| 1 | Patriots 18-0, one win from a perfect season | TRUE | 16-0 regular season plus two playoff wins. |
+| 2 | Down 14-10, third and five, 75 seconds left | TRUE | 3rd and 5 at the Giants 44, 1:15. |
+| 3 | Manning grabbed from every side, breaks free | TRUE (description) | Jarvis Green and Richard Seymour had him by the jersey. |
+| 4 | Deep to Tyree, pinned against his helmet | TRUE | With Rodney Harrison fighting for it. |
+| 5 | 32 yards; four plays later Burress scores; 17-14 | TRUE | Sack, incompletion, Smith 12-yard catch, then Burress's 13-yard TD: the fourth play after the catch, 35 seconds left after the PAT. |
+| 6 | Nineteen and oh, gone | TRUE | A win would have made them 19-0. |
+
+Lines ready to voice: keep as written.
+
+Geometry:
+- Snap at the Giants 44, shotgun. Manning escapes the pocket around his own 34-36, drifting slightly right, then
+  throws. (Medium.)
+- Tyree catches it at the New England 24, middle of the field (official "deep middle"), Harrison on his back.
+  (High on yard line and "middle".)
+- Burress TD: from the New England 13, "short left": a fade to the left corner of the end zone (offense's view).
+  (High on side.)
+
+Sources: https://github.com/nflverse/nflverse-data/releases/tag/pbp (2007_21_NYG_NE) ;
+https://www.nfl.com/news/tyree-makes-catch-of-a-lifetime-helps-giants-rally-past-patriot-09000d5d8067df0e ;
+https://www.espn.com/nfl/story?id=3229484
+
+---
+
+## replay-06 Second and goal (Super Bowl XLIX, Feb 1, 2015, Glendale)
+
+Official PBP: "(1:06) M.Lynch left tackle to NE 1 for 4 yards." Then "(:26) (Shotgun) 3-R.Wilson pass short right
+intended for 83-R.Lockette INTERCEPTED by 21-M.Butler at NE -1." Seattle had one timeout left (used #2 at 1:06).
+Final: Patriots 28, Seahawks 24.
+
+| # | Claim | Verdict | Correct fact |
+|---|-------|---------|--------------|
+| 1 | Down 28-24, second and goal from the one, 26 seconds left | TRUE | |
+| 2 | Lynch in the backfield; they throw it | TRUE | Shotgun, Lynch in the backfield beside Wilson (medium: widely described on the broadcast; text sources say Lynch was on the field and they chose not to run). Safe fallback: "They have Marshawn Lynch. They throw it." |
+| 3 | Undrafted rookie Malcolm Butler jumps the route | TRUE | Undrafted out of Division II West Alabama; first undrafted rookie with a Super Bowl interception (Elias). |
+| 4 | Interception. Patriots win | IMPRECISE (minor) | Twenty seconds were left; the Patriots then kneeled it out. Fine as a story beat; precise version below. |
+| 5 | One yard, three tries left | TRUE | 2nd, 3rd and 4th down, plus one timeout. |
+
+Optional precise line 4: "Interception. Patriots win, twenty-eight to twenty-four."
+
+Geometry:
+- Ball at the New England 1 (about the 1-yard line, often called the half-yard line), Wilson in shotgun around the 6.
+  (High.)
+- Two receivers stacked on the right side (offense's view), Jermaine Kearse in front, Ricardo Lockette behind;
+  Brandon Browner jams Kearse at the line. (High on the right-side stack.)
+- Lockette runs a quick slant inside; Butler, lined up behind the stack, breaks on it and intercepts at the goal
+  line, about one yard deep in the end zone, just right of the middle. (High on "at NE -1"; medium on lateral spot.)
+
+Sources: https://github.com/nflverse/nflverse-data/releases/tag/pbp (2014_21_NE_SEA) ;
+https://bleacherreport.com/articles/2351199-butler-becomes-1st-undrafted-rookie-with-interception-in-super-bowl ;
+https://www.pff.com/news/analysis-notebook-super-bowl-xlix-that-play ;
+https://www.nfl.com/news/butler-s-late-int-lifts-patriots-to-fourth-super-bowl-title-0ap3000000467455
+
+---
+
+## replay-07 The Prayer at Jordan-Hare (Nov 16, 2013, Auburn)
+
+ESPN PBP: "(0:36) 4th & 18 at AUB 27 ... Nick Marshall pass complete to Ricardo Louis for 73 yards for a TOUCHDOWN"
+(clock 0:25). "Jonathan Wallace pass attempt failed" (two-point try). Georgia then drove to the Auburn 20; Murray's
+last pass fell incomplete. Final: Auburn 43, Georgia 38.
+
+| # | Claim | Verdict | Correct fact |
+|---|-------|---------|--------------|
+| 1 | Down 38-37, fourth and eighteen, 36 seconds left | TRUE | At the Auburn 27. |
+| 2 | Marshall throws it deep down the middle | TRUE (approx.) | Deep throw into the middle of the field, about 50+ yards in the air. |
+| 3 | Two Georgia defenders go up, and it bounces off them | IMPRECISE | Tray Matthews and Josh Harvey-Clemons both went up; Harvey-Clemons tipped it with his right hand and it ricocheted over Matthews' helmet. |
+| 4 | Right into the hands of Ricardo Louis | IMPRECISE (minor) | Louis found it over his shoulder, juggled it around the 15 and secured it around the 9. |
+| 5 | 73 yards, touchdown, Auburn wins 43-38 | IMPRECISE | 73 yards and the TD are right, but 25 seconds were left, the two-point try failed, and Georgia drove to the Auburn 20 before the final incompletion. Auburn did win 43-38. |
+| 6 | Two weeks later, Auburn did it again with the Kick Six | TRUE | Nov 16 to Nov 30, 2013. |
+
+Corrected lines:
+- 3: "Two Georgia defenders go up. One of them tips it."
+- 4: "Ricardo Louis juggles it, and holds on."
+- 5: "Seventy-three yards. Touchdown, with twenty-five seconds left. Auburn holds on, forty-three to thirty-eight."
+
+Geometry:
+- Snap at the Auburn 27. Marshall drops to about his own 17, steps up to the 20 and throws. (Medium-high.)
+- Tip at about the Georgia 20-25, middle of the field (two-deep defenders converging). (Medium; sources put the
+  tip between the 25 and 20.)
+- Louis gathers it around the 15-9 and runs straight in (south end zone at Jordan-Hare). Side of the field is not
+  established in text sources: use center / slightly right. (Low on side.)
+
+Sources: https://www.espn.com/college-football/playbyplay/_/gameId/333200002 ;
+https://en.wikipedia.org/wiki/Prayer_at_Jordan%E2%80%93Hare (pointer to Auburn IMG radio, AL.com, Gadsden Times) ;
+https://www.pressreader.com/usa/usa-today-international-edition/20131118/282089159545226 ;
+https://www.foxsports.com/stories/college-football/prayer-in-jordan-hare-looms-large-over-georgias-trip-to-auburn
+
+---
+
+## replay-08 The longest play in football (109 yards)
+
+Official PBP:
+- 2007-11-04 SD at MIN: "(:04) R.Longwell 57 yard field goal is No Good ... A.Cromartie at LAC -9 for 109 yards,
+  TOUCHDOWN. Longest Play in NFL History" (end of first half).
+- 2013-10-27 GB at MIN: "T.Masthay kicks 74 yards from GB 35 to MIN -9. C.Patterson for 109 yards, TOUCHDOWN"
+  (opening kickoff).
+- 2021-09-26 ARI at JAX: "(:02) M.Prater 68 yard field goal is No Good ... J.Agnew at JAX -9 for 109 yards,
+  TOUCHDOWN" (end of first half).
+- A scan of every NFL play from the 2022 season through Nov 29, 2026 found no return of 105+ yards other than Keisean
+  Nixon's 105-yarder (2022). So it is still exactly three.
+
+| # | Claim | Verdict | Correct fact |
+|---|-------|---------|--------------|
+| 1 | Longest play possible in football is 109 yards | IMPRECISE | True for the NFL (the end line is out of bounds, so 109 is the max that can be recorded). College credits end-zone returns as 100 max, so say "in the NFL". |
+| 2 | Done three times in NFL history | TRUE | Cromartie, Patterson, Agnew (as of Nov 29, 2026). |
+| 3 | Cromartie 2007, missed FG, caught nine yards deep | TRUE | Longwell's 57-yard miss (some sources say 58), caught at the -9. |
+| 4 | Patterson 2013, a kickoff | TRUE | Opening kickoff vs Green Bay, caught at the -9. |
+| 5 | Agnew 2021, another missed field goal | TRUE | Prater's 68-yard miss, caught at the -9. |
+| 6 | "Can you name another one?" | IMPRECISE (framing) | There is no other NFL one, so the ask invites wrong answers. |
+
+Corrected lines:
+- 1: "The longest play possible in the NFL is one hundred and nine yards."
+- 6: "You can't run farther than that. Which one was the best? Comment."
+  (Or tie it to replay-01: "Auburn's Chris Davis ran about that far in college. The Kick Six.")
+
+Geometry (all three: caught about one yard inside the end line, nine yards deep):
+- Cromartie: Longwell kicks from about the San Diego 47 (line of scrimmage near the SD 40); Cromartie leaps to catch
+  it at the back line and returns it up the right sideline. (Medium: Hall of Fame report "down the right sideline".)
+- Patterson: kickoff from the Green Bay 35 to the Minnesota -9; path not confirmed in text sources (low): check the
+  video before animating a sideline.
+- Agnew: Prater kicks from about midfield (68-yard try: line of scrimmage near the Jacksonville 49-50); Agnew catches
+  it with his feet just in front of the end line and goes up the left sideline. (High: ESPN.)
+
+Sources: https://github.com/nflverse/nflverse-data/releases/tag/pbp (2007_09_SD_MIN, 2013_08_GB_MIN, 2021_03_ARI_JAX,
+and 2022-2026 season files) ; https://www.nfl.com/news/san-diego-s-cromartie-sets-nfl-record-with-109-yard-fg-return-09000d5d803decef ;
+https://www.si.com/nfl/2013/10/28/cordarrelle-patterson-kickoff-return-record-minnesota-vikings ;
+https://www.espn.com/nfl/story/_/id/32285684/jacksonville-jaguars-jamal-agnew-scores-td-109-yard-kick-six-matt-prater-misses-68-yard-fg-attempt
+
+---
+
+## replay-09 Hail Flutie (Nov 23, 1984, Boston College at Miami, Orange Bowl)
+
+| # | Claim | Verdict | Correct fact |
+|---|-------|---------|--------------|
+| 1 | Down 45-41, six seconds left, 48 yards to go | TRUE | Ball at the Miami 48 with 0:06 after three quick plays from the BC 20. |
+| 2 | Flutie scrambles back and throws it as far as he can | TRUE | Scrambled right, back to his own 37, and threw it about 63-64 yards in the air into a strong wind. |
+| 3 | Everyone is in the end zone; the ball sails over all of them | IMPRECISE (minor) | The pack was around the goal line; the ball came down over the defenders, untouched, to Phelan who had slipped behind them. |
+| 4 | Phelan catches it, touchdown, BC wins 47-45 | TRUE | 48-yard TD as time expired; no PAT. |
+| 5 | Flutie won the Heisman that season | TRUE | Won the 1984 Heisman (announced Dec 1). Note: ESPN says voting had ended before this game, so don't imply the pass won it. |
+
+Corrected line 3: "Everyone is at the goal line. The ball sails over all of them."
+
+Geometry:
+- Snap at the Miami 48; three receivers split out to the right (Musburger: "three wide receivers out to the right").
+  (Medium.)
+- Flutie scrambles right and back to his own 37 and throws from near the right hash. (High on 37; medium on hash.)
+- Phelan catches it just past the goal line, a yard or two deep, behind the defenders; roughly center of the end
+  zone. (Medium on depth; low on side.)
+
+Sources: https://www.espn.com/ncf/features/heisman/_/year/1984/set/6 ;
+https://en.wikipedia.org/wiki/Hail_Flutie (pointer to AP "'Hail Mary' decides it, 47-45" and SI "It wasn't a fluke. It was a Flutie," Dec 3, 1984) ;
+https://www.cbssports.com/college-football/news/four-sides-of-the-story-hail-flutie-on-cbs-looks-at-doug-fluties-unforgettable-td-pass-to-beat-miami

@@ -1,0 +1,503 @@
+[
+ {
+  "id": "replay-01",
+  "format": "replay",
+  "title": "The Kick Six",
+  "kicker": "IRON BOWL · NOV 30, 2013",
+  "sport": "cfb",
+  "field": "football",
+  "direction": 1,
+  "headline": "1 SECOND LEFT.\n*TIED 28–28.*",
+  "teams": {
+   "a": {
+    "abbr": "AUB",
+    "color": "#0c2340",
+    "trim": "#e87722"
+   },
+   "b": {
+    "abbr": "ALA",
+    "color": "#9e1b32",
+    "trim": "#ffffff"
+   }
+  },
+  "endzones": {
+   "left": "#0c2340",
+   "right": "#0c2340"
+  },
+  "bug": {
+   "a": 28,
+   "b": 28,
+   "clock": "4TH 0:01"
+  },
+  "counter": {
+   "label": "YARDS",
+   "actor": "davis",
+   "x0": -9,
+   "sign": 1,
+   "max": 109
+  },
+  "play": {
+   "actors": [
+    {
+     "name": "davis",
+     "team": "a",
+     "role": "carrier",
+     "keys": [
+      [
+       0,
+       -9,
+       31
+      ],
+      [
+       2.6,
+       -9,
+       31
+      ],
+      [
+       3.4,
+       -5,
+       35
+      ],
+      [
+       4.6,
+       4,
+       44
+      ],
+      [
+       6.0,
+       18,
+       50
+      ],
+      [
+       9.0,
+       52,
+       51
+      ],
+      [
+       11.5,
+       78,
+       50
+      ],
+      [
+       13.4,
+       100,
+       47
+      ],
+      [
+       14.2,
+       106,
+       46
+      ]
+     ]
+    },
+    {
+     "name": "kicker",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       47,
+       26.7
+      ],
+      [
+       1.0,
+       44,
+       27
+      ],
+      [
+       4.6,
+       22,
+       36
+      ],
+      [
+       7.0,
+       10,
+       48
+      ],
+      [
+       9.5,
+       30,
+       50
+      ],
+      [
+       12.0,
+       52,
+       49
+      ]
+     ]
+    },
+    {
+     "name": "holder",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       47,
+       24.7
+      ],
+      [
+       1.2,
+       45,
+       25
+      ],
+      [
+       4.6,
+       26,
+       33
+      ],
+      [
+       6.5,
+       14,
+       44
+      ],
+      [
+       9.0,
+       38,
+       46
+      ]
+     ]
+    },
+    {
+     "name": "c1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       40,
+       21
+      ],
+      [
+       1.2,
+       37,
+       22
+      ],
+      [
+       4.6,
+       18,
+       31
+      ],
+      [
+       6.2,
+       12,
+       42
+      ],
+      [
+       8.5,
+       36,
+       44
+      ]
+     ]
+    },
+    {
+     "name": "c2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       40,
+       33
+      ],
+      [
+       1.2,
+       37,
+       34
+      ],
+      [
+       4.6,
+       14,
+       42
+      ],
+      [
+       6.0,
+       16,
+       47
+      ],
+      [
+       9.0,
+       46,
+       47
+      ],
+      [
+       11.5,
+       66,
+       46
+      ]
+     ]
+    },
+    {
+     "name": "c3",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       40,
+       18
+      ],
+      [
+       1.4,
+       36,
+       18
+      ],
+      [
+       4.6,
+       20,
+       27
+      ],
+      [
+       7.0,
+       30,
+       38
+      ],
+      [
+       10.0,
+       58,
+       42
+      ]
+     ]
+    },
+    {
+     "name": "b1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       39,
+       24
+      ],
+      [
+       1.0,
+       42,
+       25
+      ],
+      [
+       2.6,
+       30,
+       32
+      ],
+      [
+       4.6,
+       15,
+       43
+      ],
+      [
+       6.0,
+       15,
+       47
+      ]
+     ]
+    },
+    {
+     "name": "b2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       39,
+       30
+      ],
+      [
+       1.0,
+       42,
+       30
+      ],
+      [
+       2.6,
+       28,
+       38
+      ],
+      [
+       4.6,
+       12,
+       46
+      ],
+      [
+       6.2,
+       14,
+       49
+      ]
+     ]
+    },
+    {
+     "name": "b3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       39,
+       20
+      ],
+      [
+       1.0,
+       41,
+       21
+      ],
+      [
+       3.0,
+       25,
+       30
+      ],
+      [
+       5.5,
+       22,
+       36
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     0,
+     47,
+     26.7,
+     0.3,
+     17
+    ],
+    [
+     2.6,
+     -9,
+     31,
+     1.15
+    ],
+    [
+     2.6,
+     "held",
+     "davis"
+    ]
+   ],
+   "trail": {
+    "actor": "davis",
+    "from": 2.7,
+    "color": "#ffd23f"
+   },
+   "marks": []
+  },
+  "beats": [
+   {
+    "say": "Number one Alabama. Number four Auburn. Tied at twenty-eight. One second left.",
+    "cap": "#1 Alabama. #4 Auburn. *Tied 28–28.* *1 second left.*",
+    "play": [
+     0,
+     0
+    ],
+    "cam": "setup",
+    "camfix": [
+     [
+      62,
+      27,
+      7.5
+     ],
+     [
+      20,
+      28,
+      1.5
+     ],
+     28
+    ]
+   },
+   {
+    "say": "Alabama tries a fifty-seven yard field goal to win it.",
+    "cap": "Alabama tries a *57-yard* field goal to win.",
+    "play": [
+     0,
+     0.9
+    ],
+    "cam": "setup",
+    "dir": -1,
+    "camfix": [
+     [
+      58,
+      24,
+      5
+     ],
+     [
+      0,
+      30,
+      6
+     ],
+     30
+    ]
+   },
+   {
+    "say": "It's short. Chris Davis is waiting, nine yards deep in the end zone.",
+    "cap": "It's *short.* Chris Davis waits *9 yards deep.*",
+    "play": [
+     0.9,
+     2.9
+    ],
+    "cam": "skycam",
+    "dir": -1,
+    "focus": [
+     -2,
+     30
+    ]
+   },
+   {
+    "say": "And he just... keeps... running.",
+    "cap": "And he just keeps *running...*",
+    "play": [
+     2.9,
+     8.0
+    ],
+    "cam": "chase",
+    "counter": true,
+    "bug": {
+     "clock": "4TH 0:00"
+    }
+   },
+   {
+    "say": "Past midfield. Nobody is catching him.",
+    "cap": "Past midfield. *Nobody's catching him.*",
+    "play": [
+     8.0,
+     12.6
+    ],
+    "cam": "chase",
+    "counter": true
+   },
+   {
+    "say": "Touchdown. No time left. Auburn wins.",
+    "cap": "*TOUCHDOWN.* Auburn wins *34–28.*",
+    "play": [
+     12.6,
+     14.2
+    ],
+    "cam": "low",
+    "counter": true,
+    "stamp": "TOUCHDOWN",
+    "bug": {
+     "a": 34,
+     "clock": "FINAL"
+    },
+    "crowd": true
+   },
+   {
+    "say": "About a hundred and nine yards. End zone to end zone. The Kick Six.",
+    "cap": "About *109 yards.* End zone to end zone.",
+    "play": [
+     14.2,
+     14.2
+    ],
+    "cam": "wide",
+    "counter": true
+   },
+   {
+    "say": "Craziest ending in college football? Prove me wrong in the comments.",
+    "cap": "Craziest ending ever? *Prove me wrong.*",
+    "play": [
+     14.2,
+     14.2
+    ],
+    "cam": "wide"
+   }
+  ],
+  "ask_short": "SEEN A CRAZIER ENDING?",
+  "ask": "Craziest ending in college football? Prove us wrong 👇",
+  "who": "an Alabama fan",
+  "send": "Send this to an Alabama fan.",
+  "sources": [
+   "https://www.espn.com/college-football/playbyplay/_/gameId/333340002",
+   "https://en.wikipedia.org/wiki/Kick_Six"
+  ],
+  "hook": "Rebuilt in 3D from the play-by-play (positions approximate). 1 second left, tied 28–28, and Alabama tries a 57-yarder."
+ }
+]
