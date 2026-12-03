@@ -24,7 +24,21 @@ def info(it: dict, seconds: float, music: str) -> dict:
             "music": music, "sources": it["sources"]}
 
 
+def wait_for_build() -> None:
+    """GitHub's build rewrites index.json from the copy it read when it started, so publishing while it runs would be
+    undone: wait until no build is running."""
+    import time
+    while True:
+        r = subprocess.run(["gh", "run", "list", "-R", build.REPO, "-w", "build.yml", "-L", "5", "--json", "status",
+                            "-q", "[.[] | select(.status != \"completed\")] | length"], capture_output=True, text=True)
+        if r.returncode == 0 and r.stdout.strip() == "0":
+            return
+        print("a GitHub build is running; waiting...", flush=True)
+        time.sleep(120)
+
+
 def main(ids: list[str]) -> None:
+    wait_for_build()
     index = build.published_index()
     for k in ids:
         it = make.item(k)
