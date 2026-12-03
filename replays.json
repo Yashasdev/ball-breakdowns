@@ -499,5 +499,1154 @@
    "https://en.wikipedia.org/wiki/Kick_Six"
   ],
   "hook": "Rebuilt in 3D from the play-by-play (positions approximate). 1 second left, tied 28–28, and Alabama tries a 57-yarder."
+ },
+ {
+  "id": "replay-02",
+  "format": "replay",
+  "title": "The Music City Miracle",
+  "kicker": "AFC WILD CARD · JAN 8, 2000",
+  "sport": "nfl",
+  "field": "football",
+  "direction": 1,
+  "headline": "16 SECONDS LEFT.\n*DOWN 16–15.*",
+  "hook": "Rebuilt in 3D from the play-by-play (positions approximate). 16 seconds left, Bills up 16–15, and the Titans have to return a kickoff.",
+  "teams": {
+   "a": {
+    "abbr": "TEN",
+    "color": "#0c2340",
+    "trim": "#4b92db"
+   },
+   "b": {
+    "abbr": "BUF",
+    "color": "#c60c30",
+    "trim": "#ffffff"
+   }
+  },
+  "endzones": {
+   "left": "#0c2340",
+   "right": "#0c2340"
+  },
+  "bug": {
+   "a": 15,
+   "b": 16,
+   "clock": "4TH 0:16"
+  },
+  "counter": {
+   "label": "YARDS",
+   "actor": "dyson",
+   "x0": 25,
+   "sign": 1,
+   "max": 75
+  },
+  "play": {
+   "actors": [
+    {
+     "name": "dyson",
+     "team": "a",
+     "role": "carrier",
+     "keys": [
+      [
+       0,
+       14,
+       40
+      ],
+      [
+       3,
+       20,
+       42
+      ],
+      [
+       5.0,
+       23,
+       44
+      ],
+      [
+       5.9,
+       24,
+       45
+      ],
+      [
+       7,
+       33,
+       47
+      ],
+      [
+       9,
+       50,
+       48.5
+      ],
+      [
+       11.5,
+       72,
+       49
+      ],
+      [
+       14.5,
+       100,
+       48
+      ],
+      [
+       15.2,
+       104,
+       46
+      ]
+     ]
+    },
+    {
+     "name": "neal",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       12,
+       26
+      ],
+      [
+       3.0,
+       24,
+       22
+      ],
+      [
+       4.2,
+       25,
+       20
+      ],
+      [
+       6,
+       30,
+       22
+      ],
+      [
+       9,
+       38,
+       26
+      ]
+     ]
+    },
+    {
+     "name": "wycheck",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       14,
+       14
+      ],
+      [
+       3,
+       22,
+       18
+      ],
+      [
+       4.2,
+       25,
+       18
+      ],
+      [
+       5.0,
+       25,
+       10
+      ],
+      [
+       6,
+       24,
+       9
+      ],
+      [
+       8,
+       26,
+       12
+      ]
+     ]
+    },
+    {
+     "name": "t1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       30,
+       44
+      ],
+      [
+       5,
+       32,
+       45
+      ],
+      [
+       8,
+       46,
+       44
+      ],
+      [
+       11,
+       58,
+       44
+      ]
+     ]
+    },
+    {
+     "name": "t2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       32,
+       36
+      ],
+      [
+       5,
+       34,
+       40
+      ],
+      [
+       8,
+       48,
+       42
+      ],
+      [
+       11,
+       60,
+       42
+      ]
+     ]
+    },
+    {
+     "name": "t3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       30,
+       30
+      ],
+      [
+       5,
+       30,
+       34
+      ],
+      [
+       8,
+       42,
+       38
+      ]
+     ]
+    },
+    {
+     "name": "k",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       70,
+       26.7
+      ],
+      [
+       3,
+       45,
+       26
+      ],
+      [
+       6,
+       34,
+       20
+      ],
+      [
+       9,
+       40,
+       30
+      ],
+      [
+       12,
+       60,
+       40
+      ]
+     ]
+    },
+    {
+     "name": "b1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       70,
+       10
+      ],
+      [
+       3,
+       40,
+       14
+      ],
+      [
+       5,
+       30,
+       12
+      ],
+      [
+       7,
+       30,
+       20
+      ],
+      [
+       10,
+       48,
+       36
+      ],
+      [
+       13,
+       74,
+       44
+      ]
+     ]
+    },
+    {
+     "name": "b2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       70,
+       18
+      ],
+      [
+       3,
+       38,
+       20
+      ],
+      [
+       5,
+       29,
+       16
+      ],
+      [
+       7,
+       32,
+       24
+      ],
+      [
+       10,
+       52,
+       38
+      ]
+     ]
+    },
+    {
+     "name": "b3",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       70,
+       35
+      ],
+      [
+       3,
+       40,
+       34
+      ],
+      [
+       5,
+       32,
+       30
+      ],
+      [
+       7,
+       36,
+       40
+      ],
+      [
+       10,
+       50,
+       45
+      ],
+      [
+       13,
+       70,
+       47
+      ]
+     ]
+    },
+    {
+     "name": "b4",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       70,
+       45
+      ],
+      [
+       3,
+       42,
+       42
+      ],
+      [
+       5,
+       34,
+       42
+      ],
+      [
+       6.5,
+       38,
+       46
+      ],
+      [
+       9,
+       46,
+       47
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     0,
+     70,
+     26.7,
+     0.3,
+     20
+    ],
+    [
+     3.0,
+     24,
+     22,
+     1.15
+    ],
+    [
+     3.0,
+     "held",
+     "neal"
+    ],
+    [
+     4.2,
+     "held",
+     "wycheck"
+    ],
+    [
+     5.0,
+     25,
+     10,
+     1.5,
+     3
+    ],
+    [
+     5.9,
+     24,
+     45,
+     1.15
+    ],
+    [
+     5.9,
+     "held",
+     "dyson"
+    ]
+   ],
+   "trail": {
+    "actor": "dyson",
+    "from": 5.9,
+    "color": "#ffd23f"
+   },
+   "marks": []
+  },
+  "beats": [
+   {
+    "say": "Bills up sixteen to fifteen. Sixteen seconds left. The Titans have to return a kickoff.",
+    "cap": "Bills up *16–15.* *16 seconds* left. Titans return a kickoff.",
+    "play": [
+     0,
+     0
+    ],
+    "camfix": [
+     [
+      8,
+      18,
+      9
+     ],
+     [
+      60,
+      26,
+      3
+     ],
+     30
+    ]
+   },
+   {
+    "say": "Lorenzo Neal catches it and hands it to Frank Wycheck.",
+    "cap": "Lorenzo Neal catches it, hands it to *Frank Wycheck.*",
+    "play": [
+     0,
+     4.4
+    ],
+    "cam": "skycam",
+    "focus": "neal"
+   },
+   {
+    "say": "Wycheck turns and throws it back across the field to Kevin Dyson.",
+    "cap": "Wycheck throws it *across the field* to *Kevin Dyson.*",
+    "play": [
+     4.4,
+     6.1
+    ],
+    "cam": "broadcast",
+    "focus": [
+     25,
+     27
+    ]
+   },
+   {
+    "say": "And Dyson has nothing but grass in front of him.",
+    "cap": "And Dyson has *nothing but grass.*",
+    "play": [
+     6.1,
+     10.5
+    ],
+    "cam": "chase",
+    "counter": true
+   },
+   {
+    "say": "Seventy-five yards. Touchdown. Titans win twenty-two to sixteen.",
+    "cap": "*75 yards.* *TOUCHDOWN.* Titans win *22–16.*",
+    "play": [
+     10.5,
+     15.2
+    ],
+    "cam": "low",
+    "counter": true,
+    "stamp": "TOUCHDOWN",
+    "bug": {
+     "a": 22,
+     "clock": "FINAL"
+    },
+    "crowd": true
+   },
+   {
+    "say": "Replay upheld it as a lateral, not a forward pass. Was it? Tell me in the comments.",
+    "cap": "Replay said *lateral.* Was it? *Comment.*",
+    "play": [
+     15.2,
+     15.2
+    ],
+    "cam": "wide",
+    "counter": true
+   }
+  ],
+  "ask_short": "LATERAL OR FORWARD PASS?",
+  "ask": "Lateral or forward pass? Comment 👇",
+  "who": "a Bills fan",
+  "send": "Send this to a Bills fan. Ask them if it was forward.",
+  "sources": [
+   "https://github.com/nflverse/nflverse-data/releases/tag/pbp",
+   "https://www.ksl.com/article/46648865/nfl-at-100-ap-was-there-music-city-miracle",
+   "https://www.espn.com/nfl/story/_/id/28441088/music-city-miracle-turns-20-how-happened-where-players-now"
+  ]
+ },
+ {
+  "id": "replay-03",
+  "format": "replay",
+  "title": "The Miami Miracle",
+  "kicker": "WEEK 14 · DEC 9, 2018 · MIAMI",
+  "sport": "nfl",
+  "field": "football",
+  "direction": 1,
+  "headline": "7 SECONDS LEFT.\n*69 YARDS TO GO.*",
+  "hook": "Rebuilt in 3D from the play-by-play (positions approximate). Patriots up 33–28, 7 seconds left, Miami 69 yards away.",
+  "teams": {
+   "a": {
+    "abbr": "MIA",
+    "color": "#008e97",
+    "trim": "#fc4c02"
+   },
+   "b": {
+    "abbr": "NE",
+    "color": "#002244",
+    "trim": "#c60c30"
+   }
+  },
+  "endzones": {
+   "left": "#008e97",
+   "right": "#008e97"
+  },
+  "bug": {
+   "a": 28,
+   "b": 33,
+   "clock": "4TH 0:07"
+  },
+  "counter": {
+   "label": "YARDS",
+   "actor": "drake",
+   "x0": 31,
+   "sign": 1,
+   "max": 69
+  },
+  "play": {
+   "actors": [
+    {
+     "name": "qb",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       26,
+       26.7
+      ],
+      [
+       1.2,
+       24,
+       26
+      ],
+      [
+       1.8,
+       24,
+       25
+      ],
+      [
+       4,
+       30,
+       22
+      ]
+     ]
+    },
+    {
+     "name": "stills",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       31,
+       6
+      ],
+      [
+       1.4,
+       40,
+       10
+      ],
+      [
+       2.6,
+       45,
+       15
+      ],
+      [
+       3.2,
+       46,
+       13
+      ],
+      [
+       3.6,
+       46,
+       12
+      ],
+      [
+       5,
+       50,
+       14
+      ]
+     ]
+    },
+    {
+     "name": "parker",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       31,
+       40
+      ],
+      [
+       2,
+       42,
+       20
+      ],
+      [
+       3.6,
+       47,
+       10
+      ],
+      [
+       4.6,
+       48.5,
+       7
+      ],
+      [
+       5.0,
+       49,
+       6.5
+      ],
+      [
+       7,
+       54,
+       10
+      ]
+     ]
+    },
+    {
+     "name": "drake",
+     "team": "a",
+     "role": "carrier",
+     "keys": [
+      [
+       0,
+       26,
+       22
+      ],
+      [
+       2,
+       38,
+       12
+      ],
+      [
+       4.6,
+       46,
+       4.5
+      ],
+      [
+       5.0,
+       48,
+       5
+      ],
+      [
+       6.6,
+       60,
+       6
+      ],
+      [
+       7.4,
+       63,
+       15
+      ],
+      [
+       8.4,
+       70,
+       10
+      ],
+      [
+       9.2,
+       76,
+       6
+      ],
+      [
+       11.0,
+       90,
+       5
+      ],
+      [
+       12.4,
+       100,
+       4
+      ],
+      [
+       12.9,
+       104,
+       4
+      ]
+     ]
+    },
+    {
+     "name": "chung",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       48,
+       20
+      ],
+      [
+       3,
+       50,
+       14
+      ],
+      [
+       5,
+       56,
+       10
+      ],
+      [
+       7.0,
+       62,
+       10
+      ],
+      [
+       8.4,
+       64,
+       13
+      ],
+      [
+       10,
+       72,
+       12
+      ]
+     ]
+    },
+    {
+     "name": "gronk",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       84,
+       27
+      ],
+      [
+       5,
+       84,
+       20
+      ],
+      [
+       8,
+       86,
+       14
+      ],
+      [
+       10.4,
+       88,
+       9
+      ],
+      [
+       11.2,
+       91,
+       7
+      ],
+      [
+       12,
+       93,
+       7
+      ]
+     ]
+    },
+    {
+     "name": "harmon",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       78,
+       36
+      ],
+      [
+       5,
+       74,
+       28
+      ],
+      [
+       9,
+       86,
+       16
+      ],
+      [
+       11.5,
+       95,
+       10
+      ],
+      [
+       12.9,
+       100,
+       8
+      ]
+     ]
+    },
+    {
+     "name": "d1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       46,
+       10
+      ],
+      [
+       2.6,
+       46,
+       16
+      ],
+      [
+       4,
+       48,
+       10
+      ],
+      [
+       6,
+       54,
+       8
+      ],
+      [
+       9,
+       68,
+       8
+      ],
+      [
+       12,
+       86,
+       8
+      ]
+     ]
+    },
+    {
+     "name": "d2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       50,
+       30
+      ],
+      [
+       3,
+       48,
+       18
+      ],
+      [
+       5,
+       52,
+       12
+      ],
+      [
+       8,
+       62,
+       10
+      ],
+      [
+       11,
+       80,
+       9
+      ]
+     ]
+    },
+    {
+     "name": "d3",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       33,
+       20
+      ],
+      [
+       2,
+       30,
+       24
+      ],
+      [
+       4,
+       40,
+       16
+      ],
+      [
+       7,
+       50,
+       12
+      ],
+      [
+       10,
+       64,
+       10
+      ]
+     ]
+    },
+    {
+     "name": "b1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       31,
+       24
+      ],
+      [
+       3,
+       34,
+       22
+      ],
+      [
+       6,
+       44,
+       14
+      ],
+      [
+       9,
+       56,
+       12
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     0,
+     31,
+     26.7,
+     0.3
+    ],
+    [
+     0.4,
+     26,
+     26.7,
+     1.4
+    ],
+    [
+     0.4,
+     "held",
+     "qb"
+    ],
+    [
+     1.8,
+     24,
+     25,
+     1.8,
+     2.5
+    ],
+    [
+     2.6,
+     45,
+     15,
+     1.3
+    ],
+    [
+     2.6,
+     "held",
+     "stills"
+    ],
+    [
+     3.6,
+     46,
+     12,
+     1.2,
+     0.6
+    ],
+    [
+     3.75,
+     47,
+     10,
+     1.2
+    ],
+    [
+     3.75,
+     "held",
+     "parker"
+    ],
+    [
+     5.0,
+     49,
+     6.5,
+     1.2,
+     0.6
+    ],
+    [
+     5.15,
+     48.3,
+     5,
+     1.2
+    ],
+    [
+     5.15,
+     "held",
+     "drake"
+    ]
+   ],
+   "trail": {
+    "actor": "drake",
+    "from": 5.15,
+    "color": "#ffd23f"
+   },
+   "marks": [
+    {
+     "x": 31,
+     "color": "#4b92db",
+     "from": 0
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "Patriots up thirty-three to twenty-eight. Seven seconds left. Miami is sixty-nine yards away.",
+    "cap": "Patriots up *33–28.* *7 seconds* left. *69 yards* to go.",
+    "play": [
+     0,
+     0
+    ],
+    "camfix": [
+     [
+      14,
+      26.7,
+      8
+     ],
+     [
+      60,
+      20,
+      2
+     ],
+     30
+    ]
+   },
+   {
+    "say": "Tannehill hits Kenny Stills at his own forty-five.",
+    "cap": "Tannehill hits *Kenny Stills* at his own 45.",
+    "play": [
+     0,
+     2.9
+    ],
+    "cam": "skycam",
+    "focus": [
+     40,
+     18
+    ]
+   },
+   {
+    "say": "Stills laterals to DeVante Parker. Parker laterals to Kenyan Drake.",
+    "cap": "Stills to *Parker.* Parker to *Kenyan Drake.*",
+    "play": [
+     2.9,
+     5.3
+    ],
+    "cam": "broadcast",
+    "focus": [
+     47,
+     10
+    ]
+   },
+   {
+    "say": "Drake takes it up the right sideline. Only Gronk is left, and he can't catch him.",
+    "cap": "Drake up the *right sideline.* Only Gronk left... *can't catch him.*",
+    "play": [
+     5.3,
+     11.4
+    ],
+    "cam": "chase",
+    "counter": true
+   },
+   {
+    "say": "Touchdown. No time left. Dolphins win thirty-four to thirty-three.",
+    "cap": "*TOUCHDOWN.* No time left. Dolphins win *34–33.*",
+    "play": [
+     11.4,
+     12.9
+    ],
+    "cam": "low",
+    "counter": true,
+    "stamp": "TOUCHDOWN",
+    "bug": {
+     "a": 34,
+     "clock": "FINAL"
+    },
+    "crowd": true
+   },
+   {
+    "say": "Sixty-nine yards. Two laterals. Zero seconds. Best walk-off ever? Comment.",
+    "cap": "*69 yards.* Two laterals. *Zero seconds.* Best walk-off ever?",
+    "play": [
+     12.9,
+     12.9
+    ],
+    "cam": "wide",
+    "counter": true
+   }
+  ],
+  "ask_short": "BEST WALK-OFF EVER?",
+  "ask": "Best walk-off in NFL history? Comment yours 👇",
+  "who": "a Patriots fan",
+  "send": "Send this to a Patriots fan. Seven seconds.",
+  "sources": [
+   "https://github.com/nflverse/nflverse-data/releases/tag/pbp",
+   "https://miamidolphins.com/news/all-22-film-review-the-miami-miracle",
+   "https://www.miamidolphins.com/news/the-miami-miracle-an-oral-history"
+  ]
  }
 ]
