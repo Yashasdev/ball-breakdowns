@@ -1648,5 +1648,1321 @@
    "https://miamidolphins.com/news/all-22-film-review-the-miami-miracle",
    "https://www.miamidolphins.com/news/the-miami-miracle-an-oral-history"
   ]
+ },
+ {
+  "id": "replay-04",
+  "format": "replay",
+  "title": "The Philly Special",
+  "kicker": "SUPER BOWL LII · FEB 4, 2018",
+  "sport": "nfl",
+  "field": "football",
+  "direction": 1,
+  "headline": "4TH AND GOAL.\n*THE QB CATCHES IT.*",
+  "hook": "Rebuilt in 3D from the play-by-play (positions approximate). Super Bowl, 4th and goal from the 1, 38 seconds left in the half.",
+  "teams": {
+   "a": {
+    "abbr": "PHI",
+    "color": "#004c54",
+    "trim": "#a5acaf"
+   },
+   "b": {
+    "abbr": "NE",
+    "color": "#c60c30",
+    "trim": "#002244"
+   }
+  },
+  "endzones": {
+   "left": "#004c54",
+   "right": "#004c54"
+  },
+  "bug": {
+   "a": 15,
+   "b": 12,
+   "clock": "2ND 0:38"
+  },
+  "play": {
+   "actors": [
+    {
+     "name": "foles",
+     "team": "a",
+     "role": "carrier",
+     "keys": [
+      [
+       0,
+       97.2,
+       21.6
+      ],
+      [
+       0.8,
+       97.6,
+       21.0
+      ],
+      [
+       2.0,
+       100.4,
+       16.5
+      ],
+      [
+       3.2,
+       101.6,
+       14.2
+      ],
+      [
+       4.0,
+       101.8,
+       14.0
+      ],
+      [
+       4.8,
+       102.6,
+       14.6
+      ]
+     ]
+    },
+    {
+     "name": "clement",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       93.8,
+       26.7
+      ],
+      [
+       0.5,
+       93.8,
+       26.9
+      ],
+      [
+       1.35,
+       94.6,
+       30.8
+      ],
+      [
+       2.4,
+       95.2,
+       35.5
+      ],
+      [
+       3.6,
+       96.0,
+       38.0
+      ]
+     ]
+    },
+    {
+     "name": "burton",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       98.0,
+       37.5
+      ],
+      [
+       0.7,
+       96.4,
+       34.0
+      ],
+      [
+       1.5,
+       94.9,
+       30.0
+      ],
+      [
+       2.5,
+       94.2,
+       23.5
+      ],
+      [
+       3.2,
+       94.6,
+       19.5
+      ],
+      [
+       4.4,
+       95.4,
+       18.5
+      ]
+     ]
+    },
+    {
+     "name": "o1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       98.4,
+       22.0
+      ],
+      [
+       1.5,
+       98.9,
+       22.4
+      ],
+      [
+       4.8,
+       99.0,
+       22.6
+      ]
+     ]
+    },
+    {
+     "name": "o2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       98.4,
+       24.4
+      ],
+      [
+       1.5,
+       99.0,
+       24.8
+      ],
+      [
+       4.8,
+       99.2,
+       25.0
+      ]
+     ]
+    },
+    {
+     "name": "o3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       98.6,
+       26.7
+      ],
+      [
+       1.5,
+       99.1,
+       27.0
+      ],
+      [
+       4.8,
+       99.2,
+       27.4
+      ]
+     ]
+    },
+    {
+     "name": "o4",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       98.4,
+       29.0
+      ],
+      [
+       1.5,
+       98.9,
+       29.6
+      ],
+      [
+       4.8,
+       99.0,
+       30.2
+      ]
+     ]
+    },
+    {
+     "name": "o5",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       98.4,
+       31.4
+      ],
+      [
+       1.5,
+       98.8,
+       32.2
+      ],
+      [
+       4.8,
+       98.9,
+       33.0
+      ]
+     ]
+    },
+    {
+     "name": "w1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       98.6,
+       8.0
+      ],
+      [
+       1.5,
+       103.0,
+       9.0
+      ],
+      [
+       4.8,
+       104.5,
+       10.0
+      ]
+     ]
+    },
+    {
+     "name": "d1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       100.2,
+       23.0
+      ],
+      [
+       1.5,
+       99.8,
+       24.5
+      ],
+      [
+       4.8,
+       99.6,
+       25.5
+      ]
+     ]
+    },
+    {
+     "name": "d2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       100.2,
+       26.0
+      ],
+      [
+       1.5,
+       99.8,
+       27.5
+      ],
+      [
+       4.8,
+       99.6,
+       28.5
+      ]
+     ]
+    },
+    {
+     "name": "d3",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       100.2,
+       29.5
+      ],
+      [
+       1.5,
+       99.6,
+       31.5
+      ],
+      [
+       4.8,
+       99.4,
+       32.5
+      ]
+     ]
+    },
+    {
+     "name": "d4",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       100.4,
+       33.5
+      ],
+      [
+       1.5,
+       99.0,
+       35.5
+      ],
+      [
+       3.0,
+       97.5,
+       36.5
+      ],
+      [
+       4.8,
+       97.0,
+       36.5
+      ]
+     ]
+    },
+    {
+     "name": "lb1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       103.0,
+       24.0
+      ],
+      [
+       1.5,
+       102.2,
+       30.0
+      ],
+      [
+       3.2,
+       101.0,
+       31.5
+      ],
+      [
+       4.8,
+       101.5,
+       28.0
+      ]
+     ]
+    },
+    {
+     "name": "lb2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       103.0,
+       31.0
+      ],
+      [
+       1.5,
+       101.5,
+       35.5
+      ],
+      [
+       3.2,
+       100.6,
+       36.0
+      ],
+      [
+       4.8,
+       100.6,
+       34.0
+      ]
+     ]
+    },
+    {
+     "name": "cb1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       101.0,
+       9.0
+      ],
+      [
+       1.5,
+       104.0,
+       9.5
+      ],
+      [
+       4.8,
+       105.0,
+       10.5
+      ]
+     ]
+    },
+    {
+     "name": "cb2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       102.0,
+       44.0
+      ],
+      [
+       1.5,
+       103.5,
+       42.0
+      ],
+      [
+       4.8,
+       103.5,
+       40.0
+      ]
+     ]
+    },
+    {
+     "name": "s1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       105.0,
+       20.0
+      ],
+      [
+       1.5,
+       104.5,
+       25.5
+      ],
+      [
+       3.4,
+       104.0,
+       23.0
+      ],
+      [
+       4.8,
+       103.6,
+       17.5
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     0,
+     98.9,
+     26.7,
+     0.3
+    ],
+    [
+     0.45,
+     93.8,
+     26.9,
+     1.2
+    ],
+    [
+     0.45,
+     "held",
+     "clement"
+    ],
+    [
+     1.35,
+     94.6,
+     30.8,
+     1.15,
+     0.5
+    ],
+    [
+     1.55,
+     94.8,
+     30.2,
+     1.15
+    ],
+    [
+     1.55,
+     "held",
+     "burton"
+    ],
+    [
+     3.2,
+     94.6,
+     19.5,
+     2.0,
+     2.6
+    ],
+    [
+     4.0,
+     101.8,
+     14.0,
+     1.5
+    ],
+    [
+     4.0,
+     "held",
+     "foles"
+    ]
+   ],
+   "trail": {
+    "actor": "foles",
+    "from": 0.8,
+    "color": "#ffd23f"
+   },
+   "marks": [
+    {
+     "x": 99,
+     "color": "#4b92db",
+     "from": 0
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "Super Bowl. Fourth and goal from the one. Thirty-eight seconds left in the first half.",
+    "cap": "Super Bowl. *4th and goal* from the 1. *0:38* left in the half.",
+    "play": [
+     0,
+     0
+    ],
+    "camfix": [
+     [
+      78,
+      21,
+      10
+     ],
+     [
+      100,
+      27,
+      1
+     ],
+     30
+    ]
+   },
+   {
+    "say": "The Eagles go for it, and the snap goes to the running back, Corey Clement.",
+    "cap": "The Eagles *go for it.* Snap to *Corey Clement.*",
+    "play": [
+     0,
+     1.3
+    ],
+    "cam": "broadcast",
+    "focus": [
+     96,
+     27
+    ]
+   },
+   {
+    "say": "Clement flips it to tight end Trey Burton, who came to college as a quarterback.",
+    "cap": "Clement flips it to *Trey Burton,* who came to college *as a QB.*",
+    "play": [
+     1.3,
+     3.15
+    ],
+    "cam": "broadcast",
+    "focus": "burton"
+   },
+   {
+    "say": "And the quarterback, Nick Foles, is wide open in the end zone.",
+    "cap": "And the QB, *Nick Foles,* is *wide open.*",
+    "play": [
+     3.15,
+     4.1
+    ],
+    "cam": "low",
+    "focus": "foles"
+   },
+   {
+    "say": "Touchdown. The Eagles won that Super Bowl forty-one to thirty-three.",
+    "cap": "*TOUCHDOWN.* Eagles won it *41–33.*",
+    "play": [
+     4.1,
+     4.8
+    ],
+    "cam": "low",
+    "focus": "foles",
+    "stamp": "TOUCHDOWN",
+    "bug": {
+     "a": 21,
+     "clock": "2ND 0:34"
+    },
+    "crowd": true
+   },
+   {
+    "say": "Gutsiest call in Super Bowl history? Comment yours.",
+    "cap": "Gutsiest call in Super Bowl history? *Comment.*",
+    "play": [
+     4.8,
+     4.8
+    ],
+    "cam": "wide"
+   }
+  ],
+  "ask_short": "GUTSIEST CALL EVER?",
+  "ask": "Gutsiest call in Super Bowl history? Comment yours 👇",
+  "who": "the friend who always punts on 4th down",
+  "send": "Send this to the friend who always punts on 4th down.",
+  "sources": [
+   "https://github.com/nflverse/nflverse-data/releases/tag/pbp",
+   "https://www.nbcsportsphiladelphia.com/nfl/looking-at-differences-between-philly-special-and-philly-philly-on-film/341752/",
+   "https://floridagators.com/sports/football/roster/trey-burton/1549"
+  ]
+ },
+ {
+  "id": "replay-05",
+  "format": "replay",
+  "title": "The Helmet Catch",
+  "kicker": "SUPER BOWL XLII · FEB 3, 2008",
+  "sport": "nfl",
+  "field": "football",
+  "direction": 1,
+  "headline": "THEY WERE 18–0.\n*THEN THIS PLAY.*",
+  "hook": "Rebuilt in 3D from the play-by-play (positions approximate). Patriots 18–0, Giants down 14–10, third and five, 75 seconds left.",
+  "teams": {
+   "a": {
+    "abbr": "NYG",
+    "color": "#0b2265",
+    "trim": "#a71930"
+   },
+   "b": {
+    "abbr": "NE",
+    "color": "#c60c30",
+    "trim": "#002244"
+   }
+  },
+  "endzones": {
+   "left": "#0b2265",
+   "right": "#0b2265"
+  },
+  "bug": {
+   "a": 10,
+   "b": 14,
+   "clock": "4TH 1:15"
+  },
+  "counter": {
+   "label": "YARDS",
+   "actor": "tyree",
+   "x0": 44,
+   "sign": 1,
+   "max": 32
+  },
+  "play": {
+   "actors": [
+    {
+     "name": "manning",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       39.0,
+       26.7
+      ],
+      [
+       0.8,
+       37.6,
+       26.7
+      ],
+      [
+       1.4,
+       37.2,
+       27.0
+      ],
+      [
+       2.0,
+       37.0,
+       26.0
+      ],
+      [
+       2.5,
+       36.6,
+       25.2
+      ],
+      [
+       3.0,
+       35.4,
+       22.6
+      ],
+      [
+       3.6,
+       34.8,
+       21.4
+      ],
+      [
+       4.4,
+       35.2,
+       21.0
+      ]
+     ]
+    },
+    {
+     "name": "tyree",
+     "team": "a",
+     "role": "carrier",
+     "keys": [
+      [
+       0,
+       43.6,
+       17.5
+      ],
+      [
+       2.0,
+       57.5,
+       19.5
+      ],
+      [
+       3.6,
+       67.5,
+       23.0
+      ],
+      [
+       5.0,
+       73.0,
+       25.4
+      ],
+      [
+       6.0,
+       75.4,
+       26.0
+      ],
+      [
+       6.2,
+       76.0,
+       26.0
+      ],
+      [
+       6.9,
+       76.4,
+       26.3
+      ],
+      [
+       7.6,
+       76.0,
+       26.4
+      ]
+     ]
+    },
+    {
+     "name": "harrison",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       60.0,
+       31.0
+      ],
+      [
+       2.0,
+       63.5,
+       28.0
+      ],
+      [
+       3.6,
+       68.0,
+       26.5
+      ],
+      [
+       5.0,
+       72.6,
+       26.4
+      ],
+      [
+       6.0,
+       75.4,
+       26.9
+      ],
+      [
+       6.2,
+       75.9,
+       26.9
+      ],
+      [
+       7.6,
+       76.6,
+       27.0
+      ]
+     ]
+    },
+    {
+     "name": "green",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       44.8,
+       24.2
+      ],
+      [
+       1.0,
+       39.0,
+       25.2
+      ],
+      [
+       1.4,
+       37.8,
+       26.2
+      ],
+      [
+       2.0,
+       37.6,
+       25.6
+      ],
+      [
+       2.6,
+       37.4,
+       24.8
+      ],
+      [
+       3.2,
+       36.6,
+       23.6
+      ],
+      [
+       4.4,
+       36.2,
+       23.2
+      ]
+     ]
+    },
+    {
+     "name": "seymour",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       44.8,
+       29.4
+      ],
+      [
+       1.0,
+       39.2,
+       28.4
+      ],
+      [
+       1.4,
+       37.9,
+       27.8
+      ],
+      [
+       2.0,
+       37.8,
+       27.0
+      ],
+      [
+       2.6,
+       37.6,
+       26.4
+      ],
+      [
+       3.4,
+       37.0,
+       25.6
+      ],
+      [
+       4.4,
+       36.8,
+       25.4
+      ]
+     ]
+    },
+    {
+     "name": "d3",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       44.8,
+       21.0
+      ],
+      [
+       1.2,
+       40.6,
+       21.8
+      ],
+      [
+       4.4,
+       39.6,
+       22.4
+      ]
+     ]
+    },
+    {
+     "name": "d4",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       44.8,
+       32.4
+      ],
+      [
+       1.2,
+       40.8,
+       31.0
+      ],
+      [
+       4.4,
+       39.8,
+       29.4
+      ]
+     ]
+    },
+    {
+     "name": "o1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       43.2,
+       22.0
+      ],
+      [
+       1.2,
+       41.2,
+       21.6
+      ],
+      [
+       4.4,
+       40.4,
+       21.8
+      ]
+     ]
+    },
+    {
+     "name": "o2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       43.2,
+       24.4
+      ],
+      [
+       1.2,
+       41.4,
+       24.0
+      ],
+      [
+       4.4,
+       40.8,
+       24.0
+      ]
+     ]
+    },
+    {
+     "name": "o3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       43.4,
+       26.7
+      ],
+      [
+       1.2,
+       41.6,
+       26.4
+      ],
+      [
+       4.4,
+       41.0,
+       26.6
+      ]
+     ]
+    },
+    {
+     "name": "o4",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       43.2,
+       29.0
+      ],
+      [
+       1.2,
+       41.4,
+       29.4
+      ],
+      [
+       4.4,
+       40.8,
+       29.6
+      ]
+     ]
+    },
+    {
+     "name": "o5",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       43.2,
+       31.4
+      ],
+      [
+       1.2,
+       41.2,
+       32.2
+      ],
+      [
+       4.4,
+       40.6,
+       32.4
+      ]
+     ]
+    },
+    {
+     "name": "w1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       43.6,
+       6.0
+      ],
+      [
+       3.0,
+       60.0,
+       6.5
+      ],
+      [
+       6.2,
+       70.0,
+       8.5
+      ]
+     ]
+    },
+    {
+     "name": "w2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       43.6,
+       47.0
+      ],
+      [
+       3.0,
+       58.0,
+       46.0
+      ],
+      [
+       6.2,
+       66.0,
+       41.0
+      ]
+     ]
+    },
+    {
+     "name": "cb1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       51.0,
+       7.0
+      ],
+      [
+       3.0,
+       60.5,
+       9.0
+      ],
+      [
+       6.2,
+       67.0,
+       12.5
+      ]
+     ]
+    },
+    {
+     "name": "cb2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       51.0,
+       46.0
+      ],
+      [
+       3.0,
+       59.5,
+       43.0
+      ],
+      [
+       6.2,
+       67.0,
+       37.0
+      ]
+     ]
+    },
+    {
+     "name": "s2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       58.0,
+       16.0
+      ],
+      [
+       3.6,
+       64.0,
+       19.0
+      ],
+      [
+       6.2,
+       72.5,
+       23.0
+      ],
+      [
+       7.6,
+       74.5,
+       24.5
+      ]
+     ]
+    },
+    {
+     "name": "lb1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       48.5,
+       22.0
+      ],
+      [
+       2.0,
+       50.0,
+       19.0
+      ],
+      [
+       4.4,
+       48.0,
+       20.0
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     0,
+     43.8,
+     26.7,
+     0.3
+    ],
+    [
+     0.4,
+     39.0,
+     26.7,
+     1.4
+    ],
+    [
+     0.4,
+     "held",
+     "manning"
+    ],
+    [
+     3.6,
+     34.8,
+     21.4,
+     2.0,
+     11
+    ],
+    [
+     6.2,
+     76.0,
+     26.0,
+     2.3
+    ],
+    [
+     6.2,
+     "held",
+     "tyree"
+    ]
+   ],
+   "trail": {
+    "actor": "tyree",
+    "from": 0,
+    "color": "#ffd23f"
+   },
+   "marks": [
+    {
+     "x": 44,
+     "color": "#4b92db",
+     "from": 0
+    },
+    {
+     "x": 49,
+     "color": "#ffd23f",
+     "from": 0
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "The Patriots were eighteen and oh. One win from a perfect season.",
+    "cap": "The Patriots were *18–0.* One win from *perfect.*",
+    "play": [
+     0,
+     0
+    ],
+    "camfix": [
+     [
+      27,
+      26.7,
+      9
+     ],
+     [
+      72,
+      22,
+      2
+     ],
+     30
+    ]
+   },
+   {
+    "say": "Giants down fourteen to ten. Third and five. Seventy-five seconds left.",
+    "cap": "Giants down *14–10.* *3rd and 5.* *75 seconds* left.",
+    "play": [
+     0,
+     0
+    ],
+    "cam": "broadcast",
+    "focus": [
+     41,
+     26.7
+    ]
+   },
+   {
+    "say": "Eli Manning is grabbed from every side, and somehow breaks free.",
+    "cap": "Eli Manning is *grabbed from every side...* and *breaks free.*",
+    "play": [
+     0,
+     3.6
+    ],
+    "cam": "broadcast",
+    "focus": "manning"
+   },
+   {
+    "say": "He throws it deep to David Tyree, who pins it against his helmet.",
+    "cap": "Deep to *David Tyree,* who pins it *against his helmet.*",
+    "play": [
+     3.6,
+     6.6
+    ],
+    "cam": "skycam",
+    "focus": "tyree",
+    "ease": true
+   },
+   {
+    "say": "Thirty-two yards. Four plays later, Plaxico Burress scores. Giants win seventeen to fourteen.",
+    "cap": "*32 yards.* Four plays later, *Burress scores.* Giants win *17–14.*",
+    "play": [
+     6.6,
+     7.6
+    ],
+    "cam": "low",
+    "focus": "tyree",
+    "counter": true,
+    "stamp": "17–14",
+    "bug": {
+     "a": 17,
+     "clock": "FINAL"
+    },
+    "crowd": true
+   },
+   {
+    "say": "Nineteen and oh, gone. Send this to a Patriots fan.",
+    "cap": "*19–0,* gone. Send this to a *Patriots fan.*",
+    "play": [
+     7.6,
+     7.6
+    ],
+    "cam": "wide",
+    "counter": true
+   }
+  ],
+  "ask_short": "BIGGEST UPSET EVER?",
+  "ask": "Biggest Super Bowl upset ever? Comment yours 👇",
+  "who": "a Patriots fan",
+  "send": "Send this to a Patriots fan. 18–1.",
+  "sources": [
+   "https://github.com/nflverse/nflverse-data/releases/tag/pbp",
+   "https://www.nfl.com/news/tyree-makes-catch-of-a-lifetime-helps-giants-rally-past-patriot-09000d5d8067df0e",
+   "https://www.espn.com/nfl/story?id=3229484"
+  ]
  }
 ]
