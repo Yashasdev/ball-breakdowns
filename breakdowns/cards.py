@@ -55,7 +55,7 @@ PAGES = Path(__file__).resolve().parent / "cards"
 FORMATS = {"guess": "Guess the player", "hilo": "Higher or lower", "rank": "Rank these", "cap": "Know Ball or Cap",
            "pain": "The Pain Scoreboard", "boxscore": "This Box Score Is Real"}
 SHARE = ("cap", "pain", "boxscore")  # the share-first formats: each item has "who", "send", "reason" and "hook"
-LENGTHS = {"cap": (12, 16), "pain": (15, 20.5), "boxscore": (8, 12)}  # seconds; the other formats run 12-18
+LENGTHS = {"cap": (10, 16), "pain": (12, 20.5), "boxscore": (8, 12)}  # seconds; the other formats run 12-18
 REASONS = ("tease", "disbelief")  # why someone sends it (SHARE_PLAN: tease a rival or a friend; "you won't believe this")
 SPORTS = {"nba": "NBA", "nfl": "NFL", "cfb": "COLLEGE FOOTBALL", "cbb": "COLLEGE HOOPS", "wnba": "WNBA", "mlb": "MLB",
           "nhl": "NHL", "soccer": "SOCCER", "f1": "FORMULA 1", "golf": "GOLF", "tennis": "TENNIS", "boxing": "BOXING",
@@ -86,8 +86,7 @@ def spoken(text: str) -> str:
 def pain_lines(it: dict) -> list[dict]:
     """The pain card's spoken lines, in order: the opening (every word must be heard right), the spoken jabs, the
     stinger. Each {"key", "say"[, "strict"]}; build.py voices them and render() places them."""
-    return ([{"key": "open", "say": opening(it), "strict": True}]
-            + [{"key": f"jab{k}", "say": spoken(it["jabs"][k])} for k in sorted(it["spoken"])]
+    return ([{"key": "open", "say": opening(it), "strict": True}] if OPENER else []) + ([{"key": f"jab{k}", "say": spoken(it["jabs"][k])} for k in sorted(it["spoken"])]
             + [{"key": "sting", "say": it.get("stinger_say") or spoken(it["stinger"])}])
 
 
@@ -111,6 +110,12 @@ def jab_problems(it: dict) -> list[str]:
                 out.append(f"{jab!r}: the score is {a}-{b}")
     return out
 CARD_BUILD = 5  # raise to rebuild every published card (5: layout inside the phone's safe area)
+# Per-format rebuilds (only that format's cards are built again). cap and pain 1 (Dec 3, 2026): no "Send this to ..."
+# opening screen. YouTube Studio showed those openers losing viewers at the first swipe (stayed to watch: cap 25%,
+# pain 31%, hilo 19%, against 45-57% for cards that open on the question), and Instagram watched only 9% of cap. The
+# cards now open on the board itself; the send line stays as the caption's first line and on the end card.
+FORMAT_BUILD = {"cap": 1, "pain": 1}
+OPENER = False  # True puts the full-screen "Send this to ..." target line back in front of cap and pain
 # Yashas (Nov 8, 2026): the cards' background music should be a quick, stimulating rap beat, like the old card beat
 # then (same day) asked for more variety: Atlanta trap, melodic and drill alongside the quick beat
 CARD_STYLES = ["rapquick", "atltrap", "melodic", "drill"]
@@ -149,7 +154,8 @@ def display(v) -> str:
 
 def card_hash(it: dict) -> str:
     """Changes whenever a card's item changes (or CARD_BUILD), so a fixed card is built again."""
-    return hashlib.sha1(json.dumps([CARD_BUILD, it], sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:12]
+    key = [CARD_BUILD, it] if not FORMAT_BUILD.get(it["format"]) else [CARD_BUILD, FORMAT_BUILD[it["format"]], it]
+    return hashlib.sha1(json.dumps(key, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:12]
 
 
 # --- what the poster needs ----------------------------------------------------------------------------------------
@@ -383,7 +389,7 @@ def timeline(it: dict, track: str, voices: list[float] | None = None) -> dict:
     if f in SHARE:
         data.update(opening=opening(it), send=it["send"], ask=it["ask"])
     if f == "cap":
-        board = snap(1.8)
+        board = snap(1.8) if OPENER else -0.9  # every tile is already in place on the first frame
         timer = round(board + 1.0, 3)
         reveal = round(timer + 5.0, 3)
         t = {"board": board, "tiles": [round(board + 0.15 + 0.2 * k, 3) for k in range(4)], "timer": timer,
@@ -396,7 +402,7 @@ def timeline(it: dict, track: str, voices: list[float] | None = None) -> dict:
         lines = pain_lines(it)
         secs = dict(zip([x["key"] for x in lines], voices or [len(x["say"].split()) / WORDS_PER_SECOND + 0.2
                                                                for x in lines]))
-        board = snap(max(1.5, secs["open"] + VOICE_AT + 0.3))
+        board = snap(max(1.5, secs["open"] + VOICE_AT + 0.3)) if OPENER else -0.6  # the hook line is up at 0
         n = len(it["steps"])
         base = 4.8 / n
         steps, at = [], board + 1.8
@@ -412,7 +418,7 @@ def timeline(it: dict, track: str, voices: list[float] | None = None) -> dict:
         data.update(kicker=it["kicker"], teams=it["teams"], lead=it["lead"], steps=it["steps"], final=it["final"],
                     record=it["record"], meter=it["meter"], bars=meter(it), jabs=it["jabs"], stinger=it["stinger"],
                     t=t)
-        cover = 1.0  # the target line
+        cover = 1.0 if OPENER else round(board + 1.6, 3)  # the target line, or the board before the collapse
         checks = [1.0, board + 1.5, *[x + 0.5 for x in steps], t["record"] + 0.5, sting + 1.0]
     elif f == "boxscore":
         n = len(it["context"])

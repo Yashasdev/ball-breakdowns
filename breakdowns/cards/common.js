@@ -88,7 +88,7 @@ function shareSetup(tl, sub, top) {
 }
 // openUntil: when the target line gives way; endAt: when the end card comes in
 function shareRender(t, openUntil, endAt) {
-  const o = $("open"), p = spring(t, 8, 12), out = clamp((t - openUntil) / 0.18);
+  const o = $("open"), p = spring(t, 8, 12), out = openUntil < 0.3 ? 1 : clamp((t - openUntil) / 0.18);
   o.style.opacity = 1 - out;
   o.style.display = out >= 1 ? "none" : "block";
   $("openWho").style.transform = `scale(${1.5 - 0.5 * p}) rotate(${-2 * (1 - p)}deg)`;
