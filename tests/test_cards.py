@@ -189,8 +189,8 @@ def test_pain_cards_rub_it_in_within_the_rules(c):
     assert len(c["jabs"]) == len(c["steps"]) and 2 <= len(c["spoken"]) <= 3
     assert cards.jab_problems(c) == []
     lines = cards.pain_lines(c)
-    assert [x["key"] for x in lines] == ["open", *[f"jab{k}" for k in sorted(c["spoken"])], "sting"]
-    assert lines[0]["say"] == cards.opening(c) and lines[0].get("strict")
+    assert [x["key"] for x in lines] == (["open"] if cards.OPENER else []) + [f"jab{k}" for k in sorted(c["spoken"])] + ["sting"]
+    assert not cards.OPENER or (lines[0]["say"] == cards.opening(c) and lines[0].get("strict"))
     assert not any(re.search(r"\d+-\d+", x["say"]) for x in lines), "scores are read out, not '28-3'"
     for text in [*c["jabs"], c["stinger"], c["send"], c.get("stinger_say") or ""]:
         assert not NO_GO.search(text), text
