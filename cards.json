@@ -2664,5 +2664,150 @@
    "https://www.statmuse.com/nfl/ask/most-sacks-in-a-game",
    "https://www.pro-football-reference.com/boxscores/199011110kan.htm"
   ]
+ },
+ {
+  "id": "cap-13",
+  "format": "cap",
+  "sport": "nfl",
+  "who": "a Jets fan",
+  "send": "Send this to a Jets fan. He's seen every one of them start.",
+  "reason": "tease",
+  "hook": "Jets fans only. One of these starting quarterbacks never existed.",
+  "group": "Jets starting QBs",
+  "names": [
+   {
+    "name": "Kellen Clemens",
+    "line": "Started at QB · 2007"
+   },
+   {
+    "name": "Brooks Bollinger",
+    "line": "Started at QB · 2005"
+   },
+   {
+    "name": "Brady Kettering",
+    "line": "Started at QB · 2006"
+   },
+   {
+    "name": "Quincy Carter",
+    "line": "Started at QB · 2004"
+   }
+  ],
+  "fake": 2,
+  "proof": "Quincy Carter started 3 games for the 2004 Jets.",
+  "ask": "Which one did you pick? Be honest.",
+  "sources": [
+   "https://www.pro-football-reference.com/teams/nyj/2004.htm",
+   "https://www.pro-football-reference.com/teams/nyj/2005.htm",
+   "https://www.pro-football-reference.com/teams/nyj/2007.htm",
+   "https://en.wikipedia.org/wiki/List_of_New_York_Jets_starting_quarterbacks"
+  ]
+ },
+ {
+  "id": "cap-14",
+  "format": "cap",
+  "sport": "nba",
+  "who": "a Spurs fan",
+  "send": "Send this to a Spurs fan who says he knows the whole 2014 bench.",
+  "reason": "tease",
+  "hook": "The 2014 Spurs beat the Heat 4-1. One of these four was never on that team.",
+  "group": "2014 Spurs: the title bench",
+  "names": [
+   {
+    "name": "Trent Haskell",
+    "line": "F · 2014 Spurs"
+   },
+   {
+    "name": "Matt Bonner",
+    "line": "F · 2014 Spurs"
+   },
+   {
+    "name": "Aron Baynes",
+    "line": "C · 2014 Spurs"
+   },
+   {
+    "name": "Jeff Ayres",
+    "line": "F/C · 2014 Spurs"
+   }
+  ],
+  "fake": 0,
+  "proof": "Matt Bonner won two titles with the Spurs, in 2007 and 2014.",
+  "ask": "Which one did you pick? Be honest.",
+  "sources": [
+   "https://www.basketball-reference.com/teams/SAS/2014.html",
+   "https://www.basketball-reference.com/players/b/bonnema01.html",
+   "https://en.wikipedia.org/wiki/2013%E2%80%9314_San_Antonio_Spurs_season"
+  ]
+ },
+ {
+  "id": "cap-15",
+  "format": "cap",
+  "sport": "mlb",
+  "who": "a Red Sox fan",
+  "send": "Send this to a Red Sox fan who says he never doubted them in 2004.",
+  "reason": "tease",
+  "hook": "2004 Red Sox. Curse broken. One of these four never played for that team.",
+  "group": "The 2004 champion Red Sox",
+  "names": [
+   {
+    "name": "Mark Bellhorn",
+    "line": "2B · 2004 Red Sox"
+   },
+   {
+    "name": "Pokey Reese",
+    "line": "SS · 2004 Red Sox"
+   },
+   {
+    "name": "Gabe Kapler",
+    "line": "OF · 2004 Red Sox"
+   },
+   {
+    "name": "Derek Halvorsen",
+    "line": "P · 2004 Red Sox"
+   }
+  ],
+  "fake": 3,
+  "proof": "Mark Bellhorn homered in Game 1 of the 2004 World Series.",
+  "ask": "Which one did you pick? Be honest.",
+  "sources": [
+   "https://www.baseball-reference.com/teams/BOS/2004.shtml",
+   "https://www.baseball-reference.com/boxes/BOS/BOS200410230.shtml",
+   "https://en.wikipedia.org/wiki/2004_World_Series"
+  ]
+ },
+ {
+  "id": "cap-16",
+  "format": "cap",
+  "sport": "nfl",
+  "who": "a Dolphins fan",
+  "send": "Send this to a Dolphins fan. Ask him about 2007.",
+  "reason": "tease",
+  "hook": "The 1-15 Dolphins started three quarterbacks. Here are four.",
+  "group": "QBs who started for 1-15 Miami",
+  "names": [
+   {
+    "name": "Trent Green",
+    "line": "QB · 2007 Dolphins"
+   },
+   {
+    "name": "Corey Whitfield",
+    "line": "QB · 2007 Dolphins"
+   },
+   {
+    "name": "Cleo Lemon",
+    "line": "QB · 2007 Dolphins"
+   },
+   {
+    "name": "John Beck",
+    "line": "QB · 2007 Dolphins"
+   }
+  ],
+  "fake": 1,
+  "proof": "John Beck started 4 games for the 1-15 Dolphins.",
+  "ask": "Which one did you pick? Be honest.",
+  "sources": [
+   "https://www.pro-football-reference.com/teams/mia/2007.htm",
+   "https://www.pro-football-reference.com/teams/mia/2007_roster.htm",
+   "https://en.wikipedia.org/wiki/List_of_Miami_Dolphins_starting_quarterbacks"
+  ]
  }
 ]
