@@ -2964,5 +2964,1255 @@
    "https://www.nfl.com/news/tyree-makes-catch-of-a-lifetime-helps-giants-rally-past-patriot-09000d5d8067df0e",
    "https://www.espn.com/nfl/story?id=3229484"
   ]
+ },
+ {
+  "id": "replay-06",
+  "format": "replay",
+  "title": "Second and Goal",
+  "kicker": "SUPER BOWL XLIX · FEB 1, 2015",
+  "sport": "nfl",
+  "field": "football",
+  "direction": 1,
+  "headline": "2ND AND GOAL FROM THE 1.\n*THEY THREW IT.*",
+  "hook": "Rebuilt in 3D from the play-by-play (positions approximate). Super Bowl, Seahawks down 28–24, second and goal from the 1, 26 seconds left.",
+  "teams": {
+   "a": {
+    "abbr": "SEA",
+    "color": "#002244",
+    "trim": "#69be28"
+   },
+   "b": {
+    "abbr": "NE",
+    "color": "#c60c30",
+    "trim": "#b0b7bc"
+   }
+  },
+  "endzones": {
+   "left": "#002244",
+   "right": "#c60c30"
+  },
+  "bug": {
+   "a": 24,
+   "b": 28,
+   "clock": "4TH 0:26"
+  },
+  "play": {
+   "actors": [
+    {
+     "name": "butler",
+     "team": "b",
+     "role": "carrier",
+     "keys": [
+      [
+       0,
+       104.0,
+       15.5
+      ],
+      [
+       0.6,
+       103.4,
+       16.2
+      ],
+      [
+       1.3,
+       102.4,
+       18.4
+      ],
+      [
+       1.95,
+       101.1,
+       21.2
+      ],
+      [
+       2.4,
+       101.6,
+       22.6
+      ],
+      [
+       3.4,
+       103.2,
+       24.2
+      ]
+     ]
+    },
+    {
+     "name": "wilson",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       94.0,
+       26.7
+      ],
+      [
+       0.5,
+       94.0,
+       26.7
+      ],
+      [
+       1.0,
+       93.6,
+       25.8
+      ],
+      [
+       1.6,
+       93.8,
+       25.4
+      ],
+      [
+       3.4,
+       94.4,
+       25.0
+      ]
+     ]
+    },
+    {
+     "name": "lynch",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       94.0,
+       29.3
+      ],
+      [
+       0.6,
+       94.3,
+       29.6
+      ],
+      [
+       1.6,
+       96.0,
+       30.5
+      ],
+      [
+       3.4,
+       96.6,
+       30.0
+      ]
+     ]
+    },
+    {
+     "name": "lockette",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       98.0,
+       11.6
+      ],
+      [
+       0.5,
+       98.7,
+       13.0
+      ],
+      [
+       1.2,
+       99.8,
+       17.0
+      ],
+      [
+       1.95,
+       100.9,
+       20.8
+      ],
+      [
+       2.4,
+       101.2,
+       21.8
+      ],
+      [
+       3.4,
+       101.0,
+       22.4
+      ]
+     ]
+    },
+    {
+     "name": "kearse",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       98.6,
+       13.6
+      ],
+      [
+       0.6,
+       99.6,
+       13.6
+      ],
+      [
+       1.6,
+       100.0,
+       13.4
+      ],
+      [
+       3.4,
+       100.4,
+       13.6
+      ]
+     ]
+    },
+    {
+     "name": "browner",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       100.4,
+       13.4
+      ],
+      [
+       0.6,
+       100.2,
+       13.6
+      ],
+      [
+       1.6,
+       100.6,
+       13.6
+      ],
+      [
+       3.4,
+       101.0,
+       13.8
+      ]
+     ]
+    },
+    {
+     "name": "o1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       98.4,
+       21.9
+      ],
+      [
+       3.0,
+       98.9,
+       22.2
+      ]
+     ]
+    },
+    {
+     "name": "o2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       98.4,
+       24.3
+      ],
+      [
+       3.0,
+       99.0,
+       24.6
+      ]
+     ]
+    },
+    {
+     "name": "o3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       98.6,
+       26.7
+      ],
+      [
+       3.0,
+       99.1,
+       26.9
+      ]
+     ]
+    },
+    {
+     "name": "o4",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       98.4,
+       29.1
+      ],
+      [
+       3.0,
+       98.9,
+       29.5
+      ]
+     ]
+    },
+    {
+     "name": "o5",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       98.4,
+       31.5
+      ],
+      [
+       3.0,
+       98.8,
+       32.0
+      ]
+     ]
+    },
+    {
+     "name": "w1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       98.6,
+       45.0
+      ],
+      [
+       2.0,
+       102.5,
+       44.0
+      ]
+     ]
+    },
+    {
+     "name": "d1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       100.2,
+       22.5
+      ],
+      [
+       3.0,
+       99.8,
+       23.5
+      ]
+     ]
+    },
+    {
+     "name": "d2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       100.2,
+       25.6
+      ],
+      [
+       3.0,
+       99.8,
+       26.4
+      ]
+     ]
+    },
+    {
+     "name": "d3",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       100.2,
+       28.6
+      ],
+      [
+       3.0,
+       99.8,
+       29.4
+      ]
+     ]
+    },
+    {
+     "name": "d4",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       100.4,
+       32.4
+      ],
+      [
+       3.0,
+       99.4,
+       33.4
+      ]
+     ]
+    },
+    {
+     "name": "lb1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       103.2,
+       24.0
+      ],
+      [
+       1.2,
+       101.6,
+       26.0
+      ],
+      [
+       3.4,
+       101.2,
+       25.5
+      ]
+     ]
+    },
+    {
+     "name": "lb2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       103.2,
+       31.0
+      ],
+      [
+       1.2,
+       101.4,
+       30.0
+      ],
+      [
+       3.4,
+       100.8,
+       29.5
+      ]
+     ]
+    },
+    {
+     "name": "cb2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       100.8,
+       44.0
+      ],
+      [
+       2.0,
+       103.2,
+       43.0
+      ],
+      [
+       3.4,
+       103.8,
+       41.0
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     0,
+     99.0,
+     26.7,
+     0.3
+    ],
+    [
+     0.45,
+     94.0,
+     26.7,
+     1.2
+    ],
+    [
+     0.45,
+     "held",
+     "wilson"
+    ],
+    [
+     1.45,
+     93.7,
+     25.6,
+     2.0,
+     0.9
+    ],
+    [
+     1.95,
+     101.1,
+     21.2,
+     1.4
+    ],
+    [
+     1.95,
+     "held",
+     "butler"
+    ]
+   ],
+   "trail": {
+    "actor": "butler",
+    "from": 0.9,
+    "color": "#ffd23f"
+   },
+   "marks": [
+    {
+     "x": 99,
+     "color": "#4b92db",
+     "from": 0
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "Seahawks down twenty-eight to twenty-four. Second and goal from the one. Twenty-six seconds left.",
+    "cap": "Seahawks down *28–24.* *2nd and goal* from the 1. *0:26* left.",
+    "play": [
+     0,
+     0
+    ],
+    "camfix": [
+     [
+      79,
+      24,
+      9
+     ],
+     [
+      100,
+      22,
+      1
+     ],
+     30
+    ]
+   },
+   {
+    "say": "They have Marshawn Lynch. They throw it.",
+    "cap": "They have *Marshawn Lynch.* They *throw it.*",
+    "play": [
+     0,
+     1.6
+    ],
+    "cam": "broadcast",
+    "focus": [
+     97,
+     22
+    ]
+   },
+   {
+    "say": "Undrafted rookie Malcolm Butler jumps the route.",
+    "cap": "Undrafted rookie *Malcolm Butler* jumps the route.",
+    "play": [
+     1.6,
+     2.1
+    ],
+    "cam": "low",
+    "focus": "butler"
+   },
+   {
+    "say": "Interception. Patriots win, twenty-eight to twenty-four.",
+    "cap": "*INTERCEPTION.* Patriots win *28–24.*",
+    "play": [
+     2.1,
+     3.4
+    ],
+    "cam": "low",
+    "focus": "butler",
+    "stamp": "INTERCEPTED",
+    "bug": {
+     "clock": "4TH 0:20"
+    },
+    "crowd": true
+   },
+   {
+    "say": "One yard. Three tries left. Worst call ever, or just bad luck?",
+    "cap": "*One yard.* Three tries left. *Worst call ever,* or bad luck?",
+    "play": [
+     3.4,
+     3.4
+    ],
+    "cam": "wide"
+   }
+  ],
+  "ask_short": "WORST CALL EVER?",
+  "ask": "Worst call ever, or just bad luck? Comment 👇",
+  "who": "a Seahawks fan",
+  "send": "Send this to a Seahawks fan. One yard.",
+  "sources": [
+   "https://github.com/nflverse/nflverse-data/releases/tag/pbp",
+   "https://bleacherreport.com/articles/2351199-butler-becomes-1st-undrafted-rookie-with-interception-in-super-bowl",
+   "https://www.pff.com/news/analysis-notebook-super-bowl-xlix-that-play",
+   "https://www.nfl.com/news/butler-s-late-int-lifts-patriots-to-fourth-super-bowl-title-0ap3000000467455"
+  ]
+ },
+ {
+  "id": "replay-07",
+  "format": "replay",
+  "title": "The Prayer at Jordan-Hare",
+  "kicker": "AUBURN VS GEORGIA · NOV 16, 2013",
+  "sport": "cfb",
+  "field": "football",
+  "direction": 1,
+  "headline": "4TH AND 18. DOWN 1.\n*TIPPED. CAUGHT. GONE.*",
+  "hook": "Rebuilt in 3D from the play-by-play (positions approximate). Auburn down 38–37, fourth and 18 from its own 27, 36 seconds left.",
+  "teams": {
+   "a": {
+    "abbr": "AUB",
+    "color": "#0c2340",
+    "trim": "#e87722"
+   },
+   "b": {
+    "abbr": "UGA",
+    "color": "#ba0c2f",
+    "trim": "#000000"
+   }
+  },
+  "endzones": {
+   "left": "#0c2340",
+   "right": "#0c2340"
+  },
+  "bug": {
+   "a": 37,
+   "b": 38,
+   "clock": "4TH 0:36"
+  },
+  "counter": {
+   "label": "YARDS",
+   "actor": "louis",
+   "x0": 27,
+   "sign": 1,
+   "max": 73
+  },
+  "play": {
+   "actors": [
+    {
+     "name": "louis",
+     "team": "a",
+     "role": "carrier",
+     "keys": [
+      [
+       0,
+       26.4,
+       40.0
+      ],
+      [
+       1.2,
+       34.0,
+       38.5
+      ],
+      [
+       2.6,
+       50.0,
+       34.0
+      ],
+      [
+       3.8,
+       66.0,
+       30.0
+      ],
+      [
+       4.6,
+       76.5,
+       27.8
+      ],
+      [
+       5.0,
+       81.5,
+       27.4
+      ],
+      [
+       5.45,
+       86.0,
+       27.2
+      ],
+      [
+       5.9,
+       91.0,
+       27.0
+      ],
+      [
+       6.7,
+       100.5,
+       26.8
+      ],
+      [
+       7.3,
+       104.0,
+       26.6
+      ]
+     ]
+    },
+    {
+     "name": "marshall",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       22.0,
+       26.7
+      ],
+      [
+       0.9,
+       17.5,
+       26.4
+      ],
+      [
+       1.6,
+       17.2,
+       26.0
+      ],
+      [
+       2.1,
+       20.0,
+       26.2
+      ],
+      [
+       2.4,
+       20.3,
+       26.2
+      ],
+      [
+       7.3,
+       23.0,
+       27.0
+      ]
+     ]
+    },
+    {
+     "name": "matthews",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       52.0,
+       32.0
+      ],
+      [
+       1.5,
+       60.0,
+       31.0
+      ],
+      [
+       3.0,
+       70.0,
+       29.4
+      ],
+      [
+       4.4,
+       77.0,
+       28.6
+      ],
+      [
+       4.7,
+       78.0,
+       28.4
+      ],
+      [
+       5.6,
+       82.5,
+       28.6
+      ],
+      [
+       7.3,
+       92.0,
+       28.0
+      ]
+     ]
+    },
+    {
+     "name": "harveyclemons",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       50.0,
+       21.0
+      ],
+      [
+       1.5,
+       58.0,
+       22.5
+      ],
+      [
+       3.0,
+       68.0,
+       24.5
+      ],
+      [
+       4.4,
+       76.6,
+       26.0
+      ],
+      [
+       4.7,
+       77.4,
+       26.4
+      ],
+      [
+       5.6,
+       81.0,
+       25.0
+      ],
+      [
+       7.3,
+       90.0,
+       25.5
+      ]
+     ]
+    },
+    {
+     "name": "w2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       26.4,
+       12.0
+      ],
+      [
+       2.0,
+       44.0,
+       13.0
+      ],
+      [
+       4.6,
+       66.0,
+       17.0
+      ],
+      [
+       7.3,
+       82.0,
+       22.0
+      ]
+     ]
+    },
+    {
+     "name": "w3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       26.0,
+       46.0
+      ],
+      [
+       2.0,
+       40.0,
+       47.0
+      ],
+      [
+       4.6,
+       58.0,
+       43.0
+      ],
+      [
+       7.3,
+       70.0,
+       36.0
+      ]
+     ]
+    },
+    {
+     "name": "cb1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       34.0,
+       12.5
+      ],
+      [
+       2.0,
+       46.0,
+       13.5
+      ],
+      [
+       4.6,
+       64.0,
+       18.0
+      ],
+      [
+       7.3,
+       79.0,
+       22.0
+      ]
+     ]
+    },
+    {
+     "name": "cb2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       34.0,
+       40.5
+      ],
+      [
+       2.0,
+       44.0,
+       38.0
+      ],
+      [
+       4.6,
+       62.0,
+       33.0
+      ],
+      [
+       7.3,
+       80.0,
+       30.0
+      ]
+     ]
+    },
+    {
+     "name": "s3",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       40.0,
+       46.0
+      ],
+      [
+       2.0,
+       46.0,
+       45.0
+      ],
+      [
+       4.6,
+       60.0,
+       40.0
+      ],
+      [
+       7.3,
+       72.0,
+       33.0
+      ]
+     ]
+    },
+    {
+     "name": "o1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       26.4,
+       21.9
+      ],
+      [
+       3.0,
+       25.2,
+       22.0
+      ]
+     ]
+    },
+    {
+     "name": "o2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       26.4,
+       24.3
+      ],
+      [
+       3.0,
+       25.0,
+       24.4
+      ]
+     ]
+    },
+    {
+     "name": "o3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       26.6,
+       26.7
+      ],
+      [
+       3.0,
+       25.0,
+       26.7
+      ]
+     ]
+    },
+    {
+     "name": "o4",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       26.4,
+       29.1
+      ],
+      [
+       3.0,
+       25.0,
+       29.0
+      ]
+     ]
+    },
+    {
+     "name": "o5",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       26.4,
+       31.5
+      ],
+      [
+       3.0,
+       25.2,
+       31.4
+      ]
+     ]
+    },
+    {
+     "name": "d1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       28.2,
+       23.0
+      ],
+      [
+       2.4,
+       25.8,
+       22.5
+      ],
+      [
+       7.3,
+       25.0,
+       22.0
+      ]
+     ]
+    },
+    {
+     "name": "d2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       28.2,
+       26.0
+      ],
+      [
+       2.4,
+       25.6,
+       26.0
+      ],
+      [
+       7.3,
+       25.0,
+       26.0
+      ]
+     ]
+    },
+    {
+     "name": "d3",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       28.2,
+       30.0
+      ],
+      [
+       2.4,
+       25.8,
+       30.5
+      ],
+      [
+       7.3,
+       25.0,
+       31.0
+      ]
+     ]
+    },
+    {
+     "name": "lb1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       36.0,
+       26.0
+      ],
+      [
+       2.4,
+       38.0,
+       27.0
+      ],
+      [
+       7.3,
+       48.0,
+       27.0
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     0,
+     27.0,
+     26.7,
+     0.3
+    ],
+    [
+     0.4,
+     22.0,
+     26.7,
+     1.2
+    ],
+    [
+     0.4,
+     "held",
+     "marshall"
+    ],
+    [
+     2.4,
+     20.3,
+     26.2,
+     2.1,
+     17
+    ],
+    [
+     4.6,
+     77.6,
+     27.0,
+     3.0,
+     0.3
+    ],
+    [
+     4.95,
+     81.2,
+     27.5,
+     2.2,
+     1.0
+    ],
+    [
+     5.3,
+     85.2,
+     27.3,
+     1.4,
+     0.6
+    ],
+    [
+     5.6,
+     87.8,
+     27.2,
+     1.2
+    ],
+    [
+     5.6,
+     "held",
+     "louis"
+    ]
+   ],
+   "trail": {
+    "actor": "louis",
+    "from": 4.6,
+    "color": "#ffd23f"
+   },
+   "marks": [
+    {
+     "x": 27,
+     "color": "#4b92db",
+     "from": 0
+    },
+    {
+     "x": 45,
+     "color": "#ffd23f",
+     "from": 0
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "Auburn down thirty-eight to thirty-seven. Fourth and eighteen. Thirty-six seconds left.",
+    "cap": "Auburn down *38–37.* *4th and 18.* *0:36* left.",
+    "play": [
+     0,
+     0
+    ],
+    "camfix": [
+     [
+      10,
+      26.7,
+      9
+     ],
+     [
+      55,
+      24,
+      2
+     ],
+     30
+    ]
+   },
+   {
+    "say": "Nick Marshall throws it deep down the middle.",
+    "cap": "*Nick Marshall* throws it *deep down the middle.*",
+    "play": [
+     0,
+     3.2
+    ],
+    "cam": "broadcast",
+    "focus": [
+     30,
+     26.7
+    ],
+    "ease": true
+   },
+   {
+    "say": "Two Georgia defenders go up. One of them tips it.",
+    "cap": "*Two Georgia defenders* go up. One of them *tips it.*",
+    "play": [
+     3.2,
+     4.75
+    ],
+    "cam": "skycam",
+    "focus": "louis"
+   },
+   {
+    "say": "Ricardo Louis juggles it, and holds on.",
+    "cap": "*Ricardo Louis* juggles it... and *holds on.*",
+    "play": [
+     4.75,
+     5.9
+    ],
+    "cam": "chase",
+    "focus": "louis"
+   },
+   {
+    "say": "Seventy-three yards. Touchdown, with twenty-five seconds left. Auburn holds on, forty-three to thirty-eight.",
+    "cap": "*73 yards.* *TOUCHDOWN* with 0:25 left. Auburn holds on, *43–38.*",
+    "play": [
+     5.9,
+     7.3
+    ],
+    "cam": "low",
+    "focus": "louis",
+    "counter": true,
+    "stamp": "TOUCHDOWN",
+    "bug": {
+     "a": 43,
+     "clock": "4TH 0:25"
+    },
+    "crowd": true
+   },
+   {
+    "say": "Two weeks later, Auburn did it again with the Kick Six.",
+    "cap": "Two weeks later, Auburn did it again: *the Kick Six.*",
+    "play": [
+     7.3,
+     7.3
+    ],
+    "cam": "wide",
+    "counter": true
+   }
+  ],
+  "ask_short": "LUCKIEST PLAY EVER?",
+  "ask": "Luckiest play in college football history? Comment 👇",
+  "who": "a Georgia fan",
+  "send": "Send this to a Georgia fan. Fourth and 18.",
+  "sources": [
+   "https://www.espn.com/college-football/playbyplay/_/gameId/333200002",
+   "https://en.wikipedia.org/wiki/Prayer_at_Jordan%E2%80%93Hare",
+   "https://www.foxsports.com/stories/college-football/prayer-in-jordan-hare-looms-large-over-georgias-trip-to-auburn"
+  ]
  }
 ]
