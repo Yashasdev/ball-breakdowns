@@ -2809,5 +2809,101 @@
    "https://www.pro-football-reference.com/teams/mia/2007_roster.htm",
    "https://en.wikipedia.org/wiki/List_of_Miami_Dolphins_starting_quarterbacks"
   ]
+ },
+ {
+  "id": "boxscore-11",
+  "format": "boxscore",
+  "sport": "nba",
+  "who": "the friend who says only wins matter",
+  "send": "Send this to the friend who says only wins matter.",
+  "reason": "disbelief",
+  "hook": "70 points. He was 20 years old. His team lost by 10.",
+  "stats": [
+   {
+    "v": "70",
+    "k": "POINTS"
+   },
+   {
+    "v": "120-130",
+    "k": "SUNS LOST"
+   }
+  ],
+  "context": [
+   "Devin Booker at Boston.",
+   "March 24, 2017.",
+   "The youngest player ever to score 70."
+  ],
+  "twist": "He scored 51 of the 70 in the second half.",
+  "ask": "Does 70 in a loss count as a great game?",
+  "sources": [
+   "https://www.basketball-reference.com/boxscores/201703240BOS.html",
+   "https://www.nba.com/news/devin-booker-scores-70-points-vs-celtics",
+   "https://en.wikipedia.org/wiki/List_of_NBA_single-game_scoring_leaders"
+  ]
+ },
+ {
+  "id": "boxscore-12",
+  "format": "boxscore",
+  "sport": "nhl",
+  "who": "the friend who thinks McDavid has every record",
+  "send": "Send this to the friend who thinks McDavid has every record.",
+  "reason": "disbelief",
+  "hook": "10 points in one NHL game. Nobody has done it since.",
+  "stats": [
+   {
+    "v": "10",
+    "k": "POINTS"
+   },
+   {
+    "v": "6",
+    "k": "GOALS"
+   }
+  ],
+  "context": [
+   "Darryl Sittler vs Boston.",
+   "Feb. 7, 1976. Leafs won 11-4.",
+   "Still the NHL single-game record."
+  ],
+  "twist": "Gretzky and Lemieux never had more than 8 in a game.",
+  "ask": "Will anyone ever get 10?",
+  "sources": [
+   "https://www.hockey-reference.com/boxscores/197602070TOR.html",
+   "https://records.nhl.com/records/skater-records/points/most-points-game",
+   "https://www.nhl.com/news/connor-mcdavid-auston-matthews-darryl-sittler-10-point-record-near-untouchable",
+   "https://en.wikipedia.org/wiki/List_of_players_with_eight_or_more_points_in_an_NHL_game"
+  ]
+ },
+ {
+  "id": "boxscore-13",
+  "format": "boxscore",
+  "sport": "nfl",
+  "who": "the friend who says running backs don't matter",
+  "send": "Send this to the friend who says running backs don't matter.",
+  "reason": "disbelief",
+  "hook": "296 rushing yards. As a rookie. Still the NFL record.",
+  "stats": [
+   {
+    "v": "296",
+    "k": "RUSH YARDS"
+   },
+   {
+    "v": "30",
+    "k": "CARRIES"
+   }
+  ],
+  "context": [
+   "Adrian Peterson vs San Diego.",
+   "Nov. 4, 2007. His 8th NFL game.",
+   "Still the NFL single-game record."
+  ],
+  "twist": "He broke the old record by one yard.",
+  "ask": "Will anyone ever run for 300?",
+  "sources": [
+   "https://www.pro-football-reference.com/boxscores/200711040min.htm",
+   "https://www.pro-football-reference.com/records/single-game/rushing.htm",
+   "https://www.vikings.com/news/flashback-friday-2007-vikings-35-chargers-17-15948023",
+   "https://www.mprnews.org/story/2007/11/05/petersonrecord",
+   "https://www.pro-football-reference.com/leaders/rush_yds_single_game.htm"
+  ]
  }
 ]
