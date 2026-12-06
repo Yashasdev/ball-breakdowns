@@ -2905,5 +2905,149 @@
    "https://www.mprnews.org/story/2007/11/05/petersonrecord",
    "https://www.pro-football-reference.com/leaders/rush_yds_single_game.htm"
   ]
+ },
+ {
+  "id": "pain-11",
+  "format": "pain",
+  "sport": "nba",
+  "who": "a Thunder fan",
+  "send": "Send this to a Thunder fan. Don't say anything. Just say Game 6.",
+  "reason": "tease",
+  "hook": "Up 3-1 on the 73-win Warriors. Guess how it ended.",
+  "kicker": "2016 WEST FINALS · OKC VS GSW",
+  "teams": [
+   {
+    "abbr": "OKC",
+    "color": "#ef3b24"
+   },
+   {
+    "abbr": "GSW",
+    "color": "#1d428a"
+   }
+  ],
+  "lead": {
+   "score": [
+    3,
+    1
+   ],
+   "clock": "AFTER GAME 4",
+   "line": "Up 3-1 on a 73-win team."
+  },
+  "steps": [
+   {
+    "score": [
+     3,
+     2
+    ],
+    "clock": "GAME 5 · 111-120"
+   },
+   {
+    "score": [
+     3,
+     3
+    ],
+    "clock": "GAME 6 · 101-108"
+   }
+  ],
+  "final": {
+   "score": [
+    3,
+    4
+   ],
+   "clock": "GAME 7 · 88-96"
+  },
+  "record": "Three weeks later, the Warriors blew a 3-1 lead too.",
+  "jabs": [
+   "3-2. Still up.",
+   "3-3. Home crowd gets quiet."
+  ],
+  "spoken": [
+   0,
+   1
+  ],
+  "stinger": "Up 3-1 on the Warriors. Lost three straight. Thunder fans skip 2016.",
+  "stinger_say": "Up three-one on the Warriors. Lost three straight. Thunder fans skip twenty-sixteen.",
+  "meter": "Thunder series lead",
+  "ask": "What's the worst loss your team ever took?",
+  "sources": [
+   "https://www.basketball-reference.com/playoffs/2016-nba-western-conference-finals-thunder-vs-warriors.html",
+   "https://www.basketball-reference.com/playoffs/2016-nba-finals-cavaliers-vs-warriors.html"
+  ]
+ },
+ {
+  "id": "pain-12",
+  "format": "pain",
+  "sport": "nhl",
+  "who": "a Bruins fan",
+  "send": "Send this to a Bruins fan. No message. Just type 3-0. Twice.",
+  "reason": "tease",
+  "hook": "Up 3-0 in the series. Then up 3-0 in Game 7.",
+  "kicker": "2010 EAST SEMIS · BRUINS VS FLYERS",
+  "teams": [
+   {
+    "abbr": "BOS",
+    "color": "#2b2b2b"
+   },
+   {
+    "abbr": "PHI",
+    "color": "#f74902"
+   }
+  ],
+  "lead": {
+   "score": [
+    3,
+    0
+   ],
+   "clock": "AFTER GAME 3",
+   "line": "Up 3-0 on Philly."
+  },
+  "steps": [
+   {
+    "score": [
+     3,
+     1
+    ],
+    "clock": "GAME 4 · 4-5 OT"
+   },
+   {
+    "score": [
+     3,
+     2
+    ],
+    "clock": "GAME 5 · 0-4"
+   },
+   {
+    "score": [
+     3,
+     3
+    ],
+    "clock": "GAME 6 · 1-2"
+   }
+  ],
+  "final": {
+   "score": [
+    3,
+    4
+   ],
+   "clock": "GAME 7 · 3-4"
+  },
+  "record": "Up 3-0 in Game 7 too. Philly scored the next four.",
+  "jabs": [
+   "3-1. Overtime. Whatever.",
+   "3-2. Hmm.",
+   "3-3. Oh no."
+  ],
+  "spoken": [
+   1,
+   2
+  ],
+  "stinger": "Up 3-0 in the series. Up 3-0 in Game 7. Lost both.",
+  "stinger_say": "Up three-nothing in the series. Up three-nothing in Game 7. Lost both.",
+  "meter": "Bruins series lead",
+  "ask": "What's the worst loss your team ever took?",
+  "sources": [
+   "https://www.hockey-reference.com/playoffs/2010-boston-bruins-vs-philadelphia-flyers-eastern-conference-semi-finals.html",
+   "https://www.nhl.com/gamecenter/2009030237"
+  ]
  }
 ]
