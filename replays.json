@@ -4214,5 +4214,1101 @@
    "https://en.wikipedia.org/wiki/Prayer_at_Jordan%E2%80%93Hare",
    "https://www.foxsports.com/stories/college-football/prayer-in-jordan-hare-looms-large-over-georgias-trip-to-auburn"
   ]
+ },
+ {
+  "id": "replay-08",
+  "format": "replay",
+  "title": "The longest play possible",
+  "kicker": "CARDINALS AT JAGUARS · SEP 26, 2021",
+  "sport": "nfl",
+  "field": "football",
+  "direction": 1,
+  "headline": "109 YARDS.\n*THE LONGEST PLAY POSSIBLE.*",
+  "hook": "Rebuilt in 3D from the play-by-play (positions approximate). Tied 7–7, two seconds before halftime, and Arizona tries a 68-yarder.",
+  "teams": {
+   "a": {
+    "abbr": "JAX",
+    "color": "#006778",
+    "trim": "#d7a22a"
+   },
+   "b": {
+    "abbr": "ARI",
+    "color": "#97233f",
+    "trim": "#000000"
+   }
+  },
+  "endzones": {
+   "left": "#006778",
+   "right": "#006778"
+  },
+  "bug": {
+   "a": 7,
+   "b": 7,
+   "clock": "2ND 0:02"
+  },
+  "counter": {
+   "label": "YARDS",
+   "actor": "agnew",
+   "x0": -9,
+   "sign": 1,
+   "max": 109
+  },
+  "play": {
+   "actors": [
+    {
+     "name": "agnew",
+     "team": "a",
+     "role": "carrier",
+     "keys": [
+      [
+       0,
+       -9,
+       31
+      ],
+      [
+       2.8,
+       -9,
+       31
+      ],
+      [
+       3.6,
+       -5,
+       35
+      ],
+      [
+       4.8,
+       4,
+       44
+      ],
+      [
+       6.2,
+       18,
+       50
+      ],
+      [
+       9.2,
+       52,
+       51
+      ],
+      [
+       11.7,
+       78,
+       50
+      ],
+      [
+       13.6,
+       100,
+       47
+      ],
+      [
+       14.4,
+       106,
+       46
+      ]
+     ]
+    },
+    {
+     "name": "kicker",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       57.5,
+       26.7
+      ],
+      [
+       1.0,
+       52.75,
+       27
+      ],
+      [
+       4.6,
+       24.45,
+       36
+      ],
+      [
+       7.0,
+       10.0,
+       48
+      ],
+      [
+       9.5,
+       30.0,
+       50
+      ],
+      [
+       12.0,
+       52.0,
+       49
+      ]
+     ]
+    },
+    {
+     "name": "holder",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       57.5,
+       24.7
+      ],
+      [
+       1.2,
+       53.4,
+       25
+      ],
+      [
+       4.6,
+       28.45,
+       33
+      ],
+      [
+       6.5,
+       14.0,
+       44
+      ],
+      [
+       9.0,
+       38.0,
+       46
+      ]
+     ]
+    },
+    {
+     "name": "c1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       50.5,
+       21
+      ],
+      [
+       1.2,
+       45.4,
+       22
+      ],
+      [
+       4.6,
+       20.45,
+       31
+      ],
+      [
+       6.2,
+       12.0,
+       42
+      ],
+      [
+       8.5,
+       36.0,
+       44
+      ]
+     ]
+    },
+    {
+     "name": "c2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       50.5,
+       33
+      ],
+      [
+       1.2,
+       45.4,
+       34
+      ],
+      [
+       4.6,
+       16.45,
+       42
+      ],
+      [
+       6.0,
+       16.0,
+       47
+      ],
+      [
+       9.0,
+       46.0,
+       47
+      ],
+      [
+       11.5,
+       66.0,
+       46
+      ]
+     ]
+    },
+    {
+     "name": "c3",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       50.5,
+       18
+      ],
+      [
+       1.4,
+       44.05,
+       18
+      ],
+      [
+       4.6,
+       22.45,
+       27
+      ],
+      [
+       7.0,
+       30.0,
+       38
+      ],
+      [
+       10.0,
+       58.0,
+       42
+      ]
+     ]
+    },
+    {
+     "name": "b1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       49.5,
+       24
+      ],
+      [
+       1.0,
+       50.75,
+       25
+      ],
+      [
+       2.6,
+       35.95,
+       32
+      ],
+      [
+       4.6,
+       17.45,
+       43
+      ],
+      [
+       6.0,
+       15.0,
+       47
+      ]
+     ]
+    },
+    {
+     "name": "b2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       49.5,
+       30
+      ],
+      [
+       1.0,
+       50.75,
+       30
+      ],
+      [
+       2.6,
+       33.95,
+       38
+      ],
+      [
+       4.6,
+       14.45,
+       46
+      ],
+      [
+       6.2,
+       14.0,
+       49
+      ]
+     ]
+    },
+    {
+     "name": "b3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       49.5,
+       20
+      ],
+      [
+       1.0,
+       49.75,
+       21
+      ],
+      [
+       3.0,
+       30.25,
+       30
+      ],
+      [
+       5.5,
+       22.88,
+       36
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     0,
+     57.5,
+     26.7,
+     0.3,
+     19
+    ],
+    [
+     2.8,
+     -9,
+     31,
+     1.15
+    ],
+    [
+     2.8,
+     "held",
+     "agnew"
+    ]
+   ],
+   "trail": {
+    "actor": "agnew",
+    "from": 2.9,
+    "color": "#ffd23f"
+   },
+   "marks": []
+  },
+  "beats": [
+   {
+    "say": "The longest play possible in the NFL is one hundred and nine yards.",
+    "cap": "The longest play possible in the NFL: *109 yards.*",
+    "play": [
+     0,
+     0
+    ],
+    "cam": "setup",
+    "camfix": [
+     [
+      72,
+      27,
+      7.5
+     ],
+     [
+      30,
+      28,
+      1.5
+     ],
+     28
+    ]
+   },
+   {
+    "say": "Tied at seven. Two seconds left in the half. Arizona tries a sixty-eight yard field goal.",
+    "cap": "*Tied 7–7.* *0:02* left in the half. Arizona tries a *68-yarder.*",
+    "play": [
+     0,
+     1.0
+    ],
+    "cam": "setup",
+    "dir": -1,
+    "camfix": [
+     [
+      68,
+      24,
+      5
+     ],
+     [
+      10,
+      30,
+      6
+     ],
+     30
+    ]
+   },
+   {
+    "say": "It's short. Jamal Agnew catches it nine yards deep in the end zone.",
+    "cap": "It's *short.* Jamal Agnew catches it *9 yards deep.*",
+    "play": [
+     1.0,
+     3.1
+    ],
+    "cam": "skycam",
+    "dir": -1,
+    "focus": [
+     -2,
+     30
+    ]
+   },
+   {
+    "say": "And he takes it all the way.",
+    "cap": "And he takes it *all the way...*",
+    "play": [
+     3.1,
+     10.0
+    ],
+    "cam": "chase",
+    "counter": true,
+    "bug": {
+     "clock": "2ND 0:00"
+    }
+   },
+   {
+    "say": "One hundred and nine yards. Touchdown.",
+    "cap": "*109 yards.* *TOUCHDOWN.*",
+    "play": [
+     10.0,
+     14.4
+    ],
+    "cam": "low",
+    "counter": true,
+    "stamp": "TOUCHDOWN",
+    "bug": {
+     "a": 13
+    },
+    "crowd": true
+   },
+   {
+    "say": "It's only been done three times. Cromartie in 2007. Patterson in 2013. And Agnew.",
+    "cap": "Only done *3 times:* Cromartie 2007, Patterson 2013, *Agnew 2021.*",
+    "play": [
+     14.4,
+     14.4
+    ],
+    "cam": "wide",
+    "counter": true
+   }
+  ],
+  "ask_short": "WHO DID IT BEST?",
+  "ask": "Cromartie, Patterson or Agnew: who did it best? Comment 👇",
+  "who": "a Cardinals fan",
+  "send": "Send this to a Cardinals fan. Sixty-eight yards.",
+  "sources": [
+   "https://github.com/nflverse/nflverse-data/releases/tag/pbp",
+   "https://www.espn.com/nfl/story/_/id/32285684/jacksonville-jaguars-jamal-agnew-scores-td-109-yard-kick-six-matt-prater-misses-68-yard-fg-attempt",
+   "https://www.nfl.com/news/san-diego-s-cromartie-sets-nfl-record-with-109-yard-fg-return-09000d5d803decef",
+   "https://www.si.com/nfl/2013/10/28/cordarrelle-patterson-kickoff-return-record-minnesota-vikings"
+  ]
+ },
+ {
+  "id": "replay-09",
+  "format": "replay",
+  "title": "Hail Flutie",
+  "kicker": "BOSTON COLLEGE AT MIAMI · NOV 23, 1984",
+  "sport": "cfb",
+  "field": "football",
+  "direction": 1,
+  "headline": "6 SECONDS. 48 YARDS.\n*DOWN 45–41.*",
+  "hook": "Rebuilt in 3D from the play-by-play (positions approximate). Boston College down 45–41 at the Miami 48, six seconds left.",
+  "teams": {
+   "a": {
+    "abbr": "BC",
+    "color": "#98002e",
+    "trim": "#bc9b6a"
+   },
+   "b": {
+    "abbr": "MIA",
+    "color": "#005030",
+    "trim": "#f47321"
+   }
+  },
+  "endzones": {
+   "left": "#005030",
+   "right": "#005030"
+  },
+  "bug": {
+   "a": 41,
+   "b": 45,
+   "clock": "4TH 0:06"
+  },
+  "counter": {
+   "label": "YARDS",
+   "actor": "phelan",
+   "x0": 52,
+   "sign": 1,
+   "max": 48
+  },
+  "play": {
+   "actors": [
+    {
+     "name": "phelan",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       52,
+       8
+      ],
+      [
+       2.0,
+       70,
+       12
+      ],
+      [
+       4.0,
+       92,
+       20
+      ],
+      [
+       5.0,
+       99.5,
+       25
+      ],
+      [
+       5.5,
+       101.5,
+       26
+      ],
+      [
+       6.3,
+       102.6,
+       26.3
+      ]
+     ],
+     "role": "carrier"
+    },
+    {
+     "name": "flutie",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       51,
+       26.7
+      ],
+      [
+       0.6,
+       47,
+       26.4
+      ],
+      [
+       1.6,
+       41.5,
+       22.5
+      ],
+      [
+       2.4,
+       37.5,
+       20.6
+      ],
+      [
+       2.9,
+       37.3,
+       20.4
+      ],
+      [
+       6.3,
+       39,
+       21
+      ]
+     ]
+    },
+    {
+     "name": "w2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       52,
+       4
+      ],
+      [
+       2.0,
+       70,
+       6
+      ],
+      [
+       4.0,
+       90,
+       14
+      ],
+      [
+       5.5,
+       97,
+       21
+      ]
+     ]
+    },
+    {
+     "name": "w3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       52,
+       12
+      ],
+      [
+       2.0,
+       70,
+       18
+      ],
+      [
+       4.0,
+       91,
+       26
+      ],
+      [
+       5.5,
+       98,
+       30
+      ]
+     ]
+    },
+    {
+     "name": "o1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       52,
+       21.9
+      ],
+      [
+       2.4,
+       49,
+       22
+      ]
+     ]
+    },
+    {
+     "name": "o2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       52,
+       24.3
+      ],
+      [
+       2.4,
+       48.6,
+       24.4
+      ]
+     ]
+    },
+    {
+     "name": "o3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       52,
+       26.7
+      ],
+      [
+       2.4,
+       48.5,
+       26.7
+      ]
+     ]
+    },
+    {
+     "name": "o4",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       52,
+       29.1
+      ],
+      [
+       2.4,
+       48.6,
+       29
+      ]
+     ]
+    },
+    {
+     "name": "o5",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       52,
+       31.5
+      ],
+      [
+       2.4,
+       49,
+       31.4
+      ]
+     ]
+    },
+    {
+     "name": "d1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       53.6,
+       22.5
+      ],
+      [
+       1.4,
+       48,
+       22
+      ],
+      [
+       2.9,
+       40,
+       21.5
+      ],
+      [
+       4.0,
+       39,
+       21.5
+      ]
+     ]
+    },
+    {
+     "name": "d2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       53.6,
+       26
+      ],
+      [
+       1.6,
+       48,
+       25
+      ],
+      [
+       2.9,
+       41,
+       23.5
+      ],
+      [
+       4.0,
+       40.5,
+       23
+      ]
+     ]
+    },
+    {
+     "name": "d3",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       53.6,
+       30
+      ],
+      [
+       1.8,
+       48.5,
+       29
+      ],
+      [
+       2.9,
+       43,
+       26
+      ],
+      [
+       4.0,
+       42,
+       25
+      ]
+     ]
+    },
+    {
+     "name": "s1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       75,
+       20
+      ],
+      [
+       2.0,
+       84,
+       21
+      ],
+      [
+       4.0,
+       94,
+       23
+      ],
+      [
+       5.5,
+       99,
+       24.2
+      ]
+     ]
+    },
+    {
+     "name": "s2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       75,
+       33
+      ],
+      [
+       2.0,
+       84,
+       31
+      ],
+      [
+       4.0,
+       95,
+       28.5
+      ],
+      [
+       5.5,
+       99.2,
+       27.4
+      ]
+     ]
+    },
+    {
+     "name": "cb1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       58,
+       5
+      ],
+      [
+       2.0,
+       74,
+       8
+      ],
+      [
+       4.0,
+       92,
+       17
+      ],
+      [
+       5.5,
+       97.8,
+       22
+      ]
+     ]
+    },
+    {
+     "name": "cb2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       58,
+       11
+      ],
+      [
+       2.0,
+       74,
+       15
+      ],
+      [
+       4.0,
+       93,
+       22
+      ],
+      [
+       5.5,
+       98.5,
+       25.4
+      ]
+     ]
+    },
+    {
+     "name": "cb3",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       58,
+       15
+      ],
+      [
+       2.0,
+       74,
+       20
+      ],
+      [
+       4.0,
+       93,
+       28
+      ],
+      [
+       5.5,
+       98,
+       29.5
+      ]
+     ]
+    },
+    {
+     "name": "lb1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       60,
+       26
+      ],
+      [
+       2.0,
+       72,
+       25
+      ],
+      [
+       4.0,
+       90,
+       26
+      ],
+      [
+       5.5,
+       96.5,
+       26.5
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     0,
+     52,
+     26.7,
+     0.3
+    ],
+    [
+     0.3,
+     51,
+     26.7,
+     1.2
+    ],
+    [
+     0.3,
+     "held",
+     "flutie"
+    ],
+    [
+     2.9,
+     37.3,
+     20.4,
+     2.1,
+     24
+    ],
+    [
+     5.5,
+     101.5,
+     26,
+     1.4
+    ],
+    [
+     5.5,
+     "held",
+     "phelan"
+    ]
+   ],
+   "trail": {
+    "actor": "flutie",
+    "from": 0.3,
+    "color": "#ffd23f"
+   },
+   "marks": [
+    {
+     "x": 52,
+     "color": "#4b92db",
+     "from": 0
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "Boston College down forty-five to forty-one. Six seconds left. Forty-eight yards to go.",
+    "cap": "Boston College down *45–41.* *0:06* left. *48 yards* to go.",
+    "play": [
+     0,
+     0
+    ],
+    "camfix": [
+     [
+      34,
+      26.7,
+      9
+     ],
+     [
+      80,
+      24,
+      2
+     ],
+     30
+    ]
+   },
+   {
+    "say": "Doug Flutie scrambles back and throws it as far as he can.",
+    "cap": "*Doug Flutie* scrambles back and throws it *as far as he can.*",
+    "play": [
+     0,
+     3.1
+    ],
+    "cam": "broadcast",
+    "focus": [
+     44,
+     24
+    ],
+    "ease": true
+   },
+   {
+    "say": "Everyone is at the goal line. The ball sails over all of them.",
+    "cap": "Everyone is at the goal line. It sails *over all of them.*",
+    "play": [
+     3.1,
+     5.3
+    ],
+    "cam": "skycam",
+    "focus": "phelan"
+   },
+   {
+    "say": "Gerard Phelan catches it. Touchdown. Boston College wins forty-seven to forty-five.",
+    "cap": "*Gerard Phelan* catches it. *TOUCHDOWN.* BC wins *47–45.*",
+    "play": [
+     5.3,
+     6.3
+    ],
+    "cam": "chase",
+    "focus": "phelan",
+    "counter": true,
+    "stamp": "TOUCHDOWN",
+    "bug": {
+     "a": 47,
+     "clock": "FINAL"
+    },
+    "crowd": true
+   },
+   {
+    "say": "Flutie won the Heisman that season.",
+    "cap": "Flutie won the *Heisman* that season.",
+    "play": [
+     6.3,
+     6.3
+    ],
+    "cam": "wide"
+   }
+  ],
+  "ask_short": "BEST HAIL MARY EVER?",
+  "ask": "Best Hail Mary in college football history? Comment 👇",
+  "who": "a Miami fan",
+  "send": "Send this to a Miami fan. Six seconds left.",
+  "sources": [
+   "https://www.espn.com/ncf/features/heisman/_/year/1984/set/6",
+   "https://en.wikipedia.org/wiki/Hail_Flutie",
+   "https://www.cbssports.com/college-football/news/four-sides-of-the-story-hail-flutie-on-cbs-looks-at-doug-fluties-unforgettable-td-pass-to-beat-miami"
+  ]
  }
 ]

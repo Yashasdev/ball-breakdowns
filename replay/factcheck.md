@@ -300,3 +300,19 @@ Geometry:
 Sources: https://www.espn.com/ncf/features/heisman/_/year/1984/set/6 ;
 https://en.wikipedia.org/wiki/Hail_Flutie (pointer to AP "'Hail Mary' decides it, 47-45" and SI "It wasn't a fluke. It was a Flutie," Dec 3, 1984) ;
 https://www.cbssports.com/college-football/news/four-sides-of-the-story-hail-flutie-on-cbs-looks-at-doug-fluties-unforgettable-td-pass-to-beat-miami
+
+---
+
+## replay-08 rewrite (Dec 8, 2026): one play shown, Agnew's 109 (Cardinals at Jaguars, Sep 26, 2021)
+
+The draft listed three plays; the replay shows one (Agnew: the best-sourced geometry, same shape as replay-01) and
+names the other two at the end. Blind re-check Dec 8, 2026 (separate agent, nflverse 1999-2026 + ESPN + CBS): 7/7 TRUE.
+
+| # | Line | Verdict | Note |
+|---|------|---------|------|
+| 1 | The longest play possible in the NFL is 109 yards | TRUE | The longest the official stats can record (NGS had Agnew running ~121). |
+| 2 | Tied at seven, two seconds left in the half | TRUE | 7-7, snap at 0:02 after a Jaguars timeout. |
+| 3 | Arizona tries a 68-yard field goal | TRUE | Matt Prater. |
+| 4 | It's short; Agnew catches it nine yards deep | TRUE | At JAX -9, feet just in front of the end line. |
+| 5 | 109 yards, touchdown (up his left sideline) | TRUE | ESPN. Halftime 13-7 (PAT wide left). |
+| 6 | Done three times: Cromartie 2007, Patterson 2013, Agnew | TRUE | Only three 109-yard plays 1999 to Dec 7, 2026; nothing over 105 since 2021. |
