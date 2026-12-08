@@ -379,6 +379,44 @@
   ]
  },
  {
+  "id": "guess-13",
+  "format": "guess",
+  "sport": "nba",
+  "answer": "Dwyane Wade",
+  "clues": [
+   "Played college ball at Marquette",
+   "Picked 5th overall in the 2003 draft",
+   "2006 NBA Finals MVP",
+   "Won 3 titles with Miami",
+   "13-time All-Star"
+  ],
+  "payoff": "Three rings, all with Miami.",
+  "ask": "Best shooting guard not named Jordan? Make your case",
+  "sources": [
+   "https://www.basketball-reference.com/players/w/wadedw01.html",
+   "https://en.wikipedia.org/wiki/Dwyane_Wade"
+  ]
+ },
+ {
+  "id": "guess-14",
+  "format": "guess",
+  "sport": "nfl",
+  "answer": "Peyton Manning",
+  "clues": [
+   "Played college ball at Tennessee",
+   "Son of an NFL quarterback",
+   "No. 1 overall pick in 1998",
+   "Won Super Bowls XLI and 50",
+   "Record 5 NFL MVP awards"
+  ],
+  "payoff": "Five MVPs, two rings, two teams.",
+  "ask": "Best regular-season QB ever? Make your case",
+  "sources": [
+   "https://www.pro-football-reference.com/players/M/MannPe00.htm",
+   "https://en.wikipedia.org/wiki/Peyton_Manning"
+  ]
+ },
+ {
   "id": "hilo-01",
   "format": "hilo",
   "sport": "nba",
@@ -2808,6 +2846,76 @@
    "https://www.pro-football-reference.com/teams/mia/2007.htm",
    "https://www.pro-football-reference.com/teams/mia/2007_roster.htm",
    "https://en.wikipedia.org/wiki/List_of_Miami_Dolphins_starting_quarterbacks"
+  ]
+ },
+ {
+  "id": "cap-17",
+  "format": "cap",
+  "sport": "nba",
+  "who": "a Warriors fan",
+  "send": "Send this to a Warriors fan. Ask him about 3-1.",
+  "reason": "tease",
+  "hook": "The Cavs came back from 3-1 in 2016. One of these four never played for them.",
+  "group": "The 2016 champion Cavs",
+  "names": [
+   {
+    "name": "Richard Jefferson",
+    "line": "Forward · 2016 Cavs"
+   },
+   {
+    "name": "Matthew Dellavedova",
+    "line": "Guard · 2016 Cavs"
+   },
+   {
+    "name": "Terrance Whitlow",
+    "line": "Guard · 2016 Cavs"
+   },
+   {
+    "name": "Channing Frye",
+    "line": "Forward · 2016 Cavs"
+   }
+  ],
+  "fake": 2,
+  "proof": "Channing Frye played in the 2016 Finals for Cleveland.",
+  "ask": "Which one did you pick? Be honest.",
+  "sources": [
+   "https://www.basketball-reference.com/teams/CLE/2016.html",
+   "https://en.wikipedia.org/wiki/2016_NBA_Finals"
+  ]
+ },
+ {
+  "id": "cap-18",
+  "format": "cap",
+  "sport": "nfl",
+  "who": "a Falcons fan",
+  "send": "Send this to a Falcons fan. 28-3.",
+  "reason": "tease",
+  "hook": "The Falcons led 28-3 in the Super Bowl. One of these four never played for them.",
+  "group": "The 2016 Falcons",
+  "names": [
+   {
+    "name": "Jalen Merriweather",
+    "line": "WR · 2016 Falcons"
+   },
+   {
+    "name": "Taylor Gabriel",
+    "line": "WR · 2016 Falcons"
+   },
+   {
+    "name": "Tevin Coleman",
+    "line": "RB · 2016 Falcons"
+   },
+   {
+    "name": "Austin Hooper",
+    "line": "TE · 2016 Falcons"
+   }
+  ],
+  "fake": 0,
+  "proof": "Taylor Gabriel caught 6 touchdowns for the 2016 Falcons.",
+  "ask": "Which one did you pick? Be honest.",
+  "sources": [
+   "https://www.pro-football-reference.com/teams/atl/2016.htm",
+   "https://en.wikipedia.org/wiki/Super_Bowl_LI"
   ]
  },
  {
