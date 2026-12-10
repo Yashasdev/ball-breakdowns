@@ -1,4 +1,4 @@
-# 3D Replay fact-check (replay-01 to replay-09)
+# 3D Replay fact-check (replay-01 to replay-11)
 
 Checked Dec 2, 2026. NFL plays were checked against the official NFL play-by-play (GSIS text, as published in the
 nflverse `play_by_play_<season>.csv.gz` releases: https://github.com/nflverse/nflverse-data/releases/tag/pbp).
@@ -316,3 +316,30 @@ names the other two at the end. Blind re-check Dec 8, 2026 (separate agent, nflv
 | 4 | It's short; Agnew catches it nine yards deep | TRUE | At JAX -9, feet just in front of the end line. |
 | 5 | 109 yards, touchdown (up his left sideline) | TRUE | ESPN. Halftime 13-7 (PAT wide left). |
 | 6 | Done three times: Cromartie 2007, Patterson 2013, Agnew | TRUE | Only three 109-yard plays 1999 to Dec 7, 2026; nothing over 105 since 2021. |
+
+---
+
+## replay-10 The Minneapolis Miracle and replay-11 The Catch (blind check Dec 10, 2026)
+
+Separate agent, no access to our drafts' sources: ESPN game API + nflverse 2017 pbp (R10), 49ers.com / ESPN Classic /
+NFL.com / Deseret News AP archive (R11). Pro-Football-Reference returned 403.
+
+| Item | # | Line | Verdict | Note |
+|------|---|------|---------|------|
+| 10 | 1 | Saints up 24-23, ten seconds left, Vikings at their own 39 | TRUE | Snap at 0:10, 3rd and 10 at MIN 39. |
+| 10 | 2 | Keenum throws to the sideline for Diggs | TRUE | Charted "deep right"; caught at about the NO 34 (27 air yards). |
+| 10 | 3 | (draft) "The tackle misses. He stays on his feet." | IMPRECISE | Diggs stumbled and put a hand on the turf (untouched, so not down). Now: "The safety dives and misses. Diggs stays in bounds." |
+| 10 | 4 | 61 yards, touchdown, no time left, Vikings win 29-24 | TRUE | Try was a kneel. |
+| 10 | 5 | (draft) "first playoff game to end on a TD with no time left" | TRUE (wording) | Now: "decided by a touchdown on the final play of regulation" (ESPN: first fourth-quarter walk-off TD in playoff history). |
+| 11 | 1 | Cowboys up 27-21, 58 seconds left, 3rd and 3 from the 6 | TRUE | 58 s at the snap (TD at 0:51). |
+| 11 | 2 | Montana rolls right, three Cowboys chase him | TRUE | Jones, Bethea, D.D. Lewis. |
+| 11 | 3 | Off his back foot, high, to the back of the end zone | TRUE | NFL.com: "off his back foot ... back corner". |
+| 11 | 4 | Clark leaps and catches it with his fingertips, touchdown | TRUE | Over Everson Walls, 6 yards. |
+| 11 | 5 | The kick makes it 28-27 and the 49ers hold on | TRUE | Wersching PAT; Pillers sack-fumble, Stuckey recovery. |
+| 11 | 6 | Two weeks later, their first Super Bowl | TRUE | Super Bowl XVI, Jan 24, 1982, 26-21. |
+
+Geometry: R10 catch at the right sideline (offense's view), NO 34; Keenum in shotgun at about MIN 32-33; hash unknown.
+R11 catch at the back line, right side, not at the pylon; Montana threw from about the DAL 12-14 near the right
+sideline. Cards checked in the same pass: cap-19/20, pain-13/14, rank-14 all TRUE; rank-13 was FALSE as a leaders list
+(Ovechkin, active, 931 on Dec 10, 2026), so it is now "retired players". Clocks for pain-14 from the Hall of Fame's
+"Bills - Greatest Comeback" score stamps.
