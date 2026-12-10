@@ -6663,5 +6663,760 @@
    "https://www.espn.com/classic/s/moment0110thecatch.html",
    "https://www.nfl.com/news/1981-nfc-championship-09000d5d80608f6e"
   ]
+ },
+ {
+  "id": "replay-12",
+  "format": "replay",
+  "title": "The Immaculate Reception",
+  "kicker": "AFC DIVISIONAL · DEC 23, 1972",
+  "sport": "nfl",
+  "field": "football",
+  "direction": 1,
+  "headline": "4TH AND 10. 22 SECONDS.\n*DOWN 7–6.*",
+  "hook": "Rebuilt in 3D from the play-by-play (positions approximate). Steelers down 7–6, fourth and 10 at their own 40, 22 seconds left.",
+  "teams": {
+   "a": {
+    "abbr": "PIT",
+    "color": "#101820",
+    "trim": "#ffb612"
+   },
+   "b": {
+    "abbr": "OAK",
+    "color": "#a5acaf",
+    "trim": "#000000"
+   }
+  },
+  "endzones": {
+   "left": "#101820",
+   "right": "#101820"
+  },
+  "bug": {
+   "a": 6,
+   "b": 7,
+   "clock": "4TH 0:22"
+  },
+  "counter": {
+   "label": "YARDS",
+   "actor": "harris",
+   "x0": 40,
+   "sign": 1,
+   "max": 60
+  },
+  "play": {
+   "actors": [
+    {
+     "name": "harris",
+     "team": "a",
+     "role": "carrier",
+     "keys": [
+      [
+       0,
+       35,
+       29
+      ],
+      [
+       1.6,
+       40,
+       31
+      ],
+      [
+       3.4,
+       49,
+       31
+      ],
+      [
+       4.6,
+       54.5,
+       30.5
+      ],
+      [
+       5.4,
+       57,
+       30
+      ],
+      [
+       6.6,
+       67,
+       37
+      ],
+      [
+       7.8,
+       78,
+       44
+      ],
+      [
+       8.6,
+       87,
+       47.5
+      ],
+      [
+       9.4,
+       98,
+       48.5
+      ],
+      [
+       9.9,
+       103,
+       48.5
+      ]
+     ]
+    },
+    {
+     "name": "bradshaw",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       39,
+       26.7
+      ],
+      [
+       1.0,
+       33,
+       26.7
+      ],
+      [
+       1.8,
+       31,
+       23
+      ],
+      [
+       2.8,
+       29.2,
+       19.5
+      ],
+      [
+       3.2,
+       29,
+       19
+      ],
+      [
+       5.0,
+       31,
+       19.5
+      ]
+     ]
+    },
+    {
+     "name": "fuqua",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       35,
+       24.5
+      ],
+      [
+       1.6,
+       45,
+       26
+      ],
+      [
+       3.4,
+       60,
+       27.5
+      ],
+      [
+       4.6,
+       65.8,
+       27.4
+      ],
+      [
+       4.9,
+       65.4,
+       27.6
+      ],
+      [
+       5.6,
+       64.6,
+       28.4
+      ]
+     ]
+    },
+    {
+     "name": "w2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       39,
+       48
+      ],
+      [
+       2.0,
+       55,
+       46
+      ],
+      [
+       4.0,
+       68,
+       42
+      ],
+      [
+       6.0,
+       74,
+       36
+      ]
+     ]
+    },
+    {
+     "name": "w3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       39,
+       6
+      ],
+      [
+       2.0,
+       55,
+       8
+      ],
+      [
+       4.0,
+       66,
+       12
+      ],
+      [
+       6.0,
+       72,
+       14
+      ]
+     ]
+    },
+    {
+     "name": "tatum",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       61,
+       33
+      ],
+      [
+       2.0,
+       63,
+       30
+      ],
+      [
+       3.6,
+       65.6,
+       28.8
+      ],
+      [
+       4.6,
+       66.4,
+       27.6
+      ],
+      [
+       4.9,
+       66.2,
+       27.4
+      ],
+      [
+       6.0,
+       65,
+       26
+      ]
+     ]
+    },
+    {
+     "name": "warren",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       62,
+       40
+      ],
+      [
+       2.4,
+       68,
+       42
+      ],
+      [
+       4.6,
+       72,
+       43
+      ],
+      [
+       6.6,
+       79,
+       45
+      ],
+      [
+       7.8,
+       84,
+       46.5
+      ],
+      [
+       8.6,
+       87.2,
+       46.6
+      ],
+      [
+       9.0,
+       88.2,
+       46
+      ],
+      [
+       9.9,
+       89,
+       45.5
+      ]
+     ]
+    },
+    {
+     "name": "cb1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       46,
+       46
+      ],
+      [
+       2.0,
+       56,
+       44
+      ],
+      [
+       4.0,
+       66,
+       40
+      ],
+      [
+       7.0,
+       74,
+       30
+      ]
+     ]
+    },
+    {
+     "name": "cb2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       46,
+       7
+      ],
+      [
+       2.0,
+       55,
+       9
+      ],
+      [
+       4.0,
+       63,
+       13
+      ],
+      [
+       7.0,
+       70,
+       16
+      ]
+     ]
+    },
+    {
+     "name": "lb1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       45,
+       22
+      ],
+      [
+       2.0,
+       50,
+       24
+      ],
+      [
+       4.4,
+       58,
+       27
+      ],
+      [
+       6.0,
+       63,
+       26
+      ],
+      [
+       8.0,
+       72,
+       22
+      ]
+     ]
+    },
+    {
+     "name": "lb2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       45,
+       31
+      ],
+      [
+       2.0,
+       50,
+       32
+      ],
+      [
+       4.4,
+       56,
+       32
+      ],
+      [
+       6.0,
+       62,
+       29
+      ],
+      [
+       8.0,
+       70,
+       24
+      ]
+     ]
+    },
+    {
+     "name": "d1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       41.2,
+       22.0
+      ],
+      [
+       1.4,
+       36.5,
+       21.5
+      ],
+      [
+       2.8,
+       33.4,
+       20.8
+      ],
+      [
+       3.4,
+       32.6,
+       20.2
+      ]
+     ]
+    },
+    {
+     "name": "d2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       41.2,
+       25.5
+      ],
+      [
+       1.4,
+       36.0,
+       24.5
+      ],
+      [
+       2.8,
+       33.0,
+       22.2
+      ],
+      [
+       3.4,
+       32.4,
+       21.0
+      ]
+     ]
+    },
+    {
+     "name": "d3",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       41.2,
+       29.0
+      ],
+      [
+       1.4,
+       38.6,
+       29.2
+      ],
+      [
+       2.8,
+       37.9,
+       29.0
+      ]
+     ]
+    },
+    {
+     "name": "d4",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       41.2,
+       32.5
+      ],
+      [
+       1.4,
+       38.6,
+       33.0
+      ],
+      [
+       2.8,
+       37.9,
+       32.5
+      ]
+     ]
+    },
+    {
+     "name": "o1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       39.4,
+       21.9
+      ],
+      [
+       2.6,
+       37.6,
+       21.9
+      ]
+     ]
+    },
+    {
+     "name": "o2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       39.4,
+       24.3
+      ],
+      [
+       2.6,
+       37.6,
+       24.3
+      ]
+     ]
+    },
+    {
+     "name": "o3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       39.4,
+       26.7
+      ],
+      [
+       2.6,
+       37.6,
+       26.7
+      ]
+     ]
+    },
+    {
+     "name": "o4",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       39.4,
+       29.1
+      ],
+      [
+       2.6,
+       37.6,
+       29.1
+      ]
+     ]
+    },
+    {
+     "name": "o5",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       39.4,
+       31.5
+      ],
+      [
+       2.6,
+       37.6,
+       31.5
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     0,
+     40,
+     26.7,
+     0.3
+    ],
+    [
+     0.3,
+     39,
+     26.7,
+     1.2
+    ],
+    [
+     0.3,
+     "held",
+     "bradshaw"
+    ],
+    [
+     3.2,
+     29,
+     19,
+     2.0,
+     6.5
+    ],
+    [
+     4.6,
+     66,
+     27.5,
+     1.6,
+     1.8
+    ],
+    [
+     5.4,
+     57,
+     30,
+     0.35
+    ],
+    [
+     5.4,
+     "held",
+     "harris"
+    ]
+   ],
+   "trail": {
+    "actor": "harris",
+    "from": 5.4,
+    "color": "#ffd23f"
+   },
+   "marks": [
+    {
+     "x": 40,
+     "color": "#4b92db",
+     "from": 0
+    },
+    {
+     "x": 50,
+     "color": "#ffd23f",
+     "from": 0
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "Raiders up seven to six. Twenty-two seconds left. Fourth and ten.",
+    "cap": "Raiders up *7–6.* *0:22* left. *4th and 10.*",
+    "play": [
+     0,
+     0
+    ],
+    "camfix": [
+     [
+      22,
+      26.7,
+      8
+     ],
+     [
+      62,
+      22,
+      2
+     ],
+     30
+    ]
+   },
+   {
+    "say": "Terry Bradshaw scrambles and fires it downfield.",
+    "cap": "*Terry Bradshaw* scrambles and *fires it* downfield.",
+    "play": [
+     0,
+     3.6
+    ],
+    "cam": "broadcast",
+    "focus": [
+     44,
+     22
+    ],
+    "ease": true
+   },
+   {
+    "say": "Jack Tatum hits Frenchy Fuqua as the ball gets there. It flies backward.",
+    "cap": "*Jack Tatum* hits *Frenchy Fuqua* as the ball gets there. It flies *backward.*",
+    "play": [
+     3.6,
+     5.2
+    ],
+    "cam": "skycam",
+    "focus": [
+     62,
+     29
+    ]
+   },
+   {
+    "say": "Franco Harris catches it at his shoe tops, and he's gone.",
+    "cap": "*Franco Harris* catches it at his *shoe tops.* He's gone.",
+    "play": [
+     5.2,
+     7.6
+    ],
+    "cam": "chase",
+    "focus": "harris",
+    "counter": true
+   },
+   {
+    "say": "Sixty yards. Touchdown.",
+    "cap": "*60 yards.* *TOUCHDOWN.*",
+    "play": [
+     7.6,
+     9.9
+    ],
+    "cam": "low",
+    "focus": "harris",
+    "counter": true,
+    "stamp": "TOUCHDOWN",
+    "bug": {
+     "a": 12,
+     "clock": "4TH 0:05"
+    },
+    "crowd": true
+   },
+   {
+    "say": "Steelers win thirteen to seven. Their first playoff win ever.",
+    "cap": "Steelers win *13–7.* Their *first playoff win ever.*",
+    "play": [
+     9.9,
+     9.9
+    ],
+    "cam": "wide",
+    "bug": {
+     "a": 13,
+     "clock": "FINAL"
+    }
+   }
+  ],
+  "ask_short": "DID IT TOUCH TATUM?",
+  "ask": "Did it touch Tatum? 👍 catch, 👎 no catch. Comment 👇",
+  "who": "a Raiders fan",
+  "send": "Send this to a Raiders fan. Twenty-two seconds.",
+  "sources": [
+   "https://www.profootballhof.com/football-history/the-immaculate-reception/",
+   "https://www.steelers.com/news/it-all-started-with-the-immaculate-reception-3641245",
+   "https://en.wikipedia.org/wiki/Immaculate_Reception"
+  ]
  }
 ]

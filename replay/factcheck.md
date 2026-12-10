@@ -343,3 +343,13 @@ R11 catch at the back line, right side, not at the pylon; Montana threw from abo
 sideline. Cards checked in the same pass: cap-19/20, pain-13/14, rank-14 all TRUE; rank-13 was FALSE as a leaders list
 (Ovechkin, active, 931 on Dec 10, 2026), so it is now "retired players". Clocks for pain-14 from the Hall of Fame's
 "Bills - Greatest Comeback" score stamps.
+
+## replay-12 The Immaculate Reception (blind check Dec 10, 2026, separate agent)
+13/13 claims TRUE: AFC Divisional, Dec 23, 1972, Three Rivers; Raiders led 7-6; 22 s left; 4th and 10 at the
+Pittsburgh 40; Bradshaw flushed out of the pocket to the right; Tatum hit Fuqua as the ball arrived and it went
+backward; Harris caught it at his shoe tops; officially "Harris 60 pass from Bradshaw"; final 13-7 (Gerela's PAT, 5 s
+left after the TD, so 12-7 before the kick); the Steelers' first playoff win (only earlier playoff game: 1947, lost
+21-0); whether it touched Tatum is still argued. Geometry used: throw from about the PIT 29 to Fuqua at about the OAK
+34; Harris catches at about the OAK 43 and runs down the left sideline (stiff-arm on Jimmy Warren near the goal line).
+Sources: profootballhof.com/football-history/the-immaculate-reception/, steelers.com (It all started with the
+Immaculate Reception), en.wikipedia.org/wiki/Immaculate_Reception (PFR box score returned 403).

@@ -79,3 +79,12 @@ Every spoken claim below must be true. Positions in the 3D scene are a recreatio
 4. Dwight Clark leaps and catches it with his fingertips. Touchdown.
 5. The kick makes it twenty-eight to twenty-seven, and the 49ers hold on.
 6. Two weeks later, they won their first Super Bowl.
+
+## replay-12 The Immaculate Reception (AFC Divisional, Dec 23, 1972, Raiders at Steelers, Three Rivers Stadium)
+1. Raiders up seven to six. Twenty-two seconds left. Fourth and ten.
+2. Terry Bradshaw scrambles and fires it downfield.
+3. Jack Tatum hits Frenchy Fuqua as the ball gets there. It flies backward.
+4. Franco Harris catches it at his shoe tops, and he's gone.
+5. Sixty yards. Touchdown.
+6. Steelers win thirteen to seven. Their first playoff win ever.
+Ask: did it touch Tatum? Thumb up: catch. Thumb down: no catch.
