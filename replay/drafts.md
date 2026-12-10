@@ -63,3 +63,19 @@ Every spoken claim below must be true. Positions in the 3D scene are a recreatio
 3. Everyone is in the end zone. The ball sails over all of them.
 4. Gerard Phelan catches it. Touchdown. Boston College wins forty-seven to forty-five.
 5. Flutie won the Heisman that season.
+
+## replay-10 The Minneapolis Miracle (NFC Divisional, Jan 14, 2018)
+1. Saints up twenty-four to twenty-three. Ten seconds left. Vikings on their own thirty-nine.
+2. Case Keenum throws it to the sideline for Stefon Diggs.
+3. Diggs catches it. The safety dives and misses. Diggs stays in bounds.
+4. And there is nobody left between Diggs and the end zone.
+5. Sixty-one yards. Touchdown. No time left. Vikings win twenty-nine to twenty-four.
+6. The first playoff game ever decided by a touchdown on the final play of regulation.
+
+## replay-11 The Catch (NFC Championship, Jan 10, 1982)
+1. Cowboys up twenty-seven to twenty-one. Fifty-eight seconds left. Third and three from the six.
+2. Joe Montana rolls right. Three Cowboys chase him to the sideline.
+3. Off his back foot, he throws it high, to the back of the end zone.
+4. Dwight Clark leaps and catches it with his fingertips. Touchdown.
+5. The kick makes it twenty-eight to twenty-seven, and the 49ers hold on.
+6. Two weeks later, they won their first Super Bowl.

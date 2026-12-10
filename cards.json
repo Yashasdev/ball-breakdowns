@@ -3157,5 +3157,319 @@
    "https://www.hockey-reference.com/playoffs/2010-boston-bruins-vs-philadelphia-flyers-eastern-conference-semi-finals.html",
    "https://www.nhl.com/gamecenter/2009030237"
   ]
+ },
+ {
+  "id": "cap-19",
+  "format": "cap",
+  "sport": "nfl",
+  "who": "a Patriots fan",
+  "send": "Send this to a Patriots fan. 18-0. Then 18-1.",
+  "reason": "tease",
+  "hook": "The 2007 Patriots went 18-0, then lost. One of these four never played for them.",
+  "group": "The 2007 Patriots",
+  "names": [
+   {
+    "name": "Kevin Faulk",
+    "line": "RB · 2007 Patriots"
+   },
+   {
+    "name": "Jabar Gaffney",
+    "line": "WR · 2007 Patriots"
+   },
+   {
+    "name": "Laurence Maroney",
+    "line": "RB · 2007 Patriots"
+   },
+   {
+    "name": "Trevon Ashworth",
+    "line": "WR · 2007 Patriots"
+   }
+  ],
+  "fake": 3,
+  "proof": "Randy Moss caught 23 touchdowns for the 2007 Patriots.",
+  "ask": "Which one did you pick? Be honest.",
+  "sources": [
+   "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2007.csv",
+   "https://www.pro-football-reference.com/teams/nwe/2007.htm"
+  ]
+ },
+ {
+  "id": "cap-20",
+  "format": "cap",
+  "sport": "nba",
+  "who": "a Warriors fan",
+  "send": "Send this to a Warriors fan. 73-9. No ring.",
+  "reason": "tease",
+  "hook": "The Warriors won 73 games and lost the Finals. One of these four never played for them.",
+  "group": "The 73-9 Warriors",
+  "names": [
+   {
+    "name": "Marreese Speights",
+    "line": "C · 2015-16 Warriors"
+   },
+   {
+    "name": "Darnell Kitchings",
+    "line": "G · 2015-16 Warriors"
+   },
+   {
+    "name": "Leandro Barbosa",
+    "line": "G · 2015-16 Warriors"
+   },
+   {
+    "name": "Brandon Rush",
+    "line": "F · 2015-16 Warriors"
+   }
+  ],
+  "fake": 1,
+  "proof": "Leandro Barbosa came off the bench for the 73-9 Warriors.",
+  "ask": "Which one did you pick? Be honest.",
+  "sources": [
+   "https://www.basketball-reference.com/teams/GSW/2016.html",
+   "https://en.wikipedia.org/wiki/2015%E2%80%9316_Golden_State_Warriors_season"
+  ]
+ },
+ {
+  "id": "pain-13",
+  "format": "pain",
+  "sport": "mlb",
+  "who": "a Rangers fan",
+  "send": "Send this to a Rangers fan. Just say: one more strike.",
+  "reason": "tease",
+  "hook": "One strike from winning the World Series. Twice. Guess how it ended.",
+  "kicker": "2011 WORLD SERIES · GAME 6",
+  "teams": [
+   {
+    "abbr": "TEX",
+    "color": "#003278"
+   },
+   {
+    "abbr": "STL",
+    "color": "#c41e3a"
+   }
+  ],
+  "lead": {
+   "score": [
+    7,
+    5
+   ],
+   "clock": "BOT 9TH · 2 OUTS",
+   "line": "One strike from a title."
+  },
+  "steps": [
+   {
+    "score": [
+     7,
+     7
+    ],
+    "clock": "BOT 9TH"
+   },
+   {
+    "score": [
+     9,
+     7
+    ],
+    "clock": "TOP 10TH"
+   },
+   {
+    "score": [
+     9,
+     9
+    ],
+    "clock": "BOT 10TH"
+   }
+  ],
+  "final": {
+   "score": [
+    9,
+    10
+   ],
+   "clock": "BOT 11TH · FINAL"
+  },
+  "record": "Then they lost Game 7 too.",
+  "jabs": [
+   "Tied. Hmm.",
+   "Up 2 again. Relax.",
+   "Tied again. Oh no."
+  ],
+  "spoken": [
+   1,
+   2
+  ],
+  "stinger": "One strike away. Twice. Then Game 7.",
+  "stinger_say": "One strike away. Twice. Then they lost Game 7 too.",
+  "meter": "Rangers lead",
+  "ask": "What's the worst loss your team ever took?",
+  "sources": [
+   "https://www.baseball-reference.com/boxes/SLN/SLN201110270.shtml",
+   "https://www.baseball-reference.com/boxes/SLN/SLN201110280.shtml"
+  ]
+ },
+ {
+  "id": "pain-14",
+  "format": "pain",
+  "sport": "nfl",
+  "who": "a Titans fan",
+  "send": "Send this to a Titans fan. Ask them about 35-3.",
+  "reason": "tease",
+  "hook": "Up 35-3 in a playoff game. Guess how it ended.",
+  "kicker": "AFC WILD CARD · JAN 3, 1993",
+  "teams": [
+   {
+    "abbr": "HOU",
+    "color": "#4f8fcc"
+   },
+   {
+    "abbr": "BUF",
+    "color": "#00338d"
+   }
+  ],
+  "lead": {
+   "score": [
+    35,
+    3
+   ],
+   "clock": "3RD 13:19",
+   "line": "Up 32. In the playoffs."
+  },
+  "steps": [
+   {
+    "score": [
+     35,
+     10
+    ],
+    "clock": "3RD 8:54"
+   },
+   {
+    "score": [
+     35,
+     24
+    ],
+    "clock": "3RD 4:21"
+   },
+   {
+    "score": [
+     35,
+     31
+    ],
+    "clock": "3RD 2:00"
+   },
+   {
+    "score": [
+     35,
+     38
+    ],
+    "clock": "4TH 3:08"
+   },
+   {
+    "score": [
+     38,
+     38
+    ],
+    "clock": "4TH 0:12"
+   }
+  ],
+  "final": {
+   "score": [
+    38,
+    41
+   ],
+   "clock": "FINAL / OT"
+  },
+  "record": "Still the biggest comeback in NFL playoff history.",
+  "jabs": [
+   "Still up 25. Relax.",
+   "Up 11. It's fine.",
+   "Up 4. Breathe.",
+   "Down 3. Oh no.",
+   "Tied. Overtime."
+  ],
+  "spoken": [
+   0,
+   2,
+   3
+  ],
+  "stinger": "35-3. Thirty-two points. Gone.",
+  "stinger_say": "Thirty-five to three. Thirty-two points. Gone.",
+  "meter": "Oilers lead",
+  "ask": "What's the worst loss your team ever took?",
+  "sources": [
+   "https://profootballhof.com/news/bills-greatest-comeback",
+   "https://profootballarchives.com/nflboxscores2/1992nfl228.html",
+   "https://www.nfl.com/news/vikings-clinch-nfc-north-title-with-biggest-comeback-in-nfl-history"
+  ]
+ },
+ {
+  "id": "rank-13",
+  "format": "rank",
+  "sport": "nhl",
+  "question": "Rank these retired players by NHL goals",
+  "stat_label": "regular-season NHL goals",
+  "items": [
+   {
+    "name": "Jaromir Jagr",
+    "value": 766
+   },
+   {
+    "name": "Wayne Gretzky",
+    "value": 894
+   },
+   {
+    "name": "Brett Hull",
+    "value": 741
+   },
+   {
+    "name": "Gordie Howe",
+    "value": 801
+   }
+  ],
+  "order": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "payoff": "Gordie Howe scored his 801 across five decades.",
+  "ask": "How many did you get in the right spot?",
+  "sources": [
+   "https://www.hockey-reference.com/leaders/goals_career.html",
+   "https://api.nhle.com/stats/rest/en/skater/summary?isAggregate=true&cayenneExp=gameTypeId=2"
+  ]
+ },
+ {
+  "id": "rank-14",
+  "format": "rank",
+  "sport": "mlb",
+  "question": "Rank these pitchers by career strikeouts",
+  "stat_label": "career strikeouts",
+  "items": [
+   {
+    "name": "Roger Clemens",
+    "value": 4672
+   },
+   {
+    "name": "Steve Carlton",
+    "value": 4136
+   },
+   {
+    "name": "Nolan Ryan",
+    "value": 5714
+   },
+   {
+    "name": "Randy Johnson",
+    "value": 4875
+   }
+  ],
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "payoff": "Nolan Ryan is 839 strikeouts ahead of anyone else.",
+  "ask": "How many did you get in the right spot?",
+  "sources": [
+   "https://www.baseball-reference.com/leaders/SO_p_career.shtml",
+   "https://www.mlb.com/news/most-strikeouts-in-mlb-history"
+  ]
  }
 ]

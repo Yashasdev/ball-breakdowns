@@ -5310,5 +5310,1358 @@
    "https://en.wikipedia.org/wiki/Hail_Flutie",
    "https://www.cbssports.com/college-football/news/four-sides-of-the-story-hail-flutie-on-cbs-looks-at-doug-fluties-unforgettable-td-pass-to-beat-miami"
   ]
+ },
+ {
+  "id": "replay-10",
+  "format": "replay",
+  "title": "The Minneapolis Miracle",
+  "kicker": "NFC DIVISIONAL · JAN 14, 2018",
+  "sport": "nfl",
+  "field": "football",
+  "direction": 1,
+  "headline": "10 SECONDS. 61 YARDS.\n*DOWN 24–23.*",
+  "hook": "Rebuilt in 3D from the play-by-play (positions approximate). Vikings down 24–23 at their own 39, ten seconds left.",
+  "teams": {
+   "a": {
+    "abbr": "MIN",
+    "color": "#4f2683",
+    "trim": "#ffc62f"
+   },
+   "b": {
+    "abbr": "NO",
+    "color": "#101820",
+    "trim": "#d3bc8d"
+   }
+  },
+  "endzones": {
+   "left": "#4f2683",
+   "right": "#4f2683"
+  },
+  "bug": {
+   "a": 23,
+   "b": 24,
+   "clock": "4TH 0:10"
+  },
+  "counter": {
+   "label": "YARDS",
+   "actor": "diggs",
+   "x0": 39,
+   "sign": 1,
+   "max": 61
+  },
+  "play": {
+   "actors": [
+    {
+     "name": "diggs",
+     "team": "a",
+     "role": "carrier",
+     "keys": [
+      [
+       0,
+       39,
+       12
+      ],
+      [
+       1.6,
+       50,
+       9
+      ],
+      [
+       3.2,
+       61,
+       5
+      ],
+      [
+       4.3,
+       66,
+       3.4
+      ],
+      [
+       4.7,
+       67.2,
+       3.2
+      ],
+      [
+       5.2,
+       69.5,
+       4.2
+      ],
+      [
+       6.4,
+       79,
+       6.5
+      ],
+      [
+       7.6,
+       89.5,
+       8
+      ],
+      [
+       8.4,
+       97,
+       9
+      ],
+      [
+       8.8,
+       100.5,
+       9.5
+      ],
+      [
+       9.3,
+       104,
+       10
+      ]
+     ]
+    },
+    {
+     "name": "keenum",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       34,
+       26.7
+      ],
+      [
+       1.2,
+       32,
+       26.7
+      ],
+      [
+       2.6,
+       32.5,
+       25
+      ],
+      [
+       4.5,
+       34,
+       24
+      ]
+     ]
+    },
+    {
+     "name": "w2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       39,
+       48
+      ],
+      [
+       2.0,
+       55,
+       44
+      ],
+      [
+       4.0,
+       66,
+       38
+      ],
+      [
+       6.0,
+       70,
+       32
+      ]
+     ]
+    },
+    {
+     "name": "w3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       38,
+       18
+      ],
+      [
+       2.0,
+       50,
+       20
+      ],
+      [
+       4.0,
+       60,
+       22
+      ],
+      [
+       6.0,
+       64,
+       20
+      ]
+     ]
+    },
+    {
+     "name": "w4",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       38,
+       36
+      ],
+      [
+       2.0,
+       52,
+       32
+      ],
+      [
+       4.0,
+       62,
+       30
+      ],
+      [
+       6.0,
+       66,
+       28
+      ]
+     ]
+    },
+    {
+     "name": "safety",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       62,
+       20
+      ],
+      [
+       2.4,
+       66,
+       12
+      ],
+      [
+       4.0,
+       66.5,
+       5.5
+      ],
+      [
+       4.5,
+       66.4,
+       3.0
+      ],
+      [
+       5.0,
+       65.8,
+       1.6
+      ],
+      [
+       6.0,
+       65.6,
+       1.4
+      ]
+     ]
+    },
+    {
+     "name": "corner",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       46,
+       10
+      ],
+      [
+       1.6,
+       52,
+       8
+      ],
+      [
+       3.2,
+       61,
+       4.8
+      ],
+      [
+       4.4,
+       65,
+       4.0
+      ],
+      [
+       5.2,
+       67.5,
+       4.4
+      ],
+      [
+       6.4,
+       74,
+       6
+      ],
+      [
+       8.4,
+       88,
+       8
+      ]
+     ]
+    },
+    {
+     "name": "lb1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       44,
+       22
+      ],
+      [
+       2.0,
+       50,
+       18
+      ],
+      [
+       4.4,
+       58,
+       12
+      ],
+      [
+       7.0,
+       72,
+       12
+      ]
+     ]
+    },
+    {
+     "name": "s2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       64,
+       36
+      ],
+      [
+       2.4,
+       68,
+       28
+      ],
+      [
+       4.4,
+       70,
+       18
+      ],
+      [
+       7.0,
+       82,
+       14
+      ],
+      [
+       9.0,
+       92,
+       12
+      ]
+     ]
+    },
+    {
+     "name": "cb2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       46,
+       46
+      ],
+      [
+       2.0,
+       56,
+       42
+      ],
+      [
+       4.0,
+       64,
+       34
+      ],
+      [
+       7.0,
+       74,
+       24
+      ]
+     ]
+    },
+    {
+     "name": "lb2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       44,
+       30
+      ],
+      [
+       2.0,
+       48,
+       26
+      ],
+      [
+       4.4,
+       56,
+       18
+      ],
+      [
+       7.0,
+       68,
+       16
+      ]
+     ]
+    },
+    {
+     "name": "o1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       38.4,
+       21.9
+      ],
+      [
+       2.6,
+       36.6,
+       21.9
+      ]
+     ]
+    },
+    {
+     "name": "o2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       38.4,
+       24.3
+      ],
+      [
+       2.6,
+       36.6,
+       24.3
+      ]
+     ]
+    },
+    {
+     "name": "o3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       38.4,
+       26.7
+      ],
+      [
+       2.6,
+       36.6,
+       26.7
+      ]
+     ]
+    },
+    {
+     "name": "o4",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       38.4,
+       29.1
+      ],
+      [
+       2.6,
+       36.6,
+       29.1
+      ]
+     ]
+    },
+    {
+     "name": "o5",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       38.4,
+       31.5
+      ],
+      [
+       2.6,
+       36.6,
+       31.5
+      ]
+     ]
+    },
+    {
+     "name": "d1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       40.2,
+       23.0
+      ],
+      [
+       1.4,
+       37.8,
+       22.4
+      ],
+      [
+       2.8,
+       36.9,
+       23.0
+      ]
+     ]
+    },
+    {
+     "name": "d2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       40.2,
+       26.0
+      ],
+      [
+       1.4,
+       37.8,
+       25.8
+      ],
+      [
+       2.8,
+       36.9,
+       26.0
+      ]
+     ]
+    },
+    {
+     "name": "d3",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       40.2,
+       29.0
+      ],
+      [
+       1.4,
+       37.8,
+       29.2
+      ],
+      [
+       2.8,
+       36.9,
+       29.0
+      ]
+     ]
+    },
+    {
+     "name": "d4",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       40.2,
+       32.0
+      ],
+      [
+       1.4,
+       37.8,
+       32.6
+      ],
+      [
+       2.8,
+       36.9,
+       32.0
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     0,
+     39,
+     26.7,
+     0.3
+    ],
+    [
+     0.35,
+     34,
+     26.7,
+     1.2
+    ],
+    [
+     0.35,
+     "held",
+     "keenum"
+    ],
+    [
+     2.6,
+     32.5,
+     25,
+     2.0,
+     7
+    ],
+    [
+     4.3,
+     66,
+     3.4,
+     1.6
+    ],
+    [
+     4.3,
+     "held",
+     "diggs"
+    ]
+   ],
+   "trail": {
+    "actor": "diggs",
+    "from": 4.3,
+    "color": "#ffd23f"
+   },
+   "marks": [
+    {
+     "x": 39,
+     "color": "#4b92db",
+     "from": 0
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "Saints up twenty-four to twenty-three. Ten seconds left. Vikings on their own thirty-nine.",
+    "cap": "Saints up *24–23.* *0:10* left. Vikings at their own *39.*",
+    "play": [
+     0,
+     0
+    ],
+    "camfix": [
+     [
+      22,
+      26.7,
+      8
+     ],
+     [
+      64,
+      18,
+      2
+     ],
+     30
+    ]
+   },
+   {
+    "say": "Case Keenum throws it to the sideline for Stefon Diggs.",
+    "cap": "*Case Keenum* throws it to the sideline for *Stefon Diggs.*",
+    "play": [
+     0,
+     4.3
+    ],
+    "cam": "broadcast",
+    "focus": [
+     50,
+     14
+    ],
+    "ease": true
+   },
+   {
+    "say": "Diggs catches it. The safety dives and misses. Diggs stays in bounds.",
+    "cap": "Diggs catches it. The safety *dives and misses.* He stays in bounds.",
+    "play": [
+     4.3,
+     5.2
+    ],
+    "cam": "skycam",
+    "focus": "diggs"
+   },
+   {
+    "say": "And there is nobody left between Diggs and the end zone.",
+    "cap": "And there is *nobody left* between Diggs and the end zone.",
+    "play": [
+     5.2,
+     8.3
+    ],
+    "cam": "chase",
+    "focus": "diggs",
+    "counter": true
+   },
+   {
+    "say": "Sixty-one yards. Touchdown. No time left. Vikings win twenty-nine to twenty-four.",
+    "cap": "*61 yards.* *TOUCHDOWN.* No time left. Vikings win *29–24.*",
+    "play": [
+     8.3,
+     9.3
+    ],
+    "cam": "low",
+    "focus": "diggs",
+    "counter": true,
+    "stamp": "TOUCHDOWN",
+    "bug": {
+     "a": 29,
+     "clock": "FINAL"
+    },
+    "crowd": true
+   },
+   {
+    "say": "The first playoff game ever decided by a touchdown on the final play of regulation.",
+    "cap": "First playoff game ever won by a TD on the *final play of regulation.*",
+    "play": [
+     9.3,
+     9.3
+    ],
+    "cam": "wide"
+   }
+  ],
+  "ask_short": "MINNEAPOLIS OR MUSIC CITY?",
+  "ask": "Minneapolis Miracle or Music City Miracle: which was crazier? Comment 👇",
+  "who": "a Saints fan",
+  "send": "Send this to a Saints fan. Ten seconds.",
+  "sources": [
+   "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=400999180",
+   "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2017.csv.gz",
+   "https://www.espn.com/nfl/story/_/id/22102295"
+  ]
+ },
+ {
+  "id": "replay-11",
+  "format": "replay",
+  "title": "The Catch",
+  "kicker": "NFC CHAMPIONSHIP · JAN 10, 1982",
+  "sport": "nfl",
+  "field": "football",
+  "direction": 1,
+  "headline": "3RD AND 3. 58 SECONDS.\n*DOWN 27–21.*",
+  "hook": "Rebuilt in 3D from the play-by-play (positions approximate). 49ers down 27–21, third and 3 at the Dallas 6, 58 seconds left.",
+  "teams": {
+   "a": {
+    "abbr": "SF",
+    "color": "#aa0000",
+    "trim": "#b3995d"
+   },
+   "b": {
+    "abbr": "DAL",
+    "color": "#041e42",
+    "trim": "#869397"
+   }
+  },
+  "endzones": {
+   "left": "#aa0000",
+   "right": "#aa0000"
+  },
+  "bug": {
+   "a": 21,
+   "b": 27,
+   "clock": "4TH 0:58"
+  },
+  "play": {
+   "actors": [
+    {
+     "name": "clark",
+     "team": "a",
+     "role": "carrier",
+     "keys": [
+      [
+       0,
+       94,
+       16
+      ],
+      [
+       0.8,
+       100,
+       20
+      ],
+      [
+       1.6,
+       105.5,
+       27
+      ],
+      [
+       2.2,
+       107,
+       29.5
+      ],
+      [
+       3.0,
+       108.4,
+       20
+      ],
+      [
+       3.6,
+       109,
+       13
+      ],
+      [
+       4.0,
+       109.2,
+       10
+      ],
+      [
+       4.8,
+       109.4,
+       9.6
+      ]
+     ]
+    },
+    {
+     "name": "montana",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       93,
+       26.7
+      ],
+      [
+       0.6,
+       90,
+       25
+      ],
+      [
+       1.4,
+       88.5,
+       18
+      ],
+      [
+       2.2,
+       88.2,
+       10
+      ],
+      [
+       2.8,
+       87.4,
+       6.0
+      ],
+      [
+       3.0,
+       87.5,
+       5.4
+      ],
+      [
+       4.8,
+       88.0,
+       4.4
+      ]
+     ]
+    },
+    {
+     "name": "solomon",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       94,
+       6
+      ],
+      [
+       1.0,
+       100,
+       8
+      ],
+      [
+       2.0,
+       103,
+       10
+      ],
+      [
+       3.0,
+       104,
+       9
+      ],
+      [
+       4.8,
+       104,
+       9
+      ]
+     ]
+    },
+    {
+     "name": "w3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       94,
+       48
+      ],
+      [
+       1.6,
+       102,
+       44
+      ],
+      [
+       3.2,
+       104,
+       40
+      ]
+     ]
+    },
+    {
+     "name": "chase1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       95.2,
+       22
+      ],
+      [
+       1.0,
+       92,
+       20
+      ],
+      [
+       2.0,
+       90.4,
+       12
+      ],
+      [
+       2.8,
+       89.8,
+       7.2
+      ],
+      [
+       3.2,
+       89.8,
+       6.4
+      ],
+      [
+       4.8,
+       90.0,
+       5.6
+      ]
+     ]
+    },
+    {
+     "name": "chase2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       95.2,
+       28
+      ],
+      [
+       1.0,
+       91,
+       24
+      ],
+      [
+       2.0,
+       89.4,
+       14
+      ],
+      [
+       2.8,
+       88.4,
+       8.0
+      ],
+      [
+       3.2,
+       88.6,
+       7.0
+      ],
+      [
+       4.8,
+       89.0,
+       6.6
+      ]
+     ]
+    },
+    {
+     "name": "chase3",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       98,
+       20
+      ],
+      [
+       1.0,
+       94,
+       18
+      ],
+      [
+       2.0,
+       91.6,
+       11
+      ],
+      [
+       2.8,
+       90.6,
+       8.4
+      ],
+      [
+       4.8,
+       90.8,
+       7.6
+      ]
+     ]
+    },
+    {
+     "name": "db1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       100,
+       22
+      ],
+      [
+       1.6,
+       105,
+       27
+      ],
+      [
+       2.4,
+       106.5,
+       26
+      ],
+      [
+       3.2,
+       108,
+       16
+      ],
+      [
+       3.8,
+       108.6,
+       11
+      ],
+      [
+       4.8,
+       108.8,
+       10.6
+      ]
+     ]
+    },
+    {
+     "name": "db2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       98,
+       8
+      ],
+      [
+       1.0,
+       101,
+       9
+      ],
+      [
+       2.0,
+       104,
+       10.5
+      ],
+      [
+       3.0,
+       104.6,
+       10
+      ],
+      [
+       4.8,
+       104.8,
+       10
+      ]
+     ]
+    },
+    {
+     "name": "db3",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       102,
+       26.7
+      ],
+      [
+       2.0,
+       104,
+       24
+      ],
+      [
+       3.6,
+       105,
+       18
+      ],
+      [
+       4.8,
+       105.4,
+       17
+      ]
+     ]
+    },
+    {
+     "name": "lb1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       98,
+       32
+      ],
+      [
+       1.6,
+       100,
+       30
+      ],
+      [
+       3.0,
+       101,
+       26
+      ],
+      [
+       4.8,
+       101,
+       25
+      ]
+     ]
+    },
+    {
+     "name": "o1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       93.4,
+       21.9
+      ],
+      [
+       2.4,
+       92.2,
+       20.7
+      ]
+     ]
+    },
+    {
+     "name": "o2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       93.4,
+       24.3
+      ],
+      [
+       2.4,
+       92.2,
+       23.1
+      ]
+     ]
+    },
+    {
+     "name": "o3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       93.4,
+       26.7
+      ],
+      [
+       2.4,
+       92.2,
+       25.5
+      ]
+     ]
+    },
+    {
+     "name": "o4",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       93.4,
+       29.1
+      ],
+      [
+       2.4,
+       92.2,
+       27.900000000000002
+      ]
+     ]
+    },
+    {
+     "name": "o5",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       93.4,
+       31.5
+      ],
+      [
+       2.4,
+       92.2,
+       30.3
+      ]
+     ]
+    },
+    {
+     "name": "d1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       95.2,
+       26.0
+      ],
+      [
+       2.4,
+       93.6,
+       24.5
+      ]
+     ]
+    },
+    {
+     "name": "d2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       95.2,
+       30.0
+      ],
+      [
+       2.4,
+       93.6,
+       28.5
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     0,
+     94,
+     26.7,
+     0.3
+    ],
+    [
+     0.3,
+     93,
+     26.7,
+     1.2
+    ],
+    [
+     0.3,
+     "held",
+     "montana"
+    ],
+    [
+     3.0,
+     87.5,
+     5.4,
+     2.1,
+     5.5
+    ],
+    [
+     4.0,
+     109.2,
+     10,
+     2.9
+    ],
+    [
+     4.0,
+     "held",
+     "clark"
+    ]
+   ],
+   "trail": {
+    "actor": "montana",
+    "from": 0.3,
+    "color": "#ffd23f"
+   },
+   "marks": [
+    {
+     "x": 94,
+     "color": "#4b92db",
+     "from": 0
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "Cowboys up twenty-seven to twenty-one. Fifty-eight seconds left. Third and three from the six.",
+    "cap": "Cowboys up *27–21.* *0:58* left. *3rd and 3* from the 6.",
+    "play": [
+     0,
+     0
+    ],
+    "camfix": [
+     [
+      78,
+      30,
+      9
+     ],
+     [
+      100,
+      14,
+      1
+     ],
+     30
+    ]
+   },
+   {
+    "say": "Joe Montana rolls right. Three Cowboys chase him to the sideline.",
+    "cap": "*Joe Montana* rolls right. *Three Cowboys* chase him.",
+    "play": [
+     0,
+     2.8
+    ],
+    "cam": "broadcast",
+    "focus": [
+     92,
+     12
+    ],
+    "ease": true
+   },
+   {
+    "say": "Off his back foot, he throws it high, to the back of the end zone.",
+    "cap": "Off his back foot, he throws it *high.*",
+    "play": [
+     2.8,
+     3.6
+    ],
+    "cam": "skycam",
+    "focus": "clark"
+   },
+   {
+    "say": "Dwight Clark leaps and catches it with his fingertips. Touchdown.",
+    "cap": "*Dwight Clark* leaps. *Fingertips.* *TOUCHDOWN.*",
+    "play": [
+     3.6,
+     4.8
+    ],
+    "cam": "low",
+    "focus": "clark",
+    "stamp": "TOUCHDOWN",
+    "bug": {
+     "a": 27
+    },
+    "crowd": true
+   },
+   {
+    "say": "The kick makes it twenty-eight to twenty-seven, and the 49ers hold on.",
+    "cap": "The kick makes it *28–27.* The 49ers *hold on.*",
+    "play": [
+     4.8,
+     4.8
+    ],
+    "cam": "wide",
+    "bug": {
+     "a": 28,
+     "clock": "FINAL"
+    }
+   },
+   {
+    "say": "Two weeks later, they won their first Super Bowl.",
+    "cap": "Two weeks later: their *first Super Bowl.*",
+    "play": [
+     4.8,
+     4.8
+    ],
+    "cam": "wide"
+   }
+  ],
+  "ask_short": "THE CATCH OR THE HELMET CATCH?",
+  "ask": "The Catch or the Helmet Catch: which was bigger? Comment 👇",
+  "who": "a Cowboys fan",
+  "send": "Send this to a Cowboys fan. Fifty-eight seconds.",
+  "sources": [
+   "https://www.49ers.com/news/this-day-in-the-bay-the-catch",
+   "https://www.espn.com/classic/s/moment0110thecatch.html",
+   "https://www.nfl.com/news/1981-nfc-championship-09000d5d80608f6e"
+  ]
  }
 ]
