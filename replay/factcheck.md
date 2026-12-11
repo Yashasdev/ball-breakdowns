@@ -353,3 +353,24 @@ left after the TD, so 12-7 before the kick); the Steelers' first playoff win (on
 34; Harris catches at about the OAK 43 and runs down the left sideline (stiff-arm on Jimmy Warren near the goal line).
 Sources: profootballhof.com/football-history/the-immaculate-reception/, steelers.com (It all started with the
 Immaculate Reception), en.wikipedia.org/wiki/Immaculate_Reception (PFR box score returned 403).
+
+## replay-13 The River City Relay and replay-14 The Holy Roller (blind check Dec 11, 2026, separate agent)
+R13: Jaguars led 20-13 (Marler 35-yd FG); snap at the NO 25 on 2nd and 10; Brooks to Stallworth (official spelling
+Donté), caught near midfield, 42 yards to the JAX 33; laterals to M. Lewis (to the JAX 26), D. McAllister (to the JAX
+21), J. Pathon (21 yards, TD): exactly three; "J.Pathon 75 yd. pass play", clock at 0:00; Carney's PAT "No Good, Wide
+Right"; final 20-19; the loss ended the Saints' playoff hopes (an OT win wouldn't have been enough, so we never say the
+kick cost them the playoffs). **Fixed:** "seven seconds" is the popular number, but the official gamebook has the
+snap at :06, so the voice says "one play left" and the bug reads 0:06. Geometry used: catch at midfield on the right
+side, Stallworth cuts inside to the 33; Pathon takes the last toss at about the JAX 24 on the right and runs down the
+right side (the defense had flowed left). Source: NFL gamebook PDF (static.www.nfl.com ... 10012003-1221-...pdf),
+en.wikipedia.org/wiki/River_City_Relay, thecomeback.com.
+R14: Chargers led 20-14; 10 s left; Raiders' ball at the SD 14; Stabler, about to be sacked by Woodrow Lowe at about
+the SD 23-24, fumbled forward (officially a fumble; HOF names Fred Dean instead, so the voice names no defender);
+Banaszak couldn't pick it up at about the 12 and pushed it on; Casper batted and kicked it from about the 5 into the
+end zone and fell on it (20-20); Mann's PAT, 21-20; 1979 rule change (after the two-minute warning or on 4th down,
+only the fumbler may advance it). All TRUE. Side of the field unknown: drawn in the middle.
+Cards checked in the same pass: hilo-13 (Howe 801, Gretzky 894, Ovechkin passed Gretzky Apr 6, 2025), hilo-14 (Owens
+15,934, Moss 15,292, only Rice and Fitzgerald above Owens), boxscore-14 (Wilt 100, Mar 2, 1962, Hershey, 28/32 FT,
+career .511), boxscore-15 (Vander Meer, Jun 11 and 15, 1938; Ebbets Field's first night game; still the only one):
+all TRUE. **FALSE and dropped:** "Kobe's 81 is second" (Bam Adebayo scored 83 on Mar 10, 2026), so boxscore-14's
+send line only says 81 isn't the record; no free-throw-record line either (Adebayo made 36 that night).

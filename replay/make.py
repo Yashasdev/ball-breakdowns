@@ -207,7 +207,7 @@ def blender_spec(it: dict, tl: dict, out: Path, scale: float, stills: list[float
              for m in play.get("marks", [])]
     return {"out": str(out), "fps": FPS, "width": int(W * scale), "height": int(H * scale), "seconds": tl["total"],
             "samples": samples, "stills": stills, "sport": it.get("field", "football"), "teams": it["teams"],
-            "endzones": it.get("endzones", {}), "actors": spec_actors, "ball": ball, "trail": trail, "marks": marks,
+            "endzones": it.get("endzones", {}), "actors": spec_actors, "ball": ball, "ball_glow": it.get("ball_glow", 0), "trail": trail, "marks": marks,
             "camera": cams, "fstop": it.get("fstop", 4.0)}
 
 
