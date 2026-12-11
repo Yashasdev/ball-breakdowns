@@ -242,7 +242,7 @@ def figurine(name, team, role):
     if role == "carrier":  # a soft halo on the ground so the eye finds him
         bpy.ops.mesh.primitive_circle_add(radius=1.1 * s, fill_type="NGON", location=(0, 0, 0.02))
         halo = bpy.context.object
-        halo.data.materials.append(material(f"{name}_halo", hexrgb(spec.get("trail", {}).get("color", "#ffd23f")),
+        halo.data.materials.append(material(f"{name}_halo", hexrgb((spec.get("trail") or {}).get("color", "#ffd23f")),
                                             emit=1.5, alpha=0.6))
         halo.parent = root
     return root
@@ -361,7 +361,9 @@ if spec.get("ball"):
     ball = bpy.context.object
     if SPORT == "football":
         ball.scale = (1.6, 1.0, 1.0)
-    ball.data.materials.append(material("ball", hexrgb("#7a3e1c" if SPORT == "football" else "#e0702a"), rough=0.5))
+    glow = float(spec.get("ball_glow", 0))   # opt-in (item "ball_glow"): a lit ball that reads at long range, e.g. a kick
+    ball.data.materials.append(material("ball", hexrgb("#7a3e1c" if SPORT == "football" else "#e0702a") if not glow
+                                        else hexrgb("#ff9a3c"), rough=0.5, emit=glow))
     for k in spec["ball"]:
         f = int(round(k[0] * FPS))
         ball.location = k[1:4]

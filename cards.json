@@ -3471,5 +3471,110 @@
    "https://www.baseball-reference.com/leaders/SO_p_career.shtml",
    "https://www.mlb.com/news/most-strikeouts-in-mlb-history"
   ]
+ },
+ {
+  "id": "hilo-13",
+  "format": "hilo",
+  "sport": "nhl",
+  "stat": "Career NHL goals (regular season)",
+  "as_of": "career",
+  "left": {
+   "name": "Gordie Howe",
+   "value": 801
+  },
+  "right": {
+   "name": "Wayne Gretzky",
+   "value": 894
+  },
+  "answer": "higher",
+  "payoff": "Alex Ovechkin passed them both in April 2025.",
+  "ask": "Higher or lower? Did you get it?",
+  "sources": [
+   "https://www.hockey-reference.com/leaders/goals_career.html",
+   "https://www.nhl.com/news/alex-ovechkin-passes-wayne-gretzky-for-nhl-goals-record"
+  ]
+ },
+ {
+  "id": "hilo-14",
+  "format": "hilo",
+  "sport": "nfl",
+  "stat": "Career receiving yards (reg. season)",
+  "as_of": "career",
+  "left": {
+   "name": "Terrell Owens",
+   "value": 15934
+  },
+  "right": {
+   "name": "Randy Moss",
+   "value": 15292
+  },
+  "answer": "lower",
+  "payoff": "Only Jerry Rice and Larry Fitzgerald have more than Owens.",
+  "ask": "Higher or lower? Did you get it?",
+  "sources": [
+   "https://www.pro-football-reference.com/leaders/rec_yds_career.htm",
+   "https://www.profootballhof.com/top-20-receiving-yards"
+  ]
+ },
+ {
+  "id": "boxscore-14",
+  "format": "boxscore",
+  "sport": "nba",
+  "who": "the friend who thinks 81 is the record",
+  "send": "Send this to the friend who thinks 81 is the record.",
+  "reason": "disbelief",
+  "hook": "100 points. 28 free throws. From a 51% free-throw shooter.",
+  "stats": [
+   {
+    "v": "100",
+    "k": "POINTS"
+   },
+   {
+    "v": "28/32",
+    "k": "FREE THROWS"
+   }
+  ],
+  "context": [
+   "Wilt Chamberlain vs New York.",
+   "March 2, 1962. Hershey, Pennsylvania.",
+   "Still the NBA single-game record."
+  ],
+  "twist": "His career free-throw mark: 51.1%.",
+  "ask": "Will anyone ever score 100 again?",
+  "sources": [
+   "https://www.basketball-reference.com/boxscores/196203020PHW.html",
+   "https://www.basketball-reference.com/players/c/chambwi01.html",
+   "https://www.nba.com/news/history-moment-wilt-chamberlain-scores-100-points"
+  ]
+ },
+ {
+  "id": "boxscore-15",
+  "format": "boxscore",
+  "sport": "mlb",
+  "who": "the friend who says pitching is easy",
+  "send": "Send this to the friend who says pitching is easy.",
+  "reason": "disbelief",
+  "hook": "Two no-hitters. In a row. Nobody else has ever done it.",
+  "stats": [
+   {
+    "v": "2",
+    "k": "NO-HITTERS"
+   },
+   {
+    "v": "4",
+    "k": "DAYS APART"
+   }
+  ],
+  "context": [
+   "Johnny Vander Meer, Cincinnati Reds.",
+   "June 11 and June 15, 1938.",
+   "No. 2: Ebbets Field's first night game."
+  ],
+  "twist": "Still the only back-to-back no-hitters in MLB history.",
+  "ask": "Will anyone ever throw three in a row?",
+  "sources": [
+   "https://sabr.org/gamesproj/game/june-15-1938-johnny-vander-meer-tosses-second-straight-no-hitter-in-historic-night-game-at-ebbets-field/",
+   "https://www.mlb.com/news/johnny-vander-meer-threw-consecutive-no-hitters"
+  ]
  }
 ]

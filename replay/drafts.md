@@ -88,3 +88,24 @@ Every spoken claim below must be true. Positions in the 3D scene are a recreatio
 5. Sixty yards. Touchdown.
 6. Steelers win thirteen to seven. Their first playoff win ever.
 Ask: did it touch Tatum? Thumb up: catch. Thumb down: no catch.
+
+## replay-13 The River City Relay (Dec 21, 2003, Saints at Jaguars, Jacksonville)
+1. Seventy-five yards. Three laterals. A touchdown with no time left. And they still lost.
+2. Saints down twenty to thirteen. One play left. Their own twenty-five.
+3. Aaron Brooks hits Donte Stallworth at midfield. He breaks free to the thirty-three.
+4. Stallworth to Michael Lewis. Lewis to Deuce McAllister.
+5. McAllister flips it back to Jerome Pathon, and he's gone.
+6. Touchdown. No time left. Down one. Just kick the extra point.
+7. John Carney misses it wide right.
+8. Jaguars win twenty to nineteen. The Saints' playoff hopes: gone.
+Ask: River City Relay or Music City Miracle: which lateral play was crazier?
+
+## replay-14 The Holy Roller (Sep 10, 1978, Raiders at Chargers, San Diego)
+1. The ball was fumbled, batted and kicked into the end zone. And it counted.
+2. Chargers up twenty to fourteen. Ten seconds left. Raiders at the fourteen.
+3. Ken Stabler is about to be sacked. The ball squirts forward.
+4. Pete Banaszak can't pick it up. He shoves it toward the goal line.
+5. Dave Casper kicks it into the end zone and falls on it.
+6. Touchdown. The kick makes it twenty-one to twenty. Raiders win.
+7. After the season, the NFL changed the rules because of this play.
+Ask: Should it have counted? Thumb up: yes. Thumb down: no.

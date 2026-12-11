@@ -7418,5 +7418,1817 @@
    "https://www.steelers.com/news/it-all-started-with-the-immaculate-reception-3641245",
    "https://en.wikipedia.org/wiki/Immaculate_Reception"
   ]
+ },
+ {
+  "id": "replay-13",
+  "format": "replay",
+  "title": "The River City Relay",
+  "kicker": "SAINTS AT JAGUARS · DEC 21, 2003",
+  "sport": "nfl",
+  "field": "football",
+  "direction": 1,
+  "headline": "3 LATERALS. 75 YARDS. TD.\n*THEN THE KICK MISSED.*",
+  "hook": "Rebuilt in 3D from the play-by-play (positions approximate). Saints down 20–13 at their own 25, 6 seconds left (official play-by-play).",
+  "teams": {
+   "a": {
+    "abbr": "NO",
+    "color": "#101820",
+    "trim": "#d3bc8d"
+   },
+   "b": {
+    "abbr": "JAX",
+    "color": "#006778",
+    "trim": "#d7a22a"
+   }
+  },
+  "endzones": {
+   "left": "#101820",
+   "right": "#006778"
+  },
+  "bug": {
+   "a": 13,
+   "b": 20,
+   "clock": "4TH 0:06"
+  },
+  "counter": {
+   "label": "YARDS",
+   "actor": "pathon",
+   "x0": 25,
+   "sign": 1,
+   "max": 75
+  },
+  "play": {
+   "actors": [
+    {
+     "name": "pathon",
+     "team": "a",
+     "role": "carrier",
+     "keys": [
+      [
+       0,
+       25,
+       5
+      ],
+      [
+       2.0,
+       48,
+       8
+      ],
+      [
+       4.0,
+       62,
+       12
+      ],
+      [
+       5.8,
+       71,
+       16
+      ],
+      [
+       6.6,
+       74.5,
+       17.5
+      ],
+      [
+       7.1,
+       76,
+       17
+      ],
+      [
+       8.4,
+       88,
+       11
+      ],
+      [
+       9.4,
+       99,
+       8.5
+      ],
+      [
+       10.0,
+       103,
+       8
+      ],
+      [
+       10.2,
+       80,
+       50
+      ]
+     ]
+    },
+    {
+     "name": "brooks",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       20,
+       26.7
+      ],
+      [
+       1.0,
+       17,
+       26.7
+      ],
+      [
+       1.4,
+       16.8,
+       26.9
+      ],
+      [
+       3.2,
+       22,
+       26
+      ],
+      [
+       10.2,
+       80,
+       46
+      ]
+     ]
+    },
+    {
+     "name": "stallworth",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       25,
+       10
+      ],
+      [
+       1.4,
+       40,
+       13
+      ],
+      [
+       2.4,
+       50,
+       16
+      ],
+      [
+       3.2,
+       60,
+       20
+      ],
+      [
+       3.8,
+       67,
+       23
+      ],
+      [
+       4.6,
+       68,
+       24
+      ],
+      [
+       10.2,
+       80,
+       42
+      ]
+     ]
+    },
+    {
+     "name": "lewis",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       24,
+       33
+      ],
+      [
+       1.6,
+       40,
+       32
+      ],
+      [
+       3.0,
+       56,
+       30
+      ],
+      [
+       3.8,
+       65,
+       27
+      ],
+      [
+       4.0,
+       66.5,
+       26.5
+      ],
+      [
+       4.9,
+       74,
+       28
+      ],
+      [
+       5.6,
+       75,
+       29
+      ],
+      [
+       10.2,
+       80,
+       38
+      ]
+     ]
+    },
+    {
+     "name": "mcallister",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       18,
+       24
+      ],
+      [
+       1.6,
+       30,
+       26
+      ],
+      [
+       3.4,
+       55,
+       30
+      ],
+      [
+       4.6,
+       70,
+       31
+      ],
+      [
+       5.0,
+       73.5,
+       30
+      ],
+      [
+       6.0,
+       78,
+       27
+      ],
+      [
+       6.6,
+       79,
+       25
+      ],
+      [
+       7.2,
+       79.5,
+       24.5
+      ],
+      [
+       10.2,
+       80,
+       34
+      ]
+     ]
+    },
+    {
+     "name": "carney",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       45,
+       -5
+      ],
+      [
+       10.2,
+       86.5,
+       25.2
+      ],
+      [
+       10.55,
+       86.5,
+       25.2
+      ],
+      [
+       10.75,
+       89.2,
+       26.2
+      ],
+      [
+       12.0,
+       90.5,
+       26.4
+      ]
+     ]
+    },
+    {
+     "name": "holder",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       47,
+       -5
+      ],
+      [
+       10.2,
+       91,
+       26.7
+      ]
+     ]
+    },
+    {
+     "name": "o1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       24.4,
+       21.9
+      ],
+      [
+       2.6,
+       22.6,
+       21.9
+      ],
+      [
+       10.2,
+       97.6,
+       20.0
+      ]
+     ]
+    },
+    {
+     "name": "o2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       24.4,
+       24.3
+      ],
+      [
+       2.6,
+       22.6,
+       24.3
+      ],
+      [
+       10.2,
+       97.6,
+       23.35
+      ]
+     ]
+    },
+    {
+     "name": "o3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       24.4,
+       26.7
+      ],
+      [
+       2.6,
+       22.6,
+       26.7
+      ],
+      [
+       10.2,
+       97.6,
+       26.7
+      ]
+     ]
+    },
+    {
+     "name": "o4",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       24.4,
+       29.1
+      ],
+      [
+       2.6,
+       22.6,
+       29.1
+      ],
+      [
+       10.2,
+       97.6,
+       30.05
+      ]
+     ]
+    },
+    {
+     "name": "o5",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       24.4,
+       31.5
+      ],
+      [
+       2.6,
+       22.6,
+       31.5
+      ],
+      [
+       10.2,
+       97.6,
+       33.4
+      ]
+     ]
+    },
+    {
+     "name": "d1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       26.2,
+       22.0
+      ],
+      [
+       1.6,
+       22.5,
+       22.0
+      ],
+      [
+       2.6,
+       21.5,
+       22.0
+      ],
+      [
+       10.2,
+       99.0,
+       21.8
+      ],
+      [
+       12.0,
+       98.6,
+       22.0
+      ]
+     ]
+    },
+    {
+     "name": "d2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       26.2,
+       25.5
+      ],
+      [
+       1.6,
+       22.5,
+       25.5
+      ],
+      [
+       2.6,
+       21.5,
+       25.5
+      ],
+      [
+       10.2,
+       99.0,
+       25.0
+      ],
+      [
+       12.0,
+       98.6,
+       25.0
+      ]
+     ]
+    },
+    {
+     "name": "d3",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       26.2,
+       29.0
+      ],
+      [
+       1.6,
+       22.5,
+       29.0
+      ],
+      [
+       2.6,
+       21.5,
+       29.0
+      ],
+      [
+       10.2,
+       99.0,
+       28.2
+      ],
+      [
+       12.0,
+       98.6,
+       28.0
+      ]
+     ]
+    },
+    {
+     "name": "d4",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       26.2,
+       32.5
+      ],
+      [
+       1.6,
+       22.5,
+       32.5
+      ],
+      [
+       2.6,
+       21.5,
+       32.5
+      ],
+      [
+       10.2,
+       99.0,
+       31.400000000000002
+      ],
+      [
+       12.0,
+       98.6,
+       31.0
+      ]
+     ]
+    },
+    {
+     "name": "s1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       70,
+       38
+      ],
+      [
+       2.0,
+       64,
+       30
+      ],
+      [
+       3.2,
+       61,
+       22
+      ],
+      [
+       3.8,
+       66,
+       25
+      ],
+      [
+       4.8,
+       72,
+       29
+      ],
+      [
+       6.0,
+       77,
+       29
+      ],
+      [
+       7.0,
+       79,
+       26.5
+      ],
+      [
+       10.2,
+       99.0,
+       36.0
+      ]
+     ]
+    },
+    {
+     "name": "s2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       72,
+       20
+      ],
+      [
+       2.0,
+       66,
+       18
+      ],
+      [
+       3.2,
+       63,
+       19.5
+      ],
+      [
+       3.8,
+       66,
+       22
+      ],
+      [
+       5.0,
+       74,
+       26
+      ],
+      [
+       6.4,
+       79,
+       23
+      ],
+      [
+       7.4,
+       80,
+       21
+      ],
+      [
+       10.2,
+       99.0,
+       17.0
+      ]
+     ]
+    },
+    {
+     "name": "cb1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       62,
+       46
+      ],
+      [
+       2.0,
+       60,
+       40
+      ],
+      [
+       3.6,
+       66,
+       33
+      ],
+      [
+       5.0,
+       74,
+       32
+      ],
+      [
+       6.4,
+       78.5,
+       28.5
+      ],
+      [
+       7.4,
+       80,
+       27
+      ],
+      [
+       10.2,
+       100.5,
+       40.0
+      ]
+     ]
+    },
+    {
+     "name": "cb2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       50,
+       8
+      ],
+      [
+       2.0,
+       48,
+       12
+      ],
+      [
+       2.8,
+       50.5,
+       14.5
+      ],
+      [
+       3.4,
+       53,
+       15
+      ],
+      [
+       4.6,
+       60,
+       14
+      ],
+      [
+       6.0,
+       68,
+       13
+      ],
+      [
+       8.4,
+       86,
+       13
+      ],
+      [
+       9.6,
+       96,
+       11.5
+      ],
+      [
+       10.2,
+       100.5,
+       13.0
+      ]
+     ]
+    },
+    {
+     "name": "lb1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       40,
+       28
+      ],
+      [
+       2.0,
+       44,
+       22
+      ],
+      [
+       3.0,
+       52,
+       19
+      ],
+      [
+       4.0,
+       60,
+       21
+      ],
+      [
+       5.4,
+       68,
+       25
+      ],
+      [
+       10.2,
+       99.0,
+       30.0
+      ]
+     ]
+    },
+    {
+     "name": "douglas",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       26.2,
+       36
+      ],
+      [
+       2.0,
+       30,
+       30
+      ],
+      [
+       4.0,
+       50,
+       24
+      ],
+      [
+       6.0,
+       70,
+       18
+      ],
+      [
+       8.0,
+       88,
+       13
+      ],
+      [
+       9.4,
+       97,
+       10.5
+      ],
+      [
+       10.0,
+       98,
+       10
+      ],
+      [
+       10.2,
+       99.0,
+       24.0
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     0,
+     25,
+     26.7,
+     0.3
+    ],
+    [
+     0.3,
+     20,
+     26.7,
+     1.2
+    ],
+    [
+     0.3,
+     "held",
+     "brooks"
+    ],
+    [
+     1.4,
+     16.8,
+     26.9,
+     2.0,
+     9
+    ],
+    [
+     2.4,
+     50,
+     16,
+     1.3
+    ],
+    [
+     2.4,
+     "held",
+     "stallworth"
+    ],
+    [
+     3.8,
+     67,
+     23,
+     1.2,
+     1.0
+    ],
+    [
+     4.0,
+     66.5,
+     26.5,
+     1.2
+    ],
+    [
+     4.0,
+     "held",
+     "lewis"
+    ],
+    [
+     4.9,
+     74,
+     28,
+     1.2,
+     1.0
+    ],
+    [
+     5.0,
+     73.5,
+     30,
+     1.2
+    ],
+    [
+     5.0,
+     "held",
+     "mcallister"
+    ],
+    [
+     6.6,
+     79,
+     25,
+     1.2,
+     2.0
+    ],
+    [
+     7.1,
+     76,
+     17,
+     1.2
+    ],
+    [
+     7.1,
+     "held",
+     "pathon"
+    ],
+    [
+     10.2,
+     97.6,
+     26.7,
+     0.3
+    ],
+    [
+     10.5,
+     91,
+     26.7,
+     0.3
+    ],
+    [
+     10.5,
+     "held",
+     "holder"
+    ],
+    [
+     10.75,
+     90.6,
+     26.6,
+     0.3,
+     8.0
+    ],
+    [
+     12.0,
+     113,
+     21.0,
+     3.2
+    ]
+   ],
+   "trail": {
+    "actor": "pathon",
+    "from": 7.1,
+    "color": "#ffd23f"
+   },
+   "marks": [
+    {
+     "x": 25,
+     "color": "#4b92db",
+     "from": 0
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "Seventy-five yards. Three laterals. A touchdown with no time left. And they still lost.",
+    "cap": "*75 yards.* *Three laterals.* A touchdown. And they *still lost.*",
+    "play": [
+     0,
+     0
+    ],
+    "camfix": [
+     [
+      2,
+      26.7,
+      15
+     ],
+     [
+      48,
+      26.7,
+      0
+     ],
+     30
+    ]
+   },
+   {
+    "say": "Saints down twenty to thirteen. One play left. Their own twenty-five.",
+    "cap": "Saints down *20–13.* *One play* left. Their own *25.*",
+    "play": [
+     0,
+     0.3
+    ],
+    "cam": "setup",
+    "focus": [
+     30,
+     26.7
+    ]
+   },
+   {
+    "say": "Aaron Brooks hits Donte Stallworth at midfield. He breaks free to the thirty-three.",
+    "cap": "*Aaron Brooks* hits *Donté Stallworth* at midfield. Free to the *33.*",
+    "play": [
+     0.3,
+     3.8
+    ],
+    "cam": "broadcast",
+    "focus": "stallworth",
+    "ease": true
+   },
+   {
+    "say": "Stallworth to Michael Lewis. Lewis to Deuce McAllister.",
+    "cap": "Stallworth to *Michael Lewis.* Lewis to *Deuce McAllister.*",
+    "play": [
+     3.8,
+     6.4
+    ],
+    "cam": "skycam",
+    "focus": [
+     74,
+     27
+    ]
+   },
+   {
+    "say": "McAllister flips it back to Jerome Pathon, and he's gone.",
+    "cap": "McAllister flips it back to *Jerome Pathon.* He's *gone.*",
+    "play": [
+     6.4,
+     8.4
+    ],
+    "cam": "chase",
+    "focus": "pathon",
+    "counter": true
+   },
+   {
+    "say": "Touchdown. No time left. Down one. Just kick the extra point.",
+    "cap": "*TOUCHDOWN.* No time left. Down *one.* Just kick the *extra point.*",
+    "play": [
+     8.4,
+     10.0
+    ],
+    "cam": "skycam",
+    "focus": "pathon",
+    "counter": true,
+    "stamp": "TOUCHDOWN",
+    "bug": {
+     "a": 19,
+     "clock": "4TH 0:00"
+    },
+    "crowd": true
+   },
+   {
+    "say": "John Carney misses it wide right.",
+    "cap": "*John Carney* misses it *wide right.*",
+    "play": [
+     10.2,
+     12.0
+    ],
+    "camfix": [
+     [
+      80,
+      28.5,
+      3.0
+     ],
+     [
+      110,
+      25.0,
+      6.5
+     ],
+     44
+    ]
+   },
+   {
+    "say": "Jaguars win twenty to nineteen. The Saints' playoff hopes: gone.",
+    "cap": "Jaguars win *20–19.* Saints playoff hopes: *gone.*",
+    "play": [
+     12.0,
+     12.0
+    ],
+    "cam": "wide",
+    "bug": {
+     "clock": "FINAL"
+    },
+    "stamp": "NO GOOD"
+   }
+  ],
+  "ask_short": "RIVER CITY OR MUSIC CITY?",
+  "ask": "River City Relay or Music City Miracle: which lateral play was crazier? Comment 👇",
+  "who": "a Saints fan",
+  "send": "Send this to a Saints fan. Seventy-five yards for nothing.",
+  "sources": [
+   "https://static.www.nfl.com/image/upload/v1677631953/gamecenter/10012003-1221-02f4-ccc4-b9261b360b88.pdf",
+   "https://en.wikipedia.org/wiki/River_City_Relay",
+   "https://thecomeback.com/nfl/saints-jaguars-river-city-relay-anniversary.html"
+  ],
+  "ball_glow": 2.5
+ },
+ {
+  "id": "replay-14",
+  "format": "replay",
+  "title": "The Holy Roller",
+  "kicker": "RAIDERS AT CHARGERS · SEP 10, 1978",
+  "sport": "nfl",
+  "field": "football",
+  "direction": 1,
+  "headline": "10 SECONDS. DOWN 20–14.\n*THEY FUMBLED IT IN.*",
+  "hook": "Rebuilt in 3D from the play-by-play (positions approximate). Raiders down 20–14 at the San Diego 14, 10 seconds left.",
+  "teams": {
+   "a": {
+    "abbr": "OAK",
+    "color": "#a5acaf",
+    "trim": "#000000"
+   },
+   "b": {
+    "abbr": "SD",
+    "color": "#0080c6",
+    "trim": "#ffc20e"
+   }
+  },
+  "endzones": {
+   "left": "#a5acaf",
+   "right": "#0080c6"
+  },
+  "bug": {
+   "a": 14,
+   "b": 20,
+   "clock": "4TH 0:10"
+  },
+  "play": {
+   "actors": [
+    {
+     "name": "casper",
+     "team": "a",
+     "role": "carrier",
+     "keys": [
+      [
+       0,
+       86,
+       34
+      ],
+      [
+       1.4,
+       92,
+       33
+      ],
+      [
+       2.6,
+       93,
+       30
+      ],
+      [
+       3.8,
+       93.5,
+       28.8
+      ],
+      [
+       4.5,
+       95,
+       28.2
+      ],
+      [
+       5.6,
+       101.2,
+       27.8
+      ],
+      [
+       6.3,
+       102.4,
+       27.7
+      ],
+      [
+       6.8,
+       102.6,
+       27.7
+      ]
+     ]
+    },
+    {
+     "name": "stabler",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       85,
+       26.7
+      ],
+      [
+       1.0,
+       80,
+       26.7
+      ],
+      [
+       1.8,
+       77,
+       27.5
+      ],
+      [
+       2.2,
+       76.4,
+       27.8
+      ],
+      [
+       2.8,
+       76.8,
+       28.4
+      ]
+     ]
+    },
+    {
+     "name": "lowe",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       87.4,
+       31
+      ],
+      [
+       1.2,
+       81,
+       29.5
+      ],
+      [
+       2.0,
+       77.4,
+       28.2
+      ],
+      [
+       2.4,
+       76.9,
+       28
+      ],
+      [
+       3.0,
+       76.6,
+       28.2
+      ]
+     ]
+    },
+    {
+     "name": "banaszak",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       79,
+       26.7
+      ],
+      [
+       1.0,
+       81,
+       24
+      ],
+      [
+       2.2,
+       84,
+       26.5
+      ],
+      [
+       3.2,
+       87,
+       27.8
+      ],
+      [
+       3.5,
+       88,
+       28
+      ],
+      [
+       4.2,
+       89.5,
+       28.4
+      ]
+     ]
+    },
+    {
+     "name": "w1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       85.5,
+       48
+      ],
+      [
+       1.6,
+       95,
+       46
+      ],
+      [
+       3.4,
+       102,
+       43
+      ]
+     ]
+    },
+    {
+     "name": "w2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       85.5,
+       6
+      ],
+      [
+       1.6,
+       95,
+       9
+      ],
+      [
+       3.4,
+       103,
+       12
+      ]
+     ]
+    },
+    {
+     "name": "o1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       85.4,
+       21.9
+      ],
+      [
+       1.6,
+       83.8,
+       21.9
+      ],
+      [
+       3.0,
+       83.4,
+       21.9
+      ]
+     ]
+    },
+    {
+     "name": "o2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       85.4,
+       24.3
+      ],
+      [
+       1.6,
+       83.8,
+       24.3
+      ],
+      [
+       3.0,
+       83.4,
+       24.3
+      ]
+     ]
+    },
+    {
+     "name": "o3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       85.4,
+       26.7
+      ],
+      [
+       1.6,
+       83.8,
+       26.7
+      ],
+      [
+       3.0,
+       83.4,
+       26.7
+      ]
+     ]
+    },
+    {
+     "name": "o4",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       85.4,
+       29.1
+      ],
+      [
+       1.6,
+       83.8,
+       29.1
+      ],
+      [
+       3.0,
+       83.4,
+       29.1
+      ]
+     ]
+    },
+    {
+     "name": "o5",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       85.4,
+       31.5
+      ],
+      [
+       1.6,
+       83.8,
+       31.5
+      ],
+      [
+       3.0,
+       83.4,
+       31.5
+      ]
+     ]
+    },
+    {
+     "name": "d1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       87.2,
+       22.0
+      ],
+      [
+       1.6,
+       84.8,
+       22.0
+      ],
+      [
+       3.0,
+       84.6,
+       22.0
+      ],
+      [
+       4.4,
+       87.5,
+       23.0
+      ]
+     ]
+    },
+    {
+     "name": "d2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       87.2,
+       25.5
+      ],
+      [
+       1.6,
+       84.8,
+       25.5
+      ],
+      [
+       3.0,
+       84.6,
+       25.5
+      ],
+      [
+       4.4,
+       87.5,
+       26.5
+      ]
+     ]
+    },
+    {
+     "name": "d3",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       87.2,
+       29.0
+      ],
+      [
+       1.6,
+       84.8,
+       29.0
+      ],
+      [
+       3.0,
+       84.6,
+       29.0
+      ],
+      [
+       4.4,
+       87.5,
+       30.0
+      ]
+     ]
+    },
+    {
+     "name": "cb1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       92,
+       45
+      ],
+      [
+       1.6,
+       97,
+       44
+      ],
+      [
+       3.4,
+       99,
+       40
+      ],
+      [
+       5.0,
+       99.5,
+       33
+      ]
+     ]
+    },
+    {
+     "name": "cb2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       92,
+       9
+      ],
+      [
+       1.6,
+       97,
+       11
+      ],
+      [
+       3.4,
+       99,
+       16
+      ],
+      [
+       5.0,
+       99.5,
+       21
+      ]
+     ]
+    },
+    {
+     "name": "lb1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       91,
+       22
+      ],
+      [
+       1.6,
+       95,
+       24
+      ],
+      [
+       3.4,
+       94,
+       27
+      ],
+      [
+       4.6,
+       97,
+       26.5
+      ],
+      [
+       5.6,
+       100,
+       26.5
+      ]
+     ]
+    },
+    {
+     "name": "s1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       96,
+       33
+      ],
+      [
+       1.6,
+       99,
+       33
+      ],
+      [
+       3.4,
+       98,
+       31
+      ],
+      [
+       4.8,
+       99.4,
+       29.4
+      ],
+      [
+       5.8,
+       102,
+       28.6
+      ]
+     ]
+    },
+    {
+     "name": "s2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       97,
+       20
+      ],
+      [
+       1.6,
+       101,
+       21
+      ],
+      [
+       3.6,
+       99,
+       24
+      ],
+      [
+       5.2,
+       101,
+       25.5
+      ],
+      [
+       6.2,
+       102.6,
+       26.2
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     0,
+     86,
+     26.7,
+     0.3
+    ],
+    [
+     0.3,
+     81,
+     26.7,
+     1.2
+    ],
+    [
+     0.3,
+     "held",
+     "stabler"
+    ],
+    [
+     2.2,
+     76.6,
+     27.9,
+     1.2,
+     1.0
+    ],
+    [
+     3.3,
+     87.6,
+     28.0,
+     0.2
+    ],
+    [
+     3.45,
+     87.9,
+     28.0,
+     0.2,
+     0.4
+    ],
+    [
+     4.5,
+     95.0,
+     28.2,
+     0.2
+    ],
+    [
+     4.6,
+     95.4,
+     28.2,
+     0.2,
+     0.7
+    ],
+    [
+     5.7,
+     101.6,
+     27.8,
+     0.2
+    ],
+    [
+     6.3,
+     102.4,
+     27.7,
+     0.25
+    ]
+   ],
+   "marks": [
+    {
+     "x": 86,
+     "color": "#4b92db",
+     "from": 0
+    },
+    {
+     "x": 100,
+     "color": "#ffd23f",
+     "from": 0
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "The ball was fumbled, batted and kicked into the end zone. And it counted.",
+    "cap": "*Fumbled.* *Batted.* *Kicked.* Into the end zone. And it *counted.*",
+    "play": [
+     0,
+     0
+    ],
+    "camfix": [
+     [
+      66,
+      18,
+      8
+     ],
+     [
+      96,
+      28,
+      1
+     ],
+     30
+    ]
+   },
+   {
+    "say": "Chargers up twenty to fourteen. Ten seconds left. Raiders at the fourteen.",
+    "cap": "Chargers up *20–14.* *0:10* left. Raiders at the *14.*",
+    "play": [
+     0,
+     0.4
+    ],
+    "cam": "setup",
+    "focus": [
+     84,
+     26.7
+    ],
+    "dir": -1
+   },
+   {
+    "say": "Ken Stabler is about to be sacked. The ball squirts forward.",
+    "cap": "*Ken Stabler* is about to be sacked. The ball squirts *forward.*",
+    "play": [
+     0.4,
+     3.0
+    ],
+    "cam": "broadcast",
+    "focus": [
+     80,
+     27
+    ],
+    "ease": true
+   },
+   {
+    "say": "Pete Banaszak can't pick it up. He shoves it toward the goal line.",
+    "cap": "*Pete Banaszak* can't pick it up. He shoves it toward the *goal line.*",
+    "play": [
+     3.0,
+     4.7
+    ],
+    "cam": "skycam",
+    "focus": [
+     92,
+     28
+    ]
+   },
+   {
+    "say": "Dave Casper kicks it into the end zone and falls on it.",
+    "cap": "*Dave Casper* kicks it into the end zone and *falls on it.*",
+    "play": [
+     4.7,
+     6.8
+    ],
+    "cam": "low",
+    "focus": "casper"
+   },
+   {
+    "say": "Touchdown. The kick makes it twenty-one to twenty. Raiders win.",
+    "cap": "*TOUCHDOWN.* The kick makes it *21–20.* Raiders win.",
+    "play": [
+     6.8,
+     6.8
+    ],
+    "cam": "chase",
+    "focus": "casper",
+    "stamp": "TOUCHDOWN",
+    "bug": {
+     "a": 21,
+     "clock": "FINAL"
+    },
+    "crowd": true
+   },
+   {
+    "say": "After the season, the NFL changed the rules because of this play.",
+    "cap": "After the season, the NFL *changed the rules* because of this play.",
+    "play": [
+     6.8,
+     6.8
+    ],
+    "cam": "wide"
+   }
+  ],
+  "ask_short": "SHOULD IT HAVE COUNTED?",
+  "ask": "Should it have counted? 👍 yes, 👎 no. Comment 👇",
+  "who": "a Chargers fan",
+  "send": "Send this to a Chargers fan. Ten seconds left.",
+  "sources": [
+   "https://profootballhof.com/news/the-holy-roller",
+   "https://www.espn.com/blog/nflnation/post/_/id/283374/40-years-later-the-holy-roller-still-a-zany-impossible-dream-of-a-play",
+   "https://en.wikipedia.org/wiki/Holy_Roller_(American_football)"
+  ],
+  "ball_glow": 1.5
  }
 ]
