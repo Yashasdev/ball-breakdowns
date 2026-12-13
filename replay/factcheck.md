@@ -374,3 +374,20 @@ Cards checked in the same pass: hilo-13 (Howe 801, Gretzky 894, Ovechkin passed 
 career .511), boxscore-15 (Vander Meer, Jun 11 and 15, 1938; Ebbets Field's first night game; still the only one):
 all TRUE. **FALSE and dropped:** "Kobe's 81 is second" (Bam Adebayo scored 83 on Mar 10, 2026), so boxscore-14's
 send line only says 81 isn't the record; no free-throw-record line either (Adebayo made 36 that night).
+
+## replay-15 The Band Play and replay-16 The Fail Mary (blind check Dec 13, 2026, separate agent)
+R15: Stanford led 20-19 after Harmon's FG (Elway's timeout left 8 s; 4 s remained for the kickoff); Harmon squibbed
+from the Stanford 25 (15-yard celebration penalty); Moen -> Rodgers -> Garner -> Rodgers -> Ford -> Moen: five laterals;
+Ford's lateral was blind over his right shoulder from about the Stanford 27; 144 band members on the field; Moen ran
+through them; final 25-20, no extra point attempted. Garner's knee is a well-known dispute (Stanford says down, Garner
+says no; replays inconclusive), hence the thumbs vote. All TRUE. **Not stated:** the fielding spot (sources say Cal 43,
+44, 45 or 46), return yards, and a run direction (the play zigzagged); the voice says none of them.
+R16: Packers led 12-7; 8 s left, 4th and 10 at the GB 24; Wilson scrambled and threw to the corner of the end zone
+(direction and corner unverified, so the voice says neither); Tate shoved Sam Shields, no flag (NFL later said OPI
+should have been called); Jennings and Tate both had hands on it; ruled simultaneous catch, upheld on review; 14-12
+after the PAT ~10 min later; replacement officials; NFLRA deal Sep 26, 2012 ("two days later"); 24-yard TD. **Reworded:**
+the back judge "waved his arms" (widely read as touchback, not settled), so the voice no longer says "signaled touchback".
+Cards checked in the same pass: cap-21 (2010-11 Mavs: Barea, Cardinal, Mahinmi real; "Marcus Pellton" no NBA player),
+cap-22 (Bills starters Losman 2005-08, Edwards 2007-10, Thad Lewis 2013 real; "Tanner Wolcott" no NFL player; drought
+17 seasons, 2000-16), guess-15 Tim Duncan and guess-16 Randy Moss: all TRUE. **Reworded:** Moss's "still the rookie
+record" dropped (the 2026 season is in progress), the clue is just "17 TD catches as a rookie".

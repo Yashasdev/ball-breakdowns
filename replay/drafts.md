@@ -109,3 +109,23 @@ Ask: River City Relay or Music City Miracle: which lateral play was crazier?
 6. Touchdown. The kick makes it twenty-one to twenty. Raiders win.
 7. After the season, the NFL changed the rules because of this play.
 Ask: Should it have counted? Thumb up: yes. Thumb down: no.
+
+## replay-15 The Band Play (Nov 20, 1982, Stanford at Cal, the Big Game, Berkeley)
+1. Five laterals. Four seconds. Straight through the band. Touchdown.
+2. Stanford up twenty to nineteen. Four seconds left. They squib the kickoff.
+3. Kevin Moen fields it and laterals to Richard Rodgers.
+4. Rodgers to Dwight Garner. Garner, wrapped up, flips it back to Rodgers.
+5. Rodgers to Mariet Ford. Ford throws it blind over his shoulder to Moen.
+6. Stanford's band is already on the field. Moen runs right through it.
+7. Touchdown. No extra point. Cal wins twenty-five to twenty.
+Ask: was Garner down before he pitched it? Thumb up: touchdown. Thumb down: down.
+
+## replay-16 The Fail Mary (Sep 24, 2012, Packers at Seahawks, Monday Night Football, Seattle)
+1. One ref signaled touchdown. Another waved his arms. Touchdown won.
+2. Packers up twelve to seven. Eight seconds left. Seahawks at the twenty-four.
+3. Russell Wilson scrambles and throws it to the corner of the end zone.
+4. Golden Tate shoves a defender out of the way. No flag.
+5. Tate and M.D. Jennings both grab it. One official signals touchdown.
+6. Called a simultaneous catch. Touchdown. The review upholds it.
+7. Seahawks win fourteen to twelve. Two days later, the league made a deal with its regular refs.
+Ask: catch or interception? Thumb up: catch. Thumb down: interception.

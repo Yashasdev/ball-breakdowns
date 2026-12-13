@@ -3576,5 +3576,113 @@
    "https://sabr.org/gamesproj/game/june-15-1938-johnny-vander-meer-tosses-second-straight-no-hitter-in-historic-night-game-at-ebbets-field/",
    "https://www.mlb.com/news/johnny-vander-meer-threw-consecutive-no-hitters"
   ]
+ },
+ {
+  "id": "cap-21",
+  "format": "cap",
+  "sport": "nba",
+  "who": "a Heat fan",
+  "send": "Send this to a Heat fan. 2011. Dirk. Enough said.",
+  "reason": "tease",
+  "hook": "The 2011 Mavs beat the Heat for the title. One of these four never played for them.",
+  "group": "The 2011 champion Mavs",
+  "names": [
+   {
+    "name": "J.J. Barea",
+    "line": "G · 2010-11 Mavericks"
+   },
+   {
+    "name": "Brian Cardinal",
+    "line": "F · 2010-11 Mavericks"
+   },
+   {
+    "name": "Marcus Pellton",
+    "line": "G · 2010-11 Mavericks"
+   },
+   {
+    "name": "Ian Mahinmi",
+    "line": "C · 2010-11 Mavericks"
+   }
+  ],
+  "fake": 2,
+  "proof": "Brian Cardinal came off the bench for the 2011 champion Mavericks.",
+  "ask": "Which one did you pick? Be honest.",
+  "sources": [
+   "https://www.basketball-reference.com/teams/DAL/2011.html",
+   "https://en.wikipedia.org/wiki/2011_NBA_Finals"
+  ]
+ },
+ {
+  "id": "cap-22",
+  "format": "cap",
+  "sport": "nfl",
+  "who": "a Bills fan",
+  "send": "Send this to a Bills fan. Seventeen straight Januarys off.",
+  "reason": "tease",
+  "hook": "The Bills missed the playoffs 17 straight years. One of these QBs never started for them.",
+  "group": "Bills QBs in the drought",
+  "names": [
+   {
+    "name": "Tanner Wolcott",
+    "line": "QB · Bills starter"
+   },
+   {
+    "name": "J.P. Losman",
+    "line": "QB · 2005-08 Bills"
+   },
+   {
+    "name": "Trent Edwards",
+    "line": "QB · 2007-10 Bills"
+   },
+   {
+    "name": "Thad Lewis",
+    "line": "QB · 2013 Bills"
+   }
+  ],
+  "fake": 0,
+  "proof": "Thad Lewis started five games for the 2013 Bills.",
+  "ask": "Which one did you pick? Be honest.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Buffalo_Bills_starting_quarterbacks",
+   "https://www.espn.com/blog/buffalo-bills/post/_/id/30699/bills-end-their-17-year-playoff-drought-and-the-rest-is-gravy"
+  ]
+ },
+ {
+  "id": "guess-15",
+  "format": "guess",
+  "sport": "nba",
+  "answer": "Tim Duncan",
+  "clues": [
+   "Started out as a swimmer in the U.S. Virgin Islands",
+   "Played four years at Wake Forest",
+   "No. 1 overall pick in 1997",
+   "5 NBA titles, all with one team",
+   "19 seasons with the Spurs"
+  ],
+  "payoff": "19 seasons, one team, five rings.",
+  "ask": "Best power forward ever? Make your case",
+  "sources": [
+   "https://www.basketball-reference.com/players/d/duncati01.html",
+   "https://en.wikipedia.org/wiki/Tim_Duncan"
+  ]
+ },
+ {
+  "id": "guess-16",
+  "format": "guess",
+  "sport": "nfl",
+  "answer": "Randy Moss",
+  "clues": [
+   "Played college ball at Marshall",
+   "Drafted 21st overall in 1998",
+   "17 TD catches as a rookie",
+   "Record 23 TD catches in 2007",
+   "156 career TD catches, 2nd all-time"
+  ],
+  "payoff": "156 touchdowns. Only Jerry Rice has more.",
+  "ask": "Best deep threat ever? Make your case",
+  "sources": [
+   "https://www.pro-football-reference.com/players/M/MossRa00.htm",
+   "https://en.wikipedia.org/wiki/Randy_Moss"
+  ]
  }
 ]
