@@ -3684,5 +3684,411 @@
    "https://www.pro-football-reference.com/players/M/MossRa00.htm",
    "https://en.wikipedia.org/wiki/Randy_Moss"
   ]
+ },
+ {
+  "id": "cap-23",
+  "format": "cap",
+  "sport": "nfl",
+  "who": "a Texans fan",
+  "send": "Send this to a Texans fan. They've watched a lot of quarterbacks.",
+  "reason": "tease",
+  "hook": "The Texans have started a lot of QBs. One of these never played a down.",
+  "group": "Texans starting QBs",
+  "names": [
+   {
+    "name": "Brian Hoyer",
+    "line": "QB · 2015 Texans"
+   },
+   {
+    "name": "T.J. Yates",
+    "line": "QB · 2011 Texans"
+   },
+   {
+    "name": "Derek Castellano",
+    "line": "QB · Texans starter"
+   },
+   {
+    "name": "Tom Savage",
+    "line": "QB · 2016-17 Texans"
+   }
+  ],
+  "fake": 2,
+  "proof": "T.J. Yates started the Texans' first playoff win, in January 2012.",
+  "ask": "Which one did you pick? Be honest.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Houston_Texans_starting_quarterbacks",
+   "https://www.foxnews.com/sports/texans-beat-bengals-to-win-first-playoff-game-31-10"
+  ]
+ },
+ {
+  "id": "cap-24",
+  "format": "cap",
+  "sport": "nba",
+  "who": "a Raptors fan",
+  "send": "Send this to a Raptors fan. It's their only title team.",
+  "reason": "tease",
+  "hook": "The 2019 Raptors won it all. One of these guys was never on that team.",
+  "group": "2019 Raptors: the title bench",
+  "names": [
+   {
+    "name": "Norman Powell",
+    "line": "G · 2019 Raptors"
+   },
+   {
+    "name": "Chris Boucher",
+    "line": "F · 2019 Raptors"
+   },
+   {
+    "name": "Jeremy Lin",
+    "line": "G · 2019 Raptors"
+   },
+   {
+    "name": "Devin Hollister",
+    "line": "G · 2019 Raptors"
+   }
+  ],
+  "fake": 3,
+  "proof": "Jeremy Lin won a ring with the 2019 Raptors.",
+  "ask": "Which one did you pick? Be honest.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2018%E2%80%9319_Toronto_Raptors_season",
+   "https://bleacherreport.com/articles/2841005-raptors-jeremy-lin-becomes-1st-asian-american-player-to-win-nba-title"
+  ]
+ },
+ {
+  "id": "cap-25",
+  "format": "cap",
+  "sport": "nfl",
+  "who": "a Broncos fan",
+  "send": "Send this to a Broncos fan. Super Bowl 50 roster check.",
+  "reason": "tease",
+  "hook": "The 2015 Broncos won Super Bowl 50. One of these players never existed.",
+  "group": "The Super Bowl 50 Broncos",
+  "names": [
+   {
+    "name": "Brock Osweiler",
+    "line": "QB · 2015 Broncos"
+   },
+   {
+    "name": "Tyrell Ashford",
+    "line": "WR · 2015 Broncos"
+   },
+   {
+    "name": "Owen Daniels",
+    "line": "TE · 2015 Broncos"
+   },
+   {
+    "name": "Ronnie Hillman",
+    "line": "RB · 2015 Broncos"
+   }
+  ],
+  "fake": 1,
+  "proof": "Brock Osweiler started seven games for the 2015 Broncos.",
+  "ask": "Which one did you pick? Be honest.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Denver_Broncos_season",
+   "https://www.foxsports.com/stories/nfl/osweiler-already-named-week-17-starter-vs-chargers"
+  ]
+ },
+ {
+  "id": "hilo-15",
+  "format": "hilo",
+  "sport": "nba",
+  "stat": "Career rebounds (reg. season)",
+  "as_of": "career",
+  "left": {
+   "name": "Wilt Chamberlain",
+   "value": 23924
+  },
+  "right": {
+   "name": "Bill Russell",
+   "value": 21620
+  },
+  "answer": "lower",
+  "payoff": "Nobody in NBA history has more rebounds than Wilt.",
+  "ask": "Higher or lower? Did you get it?",
+  "sources": [
+   "https://www.statmuse.com/nba/ask/career-rebounds-leaders-all-time",
+   "https://en.wikipedia.org/wiki/List_of_National_Basketball_Association_career_rebounding_leaders"
+  ]
+ },
+ {
+  "id": "rank-15",
+  "format": "rank",
+  "sport": "nfl",
+  "question": "Rank these QBs by career passing yards",
+  "stat_label": "career passing yards",
+  "items": [
+   {
+    "name": "Drew Brees",
+    "value": 80358
+   },
+   {
+    "name": "Tom Brady",
+    "value": 89214
+   },
+   {
+    "name": "Peyton Manning",
+    "value": 71940
+   },
+   {
+    "name": "Brett Favre",
+    "value": 71838
+   }
+  ],
+  "order": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "payoff": "Manning finished just 102 yards ahead of Favre.",
+  "ask": "How many did you get in the right spot?",
+  "sources": [
+   "https://www.statmuse.com/nfl/ask/career-passing-yards-leaders-regular-season",
+   "https://en.wikipedia.org/wiki/List_of_National_Football_League_career_passing_yards_leaders"
+  ]
+ },
+ {
+  "id": "rank-16",
+  "format": "rank",
+  "sport": "nba",
+  "question": "Rank these bigs by career blocks",
+  "stat_label": "career blocks",
+  "items": [
+   {
+    "name": "Dikembe Mutombo",
+    "value": 3289
+   },
+   {
+    "name": "Mark Eaton",
+    "value": 3064
+   },
+   {
+    "name": "Hakeem Olajuwon",
+    "value": 3830
+   },
+   {
+    "name": "Kareem Abdul-Jabbar",
+    "value": 3189
+   }
+  ],
+  "order": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "payoff": "Blocks weren't counted until 1973-74, so Kareem's first four seasons are missing.",
+  "ask": "How many did you get in the right spot?",
+  "sources": [
+   "https://www.statmuse.com/nba/ask/career-blocks-leaders-all-time",
+   "https://en.wikipedia.org/wiki/List_of_National_Basketball_Association_career_blocks_leaders"
+  ]
+ },
+ {
+  "id": "pain-15",
+  "format": "pain",
+  "sport": "nba",
+  "who": "a Clippers fan",
+  "send": "Send this to a Clippers fan. Twice, actually: 2015 and 2020.",
+  "reason": "tease",
+  "hook": "Up 3-1 with Kawhi and Paul George. Guess how it ended.",
+  "kicker": "2020 WEST SEMIS · LAC VS DEN",
+  "teams": [
+   {
+    "abbr": "LAC",
+    "color": "#c8102e"
+   },
+   {
+    "abbr": "DEN",
+    "color": "#0e2240"
+   }
+  ],
+  "lead": {
+   "score": [
+    3,
+    1
+   ],
+   "clock": "AFTER GAME 4",
+   "line": "Up 3-1 on Denver."
+  },
+  "steps": [
+   {
+    "score": [
+     3,
+     2
+    ],
+    "clock": "GAME 5 · 105-111"
+   },
+   {
+    "score": [
+     3,
+     3
+    ],
+    "clock": "GAME 6 · 98-111"
+   }
+  ],
+  "final": {
+   "score": [
+    3,
+    4
+   ],
+   "clock": "GAME 7 · 89-104"
+  },
+  "record": "They blew a 3-1 lead to the Rockets in 2015 too.",
+  "jabs": [
+   "3-2. Still up.",
+   "3-3. Uh oh."
+  ],
+  "spoken": [
+   0,
+   1
+  ],
+  "stinger": "Up 3-1. Lost three straight. Again.",
+  "stinger_say": "Up three-one. Lost three straight. Again.",
+  "meter": "Clippers series lead",
+  "ask": "What's the worst loss your team ever took?",
+  "sources": [
+   "https://www.cbsnews.com/colorado/news/denver-nuggets-clippers-murray-jokic",
+   "https://landofbasketball.com/box_scores/2020/0911DENLAC.htm",
+   "https://www.espn.com/blog/statsinfo/post/_/id/105657/rockets-win-game-7-to-complete-rare-comeback"
+  ]
+ },
+ {
+  "id": "pain-16",
+  "format": "pain",
+  "sport": "nhl",
+  "who": "a Lightning fan",
+  "send": "Send this to a Lightning fan. 62 wins. Zero playoff wins.",
+  "reason": "tease",
+  "hook": "62 wins in the season. Guess how the playoffs went.",
+  "kicker": "2019 NHL ROUND 1 · TBL VS CBJ",
+  "teams": [
+   {
+    "abbr": "TBL",
+    "color": "#002868"
+   },
+   {
+    "abbr": "CBJ",
+    "color": "#ce1126"
+   }
+  ],
+  "lead": {
+   "score": [
+    0,
+    0
+   ],
+   "clock": "62-WIN SEASON",
+   "line": "62 wins. Presidents' Trophy."
+  },
+  "steps": [
+   {
+    "score": [
+     0,
+     1
+    ],
+    "clock": "GAME 1 · 3-4"
+   },
+   {
+    "score": [
+     0,
+     2
+    ],
+    "clock": "GAME 2 · 1-5"
+   },
+   {
+    "score": [
+     0,
+     3
+    ],
+    "clock": "GAME 3 · 1-3"
+   }
+  ],
+  "final": {
+   "score": [
+    0,
+    4
+   ],
+   "clock": "GAME 4 · 3-7"
+  },
+  "record": "The first Presidents' Trophy winner ever swept in round one.",
+  "jabs": [
+   "0-1. Blew a three-goal lead.",
+   "0-2. Hmm.",
+   "0-3. Uh oh."
+  ],
+  "spoken": [
+   0,
+   2
+  ],
+  "stinger": "62 wins in the season. Zero in the playoffs.",
+  "stinger_say": "Sixty-two wins in the season. Zero in the playoffs.",
+  "meter": "Lightning's Cup hopes",
+  "ask": "What's the worst loss your team ever took?",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2019_Tampa_Bay_Lightning%E2%80%93Columbus_Blue_Jackets_playoff_series",
+   "https://www.si.com/nhl/2019/04/16/lightning-swept-blue-jackets-first-round-presidents-trophy"
+  ]
+ },
+ {
+  "id": "boxscore-16",
+  "format": "boxscore",
+  "sport": "nba",
+  "who": "the friend who thinks rebounding is easy",
+  "send": "Send this to the friend who thinks rebounding is easy.",
+  "reason": "disbelief",
+  "hook": "55 rebounds. In one game. Against Bill Russell.",
+  "stats": [
+   {
+    "v": "55",
+    "k": "REBOUNDS"
+   },
+   {
+    "v": "1",
+    "k": "GAME"
+   }
+  ],
+  "context": [
+   "Wilt Chamberlain vs Boston.",
+   "Nov 24, 1960.",
+   "Still the NBA single-game record."
+  ],
+  "twist": "His team still lost, 132-129.",
+  "ask": "Will anyone ever grab 50 again?",
+  "sources": [
+   "https://www.nba.com/news/the-most-rebounds-by-a-player-in-a-single-nba-game",
+   "https://www.guinnessworldrecords.com/world-records/428474-most-rebounds-in-an-nba-game"
+  ]
+ },
+ {
+  "id": "boxscore-17",
+  "format": "boxscore",
+  "sport": "nfl",
+  "who": "the friend who says old-school QBs couldn't throw",
+  "send": "Send this to the friend who says old-school QBs couldn't throw.",
+  "reason": "disbelief",
+  "hook": "554 passing yards in one game. In 1951.",
+  "stats": [
+   {
+    "v": "554",
+    "k": "PASSING YARDS"
+   },
+   {
+    "v": "27/41",
+    "k": "COMPLETIONS"
+   }
+  ],
+  "context": [
+   "Norm Van Brocklin, Los Angeles Rams.",
+   "Sept. 28, 1951, vs the New York Yanks.",
+   "Rams won 54-14."
+  ],
+  "twist": "75 years later, still the NFL record.",
+  "ask": "Will anyone ever break it?",
+  "sources": [
+   "https://www.profootballhof.com/football-history/dutch-treat",
+   "https://en.wikipedia.org/wiki/List_of_500-yard_passing_games_in_the_National_Football_League"
+  ]
  }
 ]

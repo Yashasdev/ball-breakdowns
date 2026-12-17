@@ -11047,5 +11047,1184 @@
    "https://en.wikipedia.org/wiki/Fail_Mary",
    "https://www.nfl.com/news/seahawks-stun-packers-on-controversial-hail-mary-0ap1000000065963"
   ]
+ },
+ {
+  "id": "replay-17",
+  "format": "replay",
+  "title": "The Kick Six",
+  "kicker": "ALABAMA AT AUBURN · NOV 30, 2013",
+  "sport": "cfb",
+  "field": "football",
+  "direction": 1,
+  "headline": "1 SECOND. 57-YARD KICK.\n*RETURNED FOR SIX.*",
+  "hook": "Rebuilt in 3D from the play-by-play (positions approximate). Tied 28–28, one second left, and Alabama tries a 57-yarder.",
+  "teams": {
+   "a": {
+    "abbr": "AUB",
+    "color": "#0c2340",
+    "trim": "#e87722"
+   },
+   "b": {
+    "abbr": "ALA",
+    "color": "#9e1b32",
+    "trim": "#ffffff"
+   }
+  },
+  "endzones": {
+   "left": "#0c2340",
+   "right": "#0c2340"
+  },
+  "bug": {
+   "a": 28,
+   "b": 28,
+   "clock": "4TH 0:01"
+  },
+  "play": {
+   "actors": [
+    {
+     "name": "davis",
+     "team": "a",
+     "role": "carrier",
+     "keys": [
+      [
+       0,
+       -6,
+       31
+      ],
+      [
+       2.8,
+       -6,
+       31
+      ],
+      [
+       3.6,
+       -2,
+       35
+      ],
+      [
+       4.8,
+       7,
+       44
+      ],
+      [
+       6.2,
+       21,
+       50
+      ],
+      [
+       9.2,
+       55,
+       51
+      ],
+      [
+       11.7,
+       80,
+       50
+      ],
+      [
+       13.6,
+       100,
+       47
+      ],
+      [
+       14.4,
+       106,
+       46
+      ]
+     ]
+    },
+    {
+     "name": "kicker",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       45.0,
+       26.7
+      ],
+      [
+       1.0,
+       40.25,
+       27
+      ],
+      [
+       4.6,
+       11.95,
+       36
+      ],
+      [
+       7.0,
+       -2.5,
+       48
+      ],
+      [
+       9.5,
+       17.5,
+       50
+      ],
+      [
+       12.0,
+       39.5,
+       49
+      ]
+     ]
+    },
+    {
+     "name": "holder",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       45.0,
+       24.7
+      ],
+      [
+       1.2,
+       40.9,
+       25
+      ],
+      [
+       4.6,
+       15.95,
+       33
+      ],
+      [
+       6.5,
+       1.5,
+       44
+      ],
+      [
+       9.0,
+       25.5,
+       46
+      ]
+     ]
+    },
+    {
+     "name": "c1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       38.0,
+       21
+      ],
+      [
+       1.2,
+       32.9,
+       22
+      ],
+      [
+       4.6,
+       7.95,
+       31
+      ],
+      [
+       6.2,
+       -0.5,
+       42
+      ],
+      [
+       8.5,
+       23.5,
+       44
+      ]
+     ]
+    },
+    {
+     "name": "c2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       38.0,
+       33
+      ],
+      [
+       1.2,
+       32.9,
+       34
+      ],
+      [
+       4.6,
+       3.95,
+       42
+      ],
+      [
+       6.0,
+       3.5,
+       47
+      ],
+      [
+       9.0,
+       33.5,
+       47
+      ],
+      [
+       11.5,
+       53.5,
+       46
+      ]
+     ]
+    },
+    {
+     "name": "c3",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       38.0,
+       18
+      ],
+      [
+       1.4,
+       31.55,
+       18
+      ],
+      [
+       4.6,
+       9.95,
+       27
+      ],
+      [
+       7.0,
+       17.5,
+       38
+      ],
+      [
+       10.0,
+       45.5,
+       42
+      ]
+     ]
+    },
+    {
+     "name": "b1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       37.0,
+       24
+      ],
+      [
+       1.0,
+       38.25,
+       25
+      ],
+      [
+       2.6,
+       23.45,
+       32
+      ],
+      [
+       4.6,
+       4.95,
+       43
+      ],
+      [
+       6.0,
+       2.5,
+       47
+      ]
+     ]
+    },
+    {
+     "name": "b2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       37.0,
+       30
+      ],
+      [
+       1.0,
+       38.25,
+       30
+      ],
+      [
+       2.6,
+       21.45,
+       38
+      ],
+      [
+       4.6,
+       1.95,
+       46
+      ],
+      [
+       6.2,
+       1.5,
+       49
+      ]
+     ]
+    },
+    {
+     "name": "b3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       37.0,
+       20
+      ],
+      [
+       1.0,
+       37.25,
+       21
+      ],
+      [
+       3.0,
+       17.75,
+       30
+      ],
+      [
+       5.5,
+       10.38,
+       36
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     0,
+     45,
+     26.7,
+     0.3,
+     16
+    ],
+    [
+     2.8,
+     -6,
+     31,
+     1.15
+    ],
+    [
+     2.8,
+     "held",
+     "davis"
+    ]
+   ],
+   "trail": {
+    "actor": "davis",
+    "from": 2.9,
+    "color": "#ffd23f"
+   },
+   "marks": [
+    {
+     "x": 38,
+     "color": "#4b92db",
+     "from": 0
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "One second left. A missed field goal. Returned for a touchdown.",
+    "cap": "*One second* left. A *missed* field goal. Returned for a *touchdown.*",
+    "play": [
+     0,
+     0
+    ],
+    "camfix": [
+     [
+      59.5,
+      27,
+      7.5
+     ],
+     [
+      17.5,
+      28,
+      1.5
+     ],
+     28
+    ]
+   },
+   {
+    "say": "Iron Bowl. Tied twenty-eight all. A review puts one second back on the clock.",
+    "cap": "Iron Bowl. *Tied 28–28.* A review puts *one second* back on the clock.",
+    "play": [
+     0,
+     0
+    ],
+    "cam": "setup",
+    "focus": [
+     40,
+     26.7
+    ],
+    "dir": -1
+   },
+   {
+    "say": "Alabama tries a fifty-seven yard field goal. It falls short.",
+    "cap": "Alabama tries a *57-yarder.* It falls *short.*",
+    "play": [
+     0,
+     2.0
+    ],
+    "cam": "setup",
+    "dir": -1,
+    "camfix": [
+     [
+      55.5,
+      24,
+      5
+     ],
+     [
+      -2.5,
+      30,
+      6
+     ],
+     30
+    ]
+   },
+   {
+    "say": "Chris Davis catches it in his own end zone and runs it out.",
+    "cap": "*Chris Davis* catches it in his own end zone and *runs it out.*",
+    "play": [
+     2.0,
+     4.6
+    ],
+    "cam": "skycam",
+    "dir": -1,
+    "focus": [
+     -2,
+     30
+    ]
+   },
+   {
+    "say": "Down the sideline. Alabama can't catch him.",
+    "cap": "Down the sideline. Alabama *can't catch him.*",
+    "play": [
+     4.6,
+     11.0
+    ],
+    "cam": "chase",
+    "bug": {
+     "clock": "4TH 0:00"
+    }
+   },
+   {
+    "say": "Touchdown. No time left. Auburn wins thirty-four to twenty-eight.",
+    "cap": "*TOUCHDOWN.* No time left. Auburn wins *34–28.*",
+    "play": [
+     11.0,
+     14.4
+    ],
+    "cam": "low",
+    "stamp": "TOUCHDOWN",
+    "bug": {
+     "a": 34,
+     "clock": "FINAL"
+    },
+    "crowd": true
+   },
+   {
+    "say": "Alabama was ranked number one. Auburn played for the national title instead.",
+    "cap": "Alabama was *No. 1.* Auburn played for the *national title* instead.",
+    "play": [
+     14.4,
+     14.4
+    ],
+    "cam": "wide"
+   }
+  ],
+  "ask_short": "SHOULD BAMA HAVE KICKED IT?",
+  "ask": "Should Alabama have kicked it? 👍 yes, 👎 no. Comment 👇",
+  "who": "an Alabama fan",
+  "send": "Send this to an Alabama fan. One second.",
+  "sources": [
+   "https://ua_ftp.sidearmsports.com/custompages/sports/m-footbl/stats/2013-2014/uafb12.html",
+   "https://www.espn.com/college-football/playbyplay/_/gameId/333340002",
+   "https://www.foxsports.com/stories/college-football/no-4-auburn-beats-no-1-alabama-on-rare-play"
+  ]
+ },
+ {
+  "id": "replay-18",
+  "format": "replay",
+  "title": "The Miracle at the Meadowlands",
+  "kicker": "EAGLES AT GIANTS · NOV 19, 1978",
+  "sport": "nfl",
+  "field": "football",
+  "direction": 1,
+  "headline": "UP 5. 31 SECONDS LEFT.\n*THEY DIDN'T KNEEL.*",
+  "hook": "Rebuilt in 3D from the play-by-play (positions approximate). Giants up 17–12 at their own 29, 31 seconds left, Eagles out of timeouts.",
+  "teams": {
+   "a": {
+    "abbr": "PHI",
+    "color": "#004c54",
+    "trim": "#a5acaf"
+   },
+   "b": {
+    "abbr": "NYG",
+    "color": "#0b2265",
+    "trim": "#a71930"
+   }
+  },
+  "endzones": {
+   "left": "#0b2265",
+   "right": "#0b2265"
+  },
+  "bug": {
+   "a": 12,
+   "b": 17,
+   "clock": "4TH 0:31"
+  },
+  "play": {
+   "actors": [
+    {
+     "name": "edwards",
+     "team": "a",
+     "role": "carrier",
+     "keys": [
+      [
+       0,
+       64,
+       36
+      ],
+      [
+       1.0,
+       70,
+       31
+      ],
+      [
+       1.7,
+       74,
+       28.6
+      ],
+      [
+       2.6,
+       81,
+       28
+      ],
+      [
+       3.6,
+       89,
+       27
+      ],
+      [
+       4.6,
+       97,
+       26.5
+      ],
+      [
+       5.4,
+       103,
+       26
+      ]
+     ]
+    },
+    {
+     "name": "pisarcik",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       72,
+       26.7
+      ],
+      [
+       0.6,
+       73,
+       27
+      ],
+      [
+       1.1,
+       73.4,
+       27.6
+      ],
+      [
+       1.6,
+       74,
+       28.2
+      ],
+      [
+       2.2,
+       74.4,
+       28.4
+      ]
+     ]
+    },
+    {
+     "name": "csonka",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       76.5,
+       26.7
+      ],
+      [
+       0.9,
+       73.9,
+       27.3
+      ],
+      [
+       1.5,
+       73.2,
+       27.6
+      ],
+      [
+       2.4,
+       74.5,
+       27.2
+      ],
+      [
+       5.4,
+       82,
+       27
+      ]
+     ]
+    },
+    {
+     "name": "w1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       71.5,
+       46
+      ],
+      [
+       5.4,
+       78,
+       40
+      ]
+     ]
+    },
+    {
+     "name": "w2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       71.5,
+       7
+      ],
+      [
+       5.4,
+       80,
+       14
+      ]
+     ]
+    },
+    {
+     "name": "te",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       71.6,
+       33.8
+      ],
+      [
+       1.0,
+       70.8,
+       33.6
+      ],
+      [
+       3.0,
+       74,
+       31
+      ],
+      [
+       5.4,
+       84,
+       29
+      ]
+     ]
+    },
+    {
+     "name": "o1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       71.6,
+       21.9
+      ],
+      [
+       1.0,
+       70.6,
+       21.9
+      ],
+      [
+       3.0,
+       71.5,
+       21.9
+      ],
+      [
+       5.4,
+       80,
+       21.9
+      ]
+     ]
+    },
+    {
+     "name": "o2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       71.6,
+       24.3
+      ],
+      [
+       1.0,
+       70.6,
+       24.3
+      ],
+      [
+       3.0,
+       71.5,
+       24.3
+      ],
+      [
+       5.4,
+       80,
+       24.3
+      ]
+     ]
+    },
+    {
+     "name": "o3",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       71.6,
+       26.7
+      ],
+      [
+       1.0,
+       70.6,
+       26.7
+      ],
+      [
+       3.0,
+       71.5,
+       26.7
+      ],
+      [
+       5.4,
+       80,
+       26.7
+      ]
+     ]
+    },
+    {
+     "name": "o4",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       71.6,
+       29.1
+      ],
+      [
+       1.0,
+       70.6,
+       29.1
+      ],
+      [
+       3.0,
+       71.5,
+       29.1
+      ],
+      [
+       5.4,
+       80,
+       29.1
+      ]
+     ]
+    },
+    {
+     "name": "o5",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       71.6,
+       31.5
+      ],
+      [
+       1.0,
+       70.6,
+       31.5
+      ],
+      [
+       3.0,
+       71.5,
+       31.5
+      ],
+      [
+       5.4,
+       80,
+       31.5
+      ]
+     ]
+    },
+    {
+     "name": "d1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       70.4,
+       22.5
+      ],
+      [
+       1.0,
+       71.3,
+       22.5
+      ],
+      [
+       3.0,
+       73,
+       23.5
+      ],
+      [
+       5.4,
+       86,
+       22.5
+      ]
+     ]
+    },
+    {
+     "name": "d2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       70.4,
+       25.5
+      ],
+      [
+       1.0,
+       71.3,
+       25.5
+      ],
+      [
+       3.0,
+       73,
+       26.5
+      ],
+      [
+       5.4,
+       86,
+       25.5
+      ]
+     ]
+    },
+    {
+     "name": "d3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       70.4,
+       28.5
+      ],
+      [
+       1.0,
+       71.3,
+       28.5
+      ],
+      [
+       3.0,
+       73,
+       29.5
+      ],
+      [
+       5.4,
+       86,
+       28.5
+      ]
+     ]
+    },
+    {
+     "name": "d4",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       70.4,
+       31.0
+      ],
+      [
+       1.0,
+       71.3,
+       31.0
+      ],
+      [
+       3.0,
+       73,
+       32.0
+      ],
+      [
+       5.4,
+       86,
+       31.0
+      ]
+     ]
+    },
+    {
+     "name": "lb1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       67,
+       22
+      ],
+      [
+       1.2,
+       70,
+       24
+      ],
+      [
+       3.0,
+       76,
+       25
+      ],
+      [
+       5.4,
+       90,
+       25
+      ]
+     ]
+    },
+    {
+     "name": "lb2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       67,
+       31
+      ],
+      [
+       1.2,
+       70,
+       30
+      ],
+      [
+       3.0,
+       77,
+       29
+      ],
+      [
+       5.4,
+       92,
+       28
+      ]
+     ]
+    },
+    {
+     "name": "cb2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       66,
+       9
+      ],
+      [
+       2.0,
+       70,
+       14
+      ],
+      [
+       5.4,
+       88,
+       22
+      ]
+     ]
+    },
+    {
+     "name": "s1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       60,
+       26.7
+      ],
+      [
+       2.0,
+       66,
+       27
+      ],
+      [
+       5.4,
+       84,
+       27
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     0,
+     71,
+     26.7,
+     0.3
+    ],
+    [
+     0.3,
+     72,
+     26.7,
+     1.0
+    ],
+    [
+     0.3,
+     "held",
+     "pisarcik"
+    ],
+    [
+     0.9,
+     73.6,
+     27.4,
+     1.0
+    ],
+    [
+     1.3,
+     74,
+     28.3,
+     0.2
+    ],
+    [
+     1.7,
+     74,
+     28.6,
+     0.3
+    ],
+    [
+     1.7,
+     "held",
+     "edwards"
+    ]
+   ],
+   "trail": {
+    "actor": "edwards",
+    "from": 1.7,
+    "color": "#ffd23f"
+   },
+   "marks": [
+    {
+     "x": 71,
+     "color": "#4b92db",
+     "from": 0
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "All they had to do was kneel. They handed it off. And lost.",
+    "cap": "All they had to do was *kneel.* They *handed it off.* And *lost.*",
+    "play": [
+     0,
+     0
+    ],
+    "camfix": [
+     [
+      88,
+      8,
+      9
+     ],
+     [
+      72,
+      27,
+      1
+     ],
+     30
+    ]
+   },
+   {
+    "say": "Giants up seventeen to twelve. Thirty-one seconds left. The Eagles have no timeouts.",
+    "cap": "Giants up *17–12.* *0:31* left. Eagles: *no timeouts.*",
+    "play": [
+     0,
+     0
+    ],
+    "cam": "setup",
+    "focus": [
+     72,
+     26.7
+    ]
+   },
+   {
+    "say": "Instead of kneeling, the Giants hand it to Larry Csonka.",
+    "cap": "Instead of kneeling, the Giants hand it to *Larry Csonka.*",
+    "play": [
+     0,
+     0.9
+    ],
+    "cam": "broadcast",
+    "focus": [
+     73,
+     27
+    ],
+    "ease": true
+   },
+   {
+    "say": "The handoff is fumbled. The ball is on the turf.",
+    "cap": "The handoff is *fumbled.* The ball is on the *turf.*",
+    "play": [
+     0.9,
+     1.6
+    ],
+    "cam": "low",
+    "focus": [
+     74,
+     28
+    ]
+   },
+   {
+    "say": "Herman Edwards picks it up and runs.",
+    "cap": "*Herman Edwards* picks it up and *runs.*",
+    "play": [
+     1.6,
+     4.4
+    ],
+    "cam": "chase",
+    "focus": "edwards"
+   },
+   {
+    "say": "Twenty-six yards. Touchdown. Eagles win nineteen to seventeen.",
+    "cap": "*26 yards.* *TOUCHDOWN.* Eagles win *19–17.*",
+    "play": [
+     4.4,
+     5.4
+    ],
+    "cam": "low",
+    "focus": "edwards",
+    "stamp": "TOUCHDOWN",
+    "bug": {
+     "a": 19,
+     "clock": "FINAL"
+    },
+    "crowd": true
+   },
+   {
+    "say": "The Giants fired their offensive coordinator the next day.",
+    "cap": "The Giants fired their *offensive coordinator* the next day.",
+    "play": [
+     5.4,
+     5.4
+    ],
+    "cam": "wide"
+   }
+  ],
+  "ask_short": "WORST PLAY CALL EVER?",
+  "ask": "Worst play call ever? 👍 yes, 👎 no. Comment 👇",
+  "who": "a Giants fan",
+  "send": "Send this to a Giants fan. All they had to do was kneel.",
+  "sources": [
+   "https://profootballhof.com/news/miracle-at-the-meadowlands",
+   "https://www.espn.com/classic/s/moment001119pisarcik.html",
+   "https://www.si.com/nfl/2018/11/14/miracle-meadowlands-40th-anniversary-giants-eagles-joe-pisarcik-herman-edwards-harry-carson"
+  ]
  }
 ]
