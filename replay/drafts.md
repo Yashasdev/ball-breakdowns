@@ -129,3 +129,23 @@ Ask: was Garner down before he pitched it? Thumb up: touchdown. Thumb down: down
 6. Called a simultaneous catch. Touchdown. The review upholds it.
 7. Seahawks win fourteen to twelve. Two days later, the league made a deal with its regular refs.
 Ask: catch or interception? Thumb up: catch. Thumb down: interception.
+
+## replay-17 The Kick Six (Nov 30, 2013, Alabama at Auburn, the Iron Bowl, Jordan-Hare Stadium)
+1. One second left. A missed field goal. Returned for a touchdown.
+2. Iron Bowl. Tied twenty-eight all. A review puts one second back on the clock.
+3. Alabama tries a fifty-seven yard field goal. It falls short.
+4. Chris Davis catches it in his own end zone and runs it out.
+5. Down the sideline. Alabama can't catch him.
+6. Touchdown. No time left. Auburn wins thirty-four to twenty-eight.
+7. Alabama was ranked number one. Auburn played for the national title instead.
+Ask: should Alabama have kicked it? Thumb up: yes. Thumb down: no.
+
+## replay-18 The Miracle at the Meadowlands (Nov 19, 1978, Eagles at Giants, Giants Stadium)
+1. All they had to do was kneel. They handed it off. And lost.
+2. Giants up seventeen to twelve. Thirty-one seconds left. The Eagles have no timeouts.
+3. Instead of kneeling, the Giants hand it to Larry Csonka.
+4. The handoff is fumbled. The ball is on the turf.
+5. Herman Edwards picks it up and runs.
+6. Twenty-six yards. Touchdown. Eagles win nineteen to seventeen.
+7. The Giants fired their offensive coordinator the next day.
+Ask: worst play call ever? Thumb up: yes. Thumb down: no.

@@ -391,3 +391,26 @@ Cards checked in the same pass: cap-21 (2010-11 Mavs: Barea, Cardinal, Mahinmi r
 cap-22 (Bills starters Losman 2005-08, Edwards 2007-10, Thad Lewis 2013 real; "Tanner Wolcott" no NFL player; drought
 17 seasons, 2000-16), guess-15 Tim Duncan and guess-16 Randy Moss: all TRUE. **Reworded:** Moss's "still the rookie
 record" dropped (the 2026 season is in progress), the clue is just "17 TD catches as a rookie".
+
+## replay-17 The Kick Six and replay-18 The Miracle at the Meadowlands (blind check Dec 17, 2026, separate agent)
+R17: tied 28-28 (Coates TD, 32 s left); Yeldon ran out of bounds at the AU38 with 0:00 showing, and the review put
+0:01 back; Griffith's 57-yard try missed short; Davis caught it in the end zone and scored with no time left; no PAT;
+final 34-28; Alabama No. 1 (11-0), Auburn No. 4 AP/BCS and in the BCS title game (official Alabama play-by-play, ESPN,
+Fox Sports). All TRUE. **Not stated (sources disagree):** how deep he caught it (9 yards vs "back of the end zone"),
+the return length (officially 100 yards, widely 109, so no yard counter), which sideline, and "untouched".
+R18: Giants led 17-12; 31 s left at the snap (the "20 seconds" figure is after the TD); Eagles had no timeouts; the
+Giants called a handoff to Csonka ("65 Power-Up") instead of a kneel; the exchange was fumbled and hit the turf;
+Edwards returned it 26 yards; 19-17 final; OC Bob Gibson fired the next day; snap at the Giants 29 (PFHOF, ESPN
+Classic, SI 2018). All TRUE. **Not stated:** that the ball hit Csonka's hip, "on the bounce" vs "out of the air",
+third-and-1 vs 2, and that the play created the kneel-down (the victory formation spread, but the QB-kneel rule came
+in 1987).
+Cards checked in the same pass: cap-23 (Texans: Hoyer 2015, Yates 2011, Savage 2016-17 real; Yates started the first
+playoff win, Jan 7, 2012; "Derek Castellano" no NFL player found), cap-24 (2018-19 Raptors: Powell, Boucher, Lin real;
+Lin's ring; "Devin Hollister" none found), cap-25 (2015 Broncos: Osweiler 7 starts, Daniels, Hillman real; "Tyrell
+Ashford" none found; PFR/BBRef indexes blocked, so web search only), hilo-15 (Chamberlain 23,924 vs Russell 21,620),
+rank-15 (Brady 89,214, Brees 80,358, Manning 71,940, Favre 71,838), rank-16 (Olajuwon 3,830, Mutombo 3,289, Kareem
+3,189, Eaton 3,064; blocks official from 1973-74), pain-15 (2020 West semis G5-7 105-111, 98-111, 89-104; 2015 3-1
+collapse vs Houston), pain-16 (2018-19 Lightning 62 wins, swept 3-4, 1-5, 1-3, 3-7, led G1 3-0; first Presidents'
+Trophy winner swept in round one), boxscore-16 (Wilt 55 rebounds, Nov 24, 1960, lost 132-129), boxscore-17 (Van
+Brocklin 554, 27/41, Sep 28, 1951, Rams 54-14, still the record): all TRUE. **Reworded:** pain-16 no longer calls 62
+wins the record (the 2022-23 Bruins won 65).
