@@ -149,3 +149,22 @@ Ask: should Alabama have kicked it? Thumb up: yes. Thumb down: no.
 6. Twenty-six yards. Touchdown. Eagles win nineteen to seventeen.
 7. The Giants fired their offensive coordinator the next day.
 Ask: worst play call ever? Thumb up: yes. Thumb down: no.
+
+## replay-19 The Hail Mary (NFC Divisional, Dec 28, 1975, Cowboys at Vikings, Metropolitan Stadium)
+1. This is the play that named the Hail Mary.
+2. Playoffs, 1975. Vikings up fourteen to ten. Under a minute left. Cowboys at midfield.
+3. Roger Staubach throws it fifty yards to Drew Pearson.
+4. Nate Wright falls down. Pearson pins the ball against his hip.
+5. Touchdown. Cowboys win seventeen to fourteen.
+6. Afterward Staubach said he closed his eyes and said a Hail Mary.
+Ask: push-off or clean catch? Thumb up: clean. Thumb down: push-off.
+
+## replay-20 Beast Quake (NFC Wild Card, Jan 8, 2011, Saints at Seahawks, Seattle)
+1. The crowd shook the ground. A seismometer picked it up.
+2. Wild card round. The seven-and-nine Seahawks lead the defending champs thirty-four to thirty.
+3. Marshawn Lynch takes the handoff.
+4. He breaks tackle after tackle.
+5. He stiff-arms Tracy Porter to the ground.
+6. Sixty-seven yards. Touchdown.
+7. Seattle wins forty-one to thirty-six. The seven-and-nine team knocked out the champs.
+Ask: best run in NFL history? Thumb up: yes. Thumb down: no.
