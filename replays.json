@@ -13646,8 +13646,8 @@
     "counter": true
    },
    {
-    "say": "He stiff-arms Tracy Porter to the ground.",
-    "cap": "He *stiff-arms* *Tracy Porter* to the ground.",
+    "say": "A stiff arm sends Tracy Porter to the ground.",
+    "cap": "A *stiff arm* sends *Tracy Porter* to the ground.",
     "play": [
      3.5,
      4.6
