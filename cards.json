@@ -4090,5 +4090,144 @@
    "https://www.profootballhof.com/football-history/dutch-treat",
    "https://en.wikipedia.org/wiki/List_of_500-yard_passing_games_in_the_National_Football_League"
   ]
+ },
+ {
+  "id": "cap-26",
+  "format": "cap",
+  "sport": "nfl",
+  "who": "a Seahawks fan",
+  "send": "Send this to a Seahawks fan. 43-8.",
+  "reason": "tease",
+  "hook": "The 2013 Seahawks won the Super Bowl by 35. One of these four never played for them.",
+  "group": "The 2013 Seahawks",
+  "names": [
+   {
+    "name": "Malcolm Smith",
+    "line": "LB · 2013 Seahawks"
+   },
+   {
+    "name": "Jermaine Kearse",
+    "line": "WR · 2013 Seahawks"
+   },
+   {
+    "name": "Tavion Pruitt",
+    "line": "WR · 2013 Seahawks"
+   },
+   {
+    "name": "Golden Tate",
+    "line": "WR · 2013 Seahawks"
+   }
+  ],
+  "fake": 2,
+  "proof": "Malcolm Smith was the Super Bowl XLVIII MVP.",
+  "ask": "Which one did you pick? Be honest.",
+  "sources": [
+   "https://www.upi.com/Sports_News/2014/02/02/NFL-Seattle-43-Denver-8/UPI-49101391397369/",
+   "https://en.wikipedia.org/wiki/2013_Seattle_Seahawks_season"
+  ]
+ },
+ {
+  "id": "guess-17",
+  "format": "guess",
+  "sport": "nba",
+  "answer": "Shaquille O'Neal",
+  "clues": [
+   "No. 1 overall pick in 1992",
+   "Played for six NBA teams",
+   "Three straight Finals MVPs, 2000-02",
+   "Won a title with the Heat in 2006",
+   "Made one career three-pointer"
+  ],
+  "payoff": "28,596 points. One three-pointer.",
+  "ask": "Most dominant big man ever? Make your case",
+  "sources": [
+   "https://www.basketball-reference.com/players/o/onealsh01.html",
+   "https://www.landofbasketball.com/nba_players_stats/top_3pm/shaquille_oneal_pl.htm"
+  ]
+ },
+ {
+  "id": "pain-17",
+  "format": "pain",
+  "sport": "nfl",
+  "who": "a Patriots fan",
+  "send": "Send this to a Patriots fan. Ask them about 21-3.",
+  "reason": "tease",
+  "hook": "Up 21-3 in the AFC title game. Guess how it ended.",
+  "kicker": "AFC TITLE GAME · JAN 21, 2007",
+  "teams": [
+   {
+    "abbr": "NE",
+    "color": "#002244"
+   },
+   {
+    "abbr": "IND",
+    "color": "#002c5f"
+   }
+  ],
+  "lead": {
+   "score": [
+    21,
+    3
+   ],
+   "clock": "2ND 9:25",
+   "line": "Up 18. A win from the Super Bowl."
+  },
+  "steps": [
+   {
+    "score": [
+     21,
+     6
+    ],
+    "clock": "HALFTIME"
+   },
+   {
+    "score": [
+     21,
+     21
+    ],
+    "clock": "3RD 4:06"
+   },
+   {
+    "score": [
+     28,
+     28
+    ],
+    "clock": "4TH 13:34"
+   },
+   {
+    "score": [
+     34,
+     31
+    ],
+    "clock": "4TH 3:53"
+   }
+  ],
+  "final": {
+   "score": [
+    34,
+    38
+   ],
+   "clock": "FINAL"
+  },
+  "record": "The Colts went on to win the Super Bowl.",
+  "jabs": [
+   "Still up 15. Relax.",
+   "Tied. Hmm.",
+   "Tied again. Breathe.",
+   "Up 3. Hold on."
+  ],
+  "spoken": [
+   0,
+   1,
+   3
+  ],
+  "stinger": "21-3. Eighteen points. Gone.",
+  "stinger_say": "Twenty-one to three. Eighteen points. Gone.",
+  "meter": "Patriots lead",
+  "ask": "What's the worst loss your team ever took?",
+  "sources": [
+   "https://www.espn.com/nfl/playbyplay/_/gameId/270121011",
+   "https://patriots.com/news/samuel-s-int-return-for-td-ties-playoff-record-98666"
+  ]
  }
 ]

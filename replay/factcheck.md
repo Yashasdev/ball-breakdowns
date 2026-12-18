@@ -414,3 +414,20 @@ collapse vs Houston), pain-16 (2018-19 Lightning 62 wins, swept 3-4, 1-5, 1-3, 3
 Trophy winner swept in round one), boxscore-16 (Wilt 55 rebounds, Nov 24, 1960, lost 132-129), boxscore-17 (Van
 Brocklin 554, 27/41, Sep 28, 1951, Rams 54-14, still the record): all TRUE. **Reworded:** pain-16 no longer calls 62
 wins the record (the 2022-23 Bruins won 65).
+
+## replay-19 The Hail Mary and replay-20 Beast Quake (blind check Dec 18, 2026, separate agent)
+R19: Vikings led 14-10 (McClanahan 1-yd run, 5:24 left); ball at midfield, Staubach in the shotgun; 50-yard TD to Drew
+Pearson; Wright fell as the ball arrived; no offensive pass interference flag; final 17-14 (Wikipedia 1975-76 playoffs,
+ESPN, dallascowboys.com). **Reworded:** "named the Hail Mary" -> "made the Hail Mary famous" (a 1940 AP story used the
+phrase and Staubach called a 1963 Navy play a "Hail Mary play"). **Not stated:** the clock (0:32 vs 0:36 at the snap,
+~0:24 after the TD; the bug shows "4TH QTR"), the exact catch spot (4 vs 5; we say "near the 5"), "right hip", why
+Wright fell, and whether Pearson pushed off (the vote asks). Staubach's quote is paraphrased.
+R20: PNSN station KDK, a block from the stadium, recorded the crowd; Seahawks 7-9, the first division champion with a
+losing record; Saints defending champs (XLIV); Seattle up 34-30, snap 3:38 Q4, 2nd and 10 at the SEA 33; Lynch 67
+yards, TD; stiff-arm on Tracy Porter; final 41-36 (ESPN play-by-play 310108026, PNSN blog, ESPN NFC West blog).
+**Not stated:** a broken-tackle count (8 vs 9), and any magnitude for the "quake".
+Cards checked in the same pass: cap-26 (2013 Seahawks: Smith, Kearse, Tate real; Smith Super Bowl XLVIII MVP; 43-8;
+"Tavion Pruitt" no NFL player found), guess-17 (Shaq: No. 1 pick 1992, six teams, Finals MVP 2000-02, 2006 Heat title,
+1-for-22 from three in the regular season and 0 in the playoffs, 28,596 points), pain-17 (2006 AFC title game: 21-3 at
+2nd 9:25, 21-6 at the half, 21-21 at 3rd 4:06, 28-28 at 4th 13:34, 34-31 at 4th 3:53, final 34-38; Colts then won
+Super Bowl XLI; ESPN play-by-play 270121011): all TRUE.
