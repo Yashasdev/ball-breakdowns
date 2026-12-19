@@ -4229,5 +4229,91 @@
    "https://www.espn.com/nfl/playbyplay/_/gameId/270121011",
    "https://patriots.com/news/samuel-s-int-return-for-td-ties-playoff-record-98666"
   ]
+ },
+ {
+  "id": "cap-27",
+  "format": "cap",
+  "sport": "nfl",
+  "who": "a Patriots fan",
+  "send": "Send this to a Patriots fan. 18-1.",
+  "reason": "tease",
+  "hook": "The 2007 Giants beat the 18-0 Patriots. One of these four never played for them.",
+  "group": "The 2007 Giants",
+  "names": [
+   {
+    "name": "David Tyree",
+    "line": "WR · 2007 Giants"
+   },
+   {
+    "name": "Darnell Whitcombe",
+    "line": "RB · 2007 Giants"
+   },
+   {
+    "name": "Kevin Boss",
+    "line": "TE · 2007 Giants"
+   },
+   {
+    "name": "Ahmad Bradshaw",
+    "line": "RB · 2007 Giants"
+   }
+  ],
+  "fake": 1,
+  "proof": "David Tyree made the Helmet Catch in Super Bowl XLII.",
+  "ask": "Which one did you pick? Be honest.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007_New_York_Giants_season",
+   "https://en.wikipedia.org/wiki/Helmet_Catch"
+  ]
+ },
+ {
+  "id": "boxscore-18",
+  "format": "boxscore",
+  "sport": "nhl",
+  "who": "the friend who says Gretzky is overrated",
+  "send": "Send this to the friend who says Gretzky is overrated.",
+  "reason": "disbelief",
+  "hook": "50 goals in 39 games. To start a season.",
+  "stats": [
+   {
+    "v": "50",
+    "k": "GOALS"
+   },
+   {
+    "v": "39",
+    "k": "GAMES"
+   }
+  ],
+  "context": [
+   "Wayne Gretzky, Edmonton Oilers.",
+   "No. 50: Dec. 30, 1981, vs the Flyers.",
+   "He finished that season with 92."
+  ],
+  "twist": "Still the fastest 50 in NHL history.",
+  "ask": "Hardest record in sports to break?",
+  "sources": [
+   "https://en.wikipedia.org/wiki/50_goals_in_50_games",
+   "https://www.nhl.com/avalanche/news/mackinnon-captures-2025-26-rocket-richard-trophy"
+  ]
+ },
+ {
+  "id": "hilo-16",
+  "format": "hilo",
+  "sport": "mlb",
+  "stat": "Career home runs (regular season)",
+  "as_of": "career",
+  "left": {
+   "name": "Babe Ruth",
+   "value": 714
+  },
+  "right": {
+   "name": "Hank Aaron",
+   "value": 755
+  },
+  "answer": "higher",
+  "payoff": "Then Barry Bonds passed them both with 762.",
+  "ask": "Higher or lower? Did you get it?",
+  "sources": [
+   "https://www.baseball-reference.com/leaders/HR_career.shtml"
+  ]
  }
 ]

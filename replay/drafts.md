@@ -168,3 +168,23 @@ Ask: push-off or clean catch? Thumb up: clean. Thumb down: push-off.
 6. Sixty-seven yards. Touchdown.
 7. Seattle wins forty-one to thirty-six. The seven-and-nine team knocked out the champs.
 Ask: best run in NFL history? Thumb up: yes. Thumb down: no.
+
+## replay-21 The Tackle (Super Bowl XXXIV, Jan 30, 2000, Rams vs Titans, Georgia Dome)
+1. The Super Bowl ended less than a yard from the goal line.
+2. Super Bowl thirty-four. Rams up twenty-three to sixteen. Six seconds left. Titans at the ten.
+3. Steve McNair throws a quick slant to Kevin Dyson.
+4. Mike Jones wraps him up short of the goal line.
+5. Dyson stretches the ball out toward the goal line.
+6. Time runs out. He is stopped just short.
+7. The Rams win the Super Bowl, twenty-three to sixteen.
+Ask: best tackle in Super Bowl history? Thumb up: yes. Thumb down: no.
+
+## replay-22 The Tuck Rule (AFC Divisional, Jan 19, 2002, Raiders at Patriots, Foxboro Stadium)
+1. Oakland fell on a fumble to protect the lead. Then the officials went to the replay.
+2. It's the playoffs, in the snow. Raiders up thirteen to ten. Under two minutes left.
+3. Charles Woodson blitzes. Tom Brady fakes a throw and brings the ball down.
+4. Woodson hits him. The ball comes loose, and Oakland falls on it.
+5. The replay review rules it an incomplete pass, under the tuck rule.
+6. New England keeps the ball. Adam Vinatieri ties it with a forty-five yarder in the snow.
+7. The Patriots win sixteen to thirteen in overtime.
+Ask: fumble or incomplete? Thumb up: fumble. Thumb down: incomplete.
