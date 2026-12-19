@@ -431,3 +431,23 @@ Cards checked in the same pass: cap-26 (2013 Seahawks: Smith, Kearse, Tate real;
 1-for-22 from three in the regular season and 0 in the playoffs, 28,596 points), pain-17 (2006 AFC title game: 21-3 at
 2nd 9:25, 21-6 at the half, 21-21 at 3rd 4:06, 28-28 at 4th 13:34, 34-31 at 4th 3:53, final 34-38; Colts then won
 Super Bowl XLI; ESPN play-by-play 270121011): all TRUE.
+
+## Dec 19, 2026 (daily run; separate Opus agent, blind): replay-21 The Tackle, replay-22 The Tuck Rule
+
+R21 (Super Bowl XXXIV): Rams 23-16; final play 1st and goal at the STL 10, 0:06 left after Tennessee's last timeout;
+McNair slant to Dyson (lined up right, ~2 yards outside Wycheck); Mike Jones tackled him; time expired; Rams 23-16.
+The 16-16 tie (Del Greco 43-yd FG, 2:12) and Warner's 73-yd TD to Bruce (1:54) checked but not used (ESPN play-by-play
+0130playbyplay, ESPN recap stlten, Wikipedia). **Corrected:** "one yard short" -> "less than a yard from the goal line"
+/ "stopped just short" (spot disputed: ESPN "less than a yard", AP PBP 8 yards to the 2, Deseret ~18 inches); title
+"The Tackle" (not "One Yard Short"); counter max 8 (AP PBP); 1999 Rams colors royal blue #002d72 / yellow #ffcd00
+(navy and gold came in 2000). One recap says 5 s, most say 6.
+R22 (AFC Divisional, Jan 19, 2002): Raiders 13-10; snap at **1:50** (not 1:47), 1st and 10 at the OAK 42; Woodson
+blitzed and hit Brady from his right as Brady brought the ball down after a pump; Biekert recovered; ruled a fumble,
+booth review (replay official Rex Stewart/Stuart), Walt Coleman ruled it incomplete under the tuck rule; Vinatieri 45
+yards in the snow, 13-13 with 0:27 left; 16-13 in OT on a 23-yarder; last game at Foxboro Stadium; rule abolished
+Mar 20, 2013 (ESPN play-by-play 220119017, Wikipedia Tuck Rule Game, ESPN 2011 "ten years later"). **Not stated:**
+"blind side" (he came from Brady's right), the recovery spot (AP says the Raiders' 48), timeouts left.
+Cards checked in the same pass: cap-27 (2007 Giants: Tyree, Boss, Bradshaw real; Helmet Catch, Super Bowl XLII 17-14;
+"Darnell Whitcombe" no player found), boxscore-18 (Gretzky 50th goal Dec 30, 1981 vs PHI in game 39, five goals that
+night, 92 that season, still the record and the fastest 50; 2025-26 leader MacKinnon 53), hilo-16 (Ruth 714, Aaron
+755, Bonds 762): all TRUE.

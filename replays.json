@@ -13707,5 +13707,1433 @@
    "https://pnsn.org/blog/n-yo-seismic-network-marshawn-lynch-shakes-the-pnsn",
    "https://www.espn.com/blog/nfcwest/post/_/id/31164/breaking-down-marshawn-lynchs-big-run"
   ]
+ },
+ {
+  "id": "replay-21",
+  "format": "replay",
+  "title": "The Tackle",
+  "kicker": "SUPER BOWL XXXIV · JAN 30, 2000",
+  "sport": "nfl",
+  "field": "football",
+  "direction": 1,
+  "headline": "6 SECONDS. DOWN 7.\n*THE TACKLE.*",
+  "hook": "Rebuilt in 3D from the play-by-play (positions approximate). Titans down 23–16 at the Rams 10, 6 seconds left.",
+  "teams": {
+   "a": {
+    "abbr": "TEN",
+    "color": "#4b92db",
+    "trim": "#0c2340"
+   },
+   "b": {
+    "abbr": "STL",
+    "color": "#002d72",
+    "trim": "#ffcd00"
+   }
+  },
+  "endzones": {
+   "left": "#0c2340",
+   "right": "#002d72"
+  },
+  "bug": {
+   "a": 16,
+   "b": 23,
+   "clock": "4TH 0:06"
+  },
+  "counter": {
+   "label": "YARDS",
+   "actor": "dyson",
+   "x0": 90.0,
+   "sign": 1,
+   "max": 8
+  },
+  "play": {
+   "actors": [
+    {
+     "name": "dyson",
+     "team": "a",
+     "role": "carrier",
+     "keys": [
+      [
+       0,
+       90.0,
+       18
+      ],
+      [
+       0.6,
+       92.0,
+       18.6
+      ],
+      [
+       1.2,
+       93.6,
+       20.8
+      ],
+      [
+       1.7,
+       95.0,
+       23.2
+      ],
+      [
+       2.1,
+       96.0,
+       24.2
+      ],
+      [
+       2.5,
+       96.8,
+       24.9
+      ],
+      [
+       2.9,
+       97.4,
+       25.3
+      ],
+      [
+       3.4,
+       97.8,
+       25.6
+      ],
+      [
+       4.2,
+       97.9,
+       25.6
+      ]
+     ]
+    },
+    {
+     "name": "mcnair",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       85.0,
+       26.7
+      ],
+      [
+       0.5,
+       84.6,
+       26.4
+      ],
+      [
+       1.1,
+       84.2,
+       26.0
+      ],
+      [
+       4.2,
+       84.5,
+       26.0
+      ]
+     ]
+    },
+    {
+     "name": "wycheck",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       89.4,
+       20.0
+      ],
+      [
+       0.8,
+       93.5,
+       20.4
+      ],
+      [
+       1.7,
+       98.5,
+       21.2
+      ],
+      [
+       2.6,
+       102.5,
+       22
+      ],
+      [
+       4.2,
+       104,
+       22.5
+      ]
+     ]
+    },
+    {
+     "name": "w2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       90.0,
+       47
+      ],
+      [
+       1.2,
+       96,
+       45
+      ],
+      [
+       2.4,
+       101,
+       41
+      ],
+      [
+       4.2,
+       103,
+       39
+      ]
+     ]
+    },
+    {
+     "name": "rb",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       85.0,
+       30.5
+      ],
+      [
+       0.8,
+       87.5,
+       31.5
+      ],
+      [
+       4.2,
+       88.0,
+       32
+      ]
+     ]
+    },
+    {
+     "name": "jones",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       94.0,
+       24.0
+      ],
+      [
+       0.6,
+       94.8,
+       22.8
+      ],
+      [
+       1.2,
+       95.4,
+       23.2
+      ],
+      [
+       1.7,
+       95.9,
+       24.4
+      ],
+      [
+       2.1,
+       96.5,
+       25.4
+      ],
+      [
+       2.5,
+       97.0,
+       25.8
+      ],
+      [
+       2.9,
+       97.3,
+       26.0
+      ],
+      [
+       3.4,
+       97.5,
+       26.3
+      ],
+      [
+       4.2,
+       97.6,
+       26.4
+      ]
+     ]
+    },
+    {
+     "name": "cb1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       93.0,
+       14.5
+      ],
+      [
+       1.2,
+       95.0,
+       16.5
+      ],
+      [
+       2.4,
+       96.6,
+       21.0
+      ],
+      [
+       4.2,
+       97.0,
+       23.0
+      ]
+     ]
+    },
+    {
+     "name": "cb2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       92.0,
+       46.0
+      ],
+      [
+       1.2,
+       96.5,
+       44.5
+      ],
+      [
+       2.4,
+       100.5,
+       41.5
+      ],
+      [
+       4.2,
+       102,
+       39.5
+      ]
+     ]
+    },
+    {
+     "name": "s1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       97.0,
+       33.0
+      ],
+      [
+       1.2,
+       100.0,
+       31.5
+      ],
+      [
+       2.4,
+       102.0,
+       30.5
+      ],
+      [
+       4.2,
+       103,
+       30.0
+      ]
+     ]
+    },
+    {
+     "name": "s2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       97.5,
+       22.0
+      ],
+      [
+       1.2,
+       98.0,
+       23.0
+      ],
+      [
+       2.4,
+       99.0,
+       25.0
+      ],
+      [
+       4.2,
+       99.5,
+       25.5
+      ]
+     ]
+    },
+    {
+     "name": "lb2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       94.0,
+       22.5
+      ],
+      [
+       1.2,
+       93.5,
+       24.0
+      ],
+      [
+       4.2,
+       93.8,
+       24.5
+      ]
+     ]
+    },
+    {
+     "name": "o1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       89.4,
+       21.9
+      ],
+      [
+       1.2,
+       90.6,
+       21.9
+      ],
+      [
+       4.2,
+       90.9,
+       21.9
+      ]
+     ]
+    },
+    {
+     "name": "o2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       89.4,
+       24.3
+      ],
+      [
+       1.2,
+       90.6,
+       24.3
+      ],
+      [
+       4.2,
+       90.9,
+       24.3
+      ]
+     ]
+    },
+    {
+     "name": "o3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       89.4,
+       26.7
+      ],
+      [
+       1.2,
+       90.6,
+       26.7
+      ],
+      [
+       4.2,
+       90.9,
+       26.7
+      ]
+     ]
+    },
+    {
+     "name": "o4",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       89.4,
+       29.1
+      ],
+      [
+       1.2,
+       90.6,
+       29.1
+      ],
+      [
+       4.2,
+       90.9,
+       29.1
+      ]
+     ]
+    },
+    {
+     "name": "o5",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       89.4,
+       31.5
+      ],
+      [
+       1.2,
+       90.6,
+       31.5
+      ],
+      [
+       4.2,
+       90.9,
+       31.5
+      ]
+     ]
+    },
+    {
+     "name": "d1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       91.2,
+       22.5
+      ],
+      [
+       1.2,
+       90.8,
+       22.5
+      ],
+      [
+       4.2,
+       90.6,
+       22.5
+      ]
+     ]
+    },
+    {
+     "name": "d2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       91.2,
+       25.5
+      ],
+      [
+       1.2,
+       90.8,
+       25.5
+      ],
+      [
+       4.2,
+       90.6,
+       25.5
+      ]
+     ]
+    },
+    {
+     "name": "d3",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       91.2,
+       28.5
+      ],
+      [
+       1.2,
+       90.8,
+       28.5
+      ],
+      [
+       4.2,
+       90.6,
+       28.5
+      ]
+     ]
+    },
+    {
+     "name": "d4",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       91.2,
+       31.0
+      ],
+      [
+       1.2,
+       90.8,
+       31.0
+      ],
+      [
+       4.2,
+       90.6,
+       31.0
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     0,
+     90.0,
+     26.7,
+     0.3
+    ],
+    [
+     0.3,
+     85.0,
+     26.7,
+     1.2
+    ],
+    [
+     0.3,
+     "held",
+     "mcnair"
+    ],
+    [
+     1.1,
+     84.4,
+     26.0,
+     2.0,
+     3
+    ],
+    [
+     1.7,
+     95.0,
+     23.2,
+     1.3
+    ],
+    [
+     1.7,
+     "held",
+     "dyson"
+    ]
+   ],
+   "trail": {
+    "actor": "dyson",
+    "from": 1.7,
+    "color": "#ffd23f"
+   },
+   "marks": [
+    {
+     "x": 90.0,
+     "color": "#4b92db",
+     "from": 0
+    },
+    {
+     "x": 100.0,
+     "color": "#ffd23f",
+     "from": 0
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "The Super Bowl ended less than a yard from the goal line.",
+    "cap": "The *Super Bowl* ended *less than a yard* from the goal line.",
+    "play": [
+     0,
+     0
+    ],
+    "camfix": [
+     [
+      62,
+      20,
+      30
+     ],
+     [
+      95,
+      24,
+      0
+     ],
+     30
+    ]
+   },
+   {
+    "say": "Super Bowl thirty-four. Rams up twenty-three to sixteen. Six seconds left. Titans at the ten.",
+    "cap": "Super Bowl 34. Rams up *23–16.* *Six seconds* left. Titans at the *10.*",
+    "play": [
+     0,
+     0.3
+    ],
+    "cam": "setup",
+    "focus": [
+     90.0,
+     26.7
+    ]
+   },
+   {
+    "say": "Steve McNair throws a quick slant to Kevin Dyson.",
+    "cap": "*Steve McNair* throws a quick slant to *Kevin Dyson.*",
+    "play": [
+     0.3,
+     1.7
+    ],
+    "cam": "broadcast",
+    "focus": "dyson",
+    "ease": true
+   },
+   {
+    "say": "Mike Jones wraps him up short of the goal line.",
+    "cap": "*Mike Jones* wraps him up *short of the goal line.*",
+    "play": [
+     1.7,
+     2.9
+    ],
+    "counter": true,
+    "camfix": [
+     [
+      96.5,
+      6,
+      8
+     ],
+     [
+      96.8,
+      25,
+      0.5
+     ],
+     32
+    ]
+   },
+   {
+    "say": "Dyson stretches the ball out toward the goal line.",
+    "cap": "Dyson *stretches* the ball out toward the *goal line.*",
+    "play": [
+     2.9,
+     4.2
+    ],
+    "camfix": [
+     [
+      98.6,
+      7,
+      7
+     ],
+     [
+      98.6,
+      25.6,
+      0.5
+     ],
+     32
+    ],
+    "counter": true
+   },
+   {
+    "say": "Time runs out. He is stopped just short.",
+    "cap": "*Time runs out.* He is stopped *just short.*",
+    "play": [
+     4.2,
+     4.2
+    ],
+    "counter": true,
+    "stamp": "STOPPED SHORT",
+    "bug": {
+     "clock": "4TH 0:00"
+    },
+    "camfix": [
+     [
+      98.6,
+      4,
+      10
+     ],
+     [
+      98.6,
+      25.6,
+      0.5
+     ],
+     30
+    ]
+   },
+   {
+    "say": "The Rams win the Super Bowl, twenty-three to sixteen.",
+    "cap": "The *Rams* win the Super Bowl, *23–16.*",
+    "play": [
+     4.2,
+     4.2
+    ],
+    "cam": "wide",
+    "bug": {
+     "clock": "FINAL"
+    },
+    "crowd": true
+   }
+  ],
+  "ask_short": "BEST TACKLE EVER?",
+  "ask": "Best tackle in Super Bowl history? 👍 yes, 👎 no. Comment 👇",
+  "who": "a Titans fan",
+  "send": "Send this to a Titans fan. So close.",
+  "sources": [
+   "https://www.espn.com/nfl/playoffs99/sb/s/0130playbyplay.html",
+   "https://africa.espn.com/nfl/1999/20000130/recap/stlten.html",
+   "https://en.wikipedia.org/wiki/Super_Bowl_XXXIV"
+  ]
+ },
+ {
+  "id": "replay-22",
+  "format": "replay",
+  "title": "The Tuck Rule",
+  "kicker": "RAIDERS AT PATRIOTS · JAN 19, 2002",
+  "sport": "nfl",
+  "field": "football",
+  "direction": 1,
+  "headline": "FUMBLE. RAIDERS BALL.\n*THEN THE TUCK RULE.*",
+  "hook": "Rebuilt in 3D from the play-by-play (positions approximate). Raiders up 13–10, Patriots at the Oakland 42, 1:50 left.",
+  "teams": {
+   "a": {
+    "abbr": "NE",
+    "color": "#002244",
+    "trim": "#c60c30"
+   },
+   "b": {
+    "abbr": "OAK",
+    "color": "#a5acaf",
+    "trim": "#101820"
+   }
+  },
+  "endzones": {
+   "left": "#002244",
+   "right": "#002244"
+  },
+  "bug": {
+   "a": 10,
+   "b": 13,
+   "clock": "4TH 1:50"
+  },
+  "play": {
+   "actors": [
+    {
+     "name": "brady",
+     "team": "a",
+     "role": "carrier",
+     "keys": [
+      [
+       0,
+       53.0,
+       26.7
+      ],
+      [
+       0.6,
+       52.5,
+       26.7
+      ],
+      [
+       1.4,
+       51.5,
+       26.2
+      ],
+      [
+       2.0,
+       51.2,
+       26.0
+      ],
+      [
+       2.3,
+       50.7,
+       25.6
+      ],
+      [
+       2.7,
+       50.0,
+       25.4
+      ],
+      [
+       4.6,
+       49.9,
+       25.4
+      ]
+     ]
+    },
+    {
+     "name": "woodson",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       59.5,
+       15.0
+      ],
+      [
+       0.6,
+       57.5,
+       17.5
+      ],
+      [
+       1.2,
+       55.0,
+       20.5
+      ],
+      [
+       1.7,
+       53.0,
+       23.0
+      ],
+      [
+       2.05,
+       51.6,
+       25.0
+      ],
+      [
+       2.4,
+       50.6,
+       25.4
+      ],
+      [
+       2.8,
+       49.9,
+       25.6
+      ],
+      [
+       4.6,
+       49.8,
+       25.7
+      ]
+     ]
+    },
+    {
+     "name": "biekert",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       62.0,
+       29.0
+      ],
+      [
+       0.8,
+       61.0,
+       29.0
+      ],
+      [
+       1.8,
+       57.0,
+       28.6
+      ],
+      [
+       2.6,
+       53.5,
+       28.3
+      ],
+      [
+       3.1,
+       52.2,
+       28.2
+      ],
+      [
+       3.4,
+       51.9,
+       28.2
+      ],
+      [
+       4.6,
+       51.8,
+       28.2
+      ]
+     ]
+    },
+    {
+     "name": "rb",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       53.0,
+       30.0
+      ],
+      [
+       0.8,
+       54.0,
+       31.0
+      ],
+      [
+       4.6,
+       54.0,
+       31.5
+      ]
+     ]
+    },
+    {
+     "name": "w1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       58.0,
+       6.0
+      ],
+      [
+       1.5,
+       68.0,
+       6.5
+      ],
+      [
+       4.6,
+       74.0,
+       9
+      ]
+     ]
+    },
+    {
+     "name": "w2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       58.0,
+       47.0
+      ],
+      [
+       1.5,
+       68.0,
+       45
+      ],
+      [
+       4.6,
+       73.0,
+       40
+      ]
+     ]
+    },
+    {
+     "name": "w3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       57.5,
+       14.0
+      ],
+      [
+       1.5,
+       66.0,
+       17
+      ],
+      [
+       4.6,
+       70.0,
+       22
+      ]
+     ]
+    },
+    {
+     "name": "cb1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       64.0,
+       7.0
+      ],
+      [
+       1.5,
+       69.0,
+       7.5
+      ],
+      [
+       4.6,
+       73.0,
+       9.5
+      ]
+     ]
+    },
+    {
+     "name": "cb2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       64.0,
+       46.0
+      ],
+      [
+       1.5,
+       69.0,
+       44.5
+      ],
+      [
+       4.6,
+       72.0,
+       40.5
+      ]
+     ]
+    },
+    {
+     "name": "s1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       71.0,
+       30.0
+      ],
+      [
+       1.5,
+       72.0,
+       27
+      ],
+      [
+       4.6,
+       71.0,
+       24
+      ]
+     ]
+    },
+    {
+     "name": "o1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       57.4,
+       21.9
+      ],
+      [
+       1.2,
+       56.0,
+       21.9
+      ],
+      [
+       4.6,
+       55.6,
+       21.9
+      ]
+     ]
+    },
+    {
+     "name": "o2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       57.4,
+       24.3
+      ],
+      [
+       1.2,
+       56.0,
+       24.3
+      ],
+      [
+       4.6,
+       55.6,
+       24.3
+      ]
+     ]
+    },
+    {
+     "name": "o3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       57.4,
+       26.7
+      ],
+      [
+       1.2,
+       56.0,
+       26.7
+      ],
+      [
+       4.6,
+       55.6,
+       26.7
+      ]
+     ]
+    },
+    {
+     "name": "o4",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       57.4,
+       29.1
+      ],
+      [
+       1.2,
+       56.0,
+       29.1
+      ],
+      [
+       4.6,
+       55.6,
+       29.1
+      ]
+     ]
+    },
+    {
+     "name": "o5",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       57.4,
+       31.5
+      ],
+      [
+       1.2,
+       56.0,
+       31.5
+      ],
+      [
+       4.6,
+       55.6,
+       31.5
+      ]
+     ]
+    },
+    {
+     "name": "d1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       59.2,
+       22.5
+      ],
+      [
+       1.2,
+       57.2,
+       22.5
+      ],
+      [
+       4.6,
+       56.6,
+       22.5
+      ]
+     ]
+    },
+    {
+     "name": "d2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       59.2,
+       25.5
+      ],
+      [
+       1.2,
+       57.2,
+       25.5
+      ],
+      [
+       4.6,
+       56.6,
+       25.5
+      ]
+     ]
+    },
+    {
+     "name": "d3",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       59.2,
+       28.5
+      ],
+      [
+       1.2,
+       57.2,
+       28.5
+      ],
+      [
+       4.6,
+       56.6,
+       28.5
+      ]
+     ]
+    },
+    {
+     "name": "d4",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       59.2,
+       31.0
+      ],
+      [
+       1.2,
+       57.2,
+       31.0
+      ],
+      [
+       4.6,
+       56.6,
+       31.0
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     0,
+     58.0,
+     26.7,
+     0.3
+    ],
+    [
+     0.5,
+     53.0,
+     26.7,
+     1.3
+    ],
+    [
+     0.5,
+     "held",
+     "brady"
+    ],
+    [
+     2.1,
+     50.9,
+     25.8,
+     1.3
+    ],
+    [
+     2.7,
+     51.4,
+     27.0,
+     0.3,
+     1
+    ],
+    [
+     3.1,
+     52.1,
+     28.1,
+     0.2
+    ],
+    [
+     3.1,
+     "held",
+     "biekert"
+    ]
+   ],
+   "trail": {
+    "actor": "woodson",
+    "from": 0.4,
+    "color": "#ffd23f"
+   },
+   "marks": [
+    {
+     "x": 58.0,
+     "color": "#4b92db",
+     "from": 0
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "Oakland fell on a fumble to protect the lead. Then the officials went to the replay.",
+    "cap": "Oakland fell on a *fumble* to protect the lead. Then the officials went to the *replay.*",
+    "play": [
+     0,
+     0
+    ],
+    "camfix": [
+     [
+      30,
+      20,
+      30
+     ],
+     [
+      62,
+      26,
+      0
+     ],
+     30
+    ],
+    "strict": true
+   },
+   {
+    "say": "It's the playoffs, in the snow. Raiders up thirteen to ten. Under two minutes left.",
+    "cap": "It's the *playoffs,* in the *snow.* Raiders up *13–10.* *Under two minutes* left.",
+    "play": [
+     0,
+     0.5
+    ],
+    "cam": "setup",
+    "focus": [
+     58.0,
+     26.7
+    ]
+   },
+   {
+    "say": "Charles Woodson blitzes. Tom Brady fakes a throw and brings the ball down.",
+    "cap": "*Charles Woodson* blitzes. *Tom Brady* fakes a throw and brings the ball *down.*",
+    "play": [
+     0.5,
+     2.0
+    ],
+    "cam": "broadcast",
+    "focus": "brady",
+    "ease": true
+   },
+   {
+    "say": "Woodson hits him. The ball comes loose, and Oakland falls on it.",
+    "cap": "Woodson *hits him.* The ball comes *loose,* and Oakland *falls on it.*",
+    "play": [
+     2.0,
+     3.4
+    ],
+    "camfix": [
+     [
+      44,
+      10,
+      8
+     ],
+     [
+      51.5,
+      26.5,
+      0.5
+     ],
+     32
+    ]
+   },
+   {
+    "say": "The replay review rules it an incomplete pass, under the tuck rule.",
+    "cap": "The replay review rules it an *incomplete pass,* under the *tuck rule.*",
+    "play": [
+     3.4,
+     4.6
+    ],
+    "cam": "wide",
+    "stamp": "INCOMPLETE"
+   },
+   {
+    "say": "New England keeps the ball. Adam Vinatieri ties it with a forty-five yarder in the snow.",
+    "cap": "New England *keeps the ball.* *Adam Vinatieri* ties it from *45 yards* in the snow.",
+    "play": [
+     4.6,
+     4.6
+    ],
+    "cam": "wide",
+    "bug": {
+     "a": 13,
+     "clock": "4TH 0:27"
+    }
+   },
+   {
+    "say": "The Patriots win sixteen to thirteen in overtime.",
+    "cap": "The *Patriots* win *16–13* in *overtime.*",
+    "play": [
+     4.6,
+     4.6
+    ],
+    "cam": "wide",
+    "bug": {
+     "a": 16,
+     "clock": "FINAL/OT"
+    },
+    "crowd": true
+   }
+  ],
+  "ask_short": "FUMBLE OR INCOMPLETE?",
+  "ask": "Fumble or incomplete? 👍 fumble, 👎 incomplete. Comment 👇",
+  "who": "a Raiders fan",
+  "send": "Send this to a Raiders fan. It was a fumble.",
+  "sources": [
+   "https://www.espn.com/nfl/playbyplay/_/gameId/220119017",
+   "https://en.wikipedia.org/wiki/Tuck_Rule_Game",
+   "https://africa.espn.com/nfl/playoffs/2011/story/_/id/7451541/nfl-ten-years-later-tuck-rule-game-resonates"
+  ]
  }
 ]
