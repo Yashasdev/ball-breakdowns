@@ -451,3 +451,24 @@ Cards checked in the same pass: cap-27 (2007 Giants: Tyree, Boss, Bradshaw real;
 "Darnell Whitcombe" no player found), boxscore-18 (Gretzky 50th goal Dec 30, 1981 vs PHI in game 39, five goals that
 night, 92 that season, still the record and the fastest 50; 2025-26 leader MacKinnon 53), hilo-16 (Ruth 714, Aaron
 755, Bonds 762): all TRUE.
+
+## Dec 22, 2026 (daily run; separate Opus agent, blind): replay-23 The Ice Bowl, replay-24 The Mile High Miracle
+
+R23 (NFL Championship, Dec 31, 1967): -13°F at kickoff (National Weather Service; Wikipedia's -15 does not match it);
+Dallas 17-14; Green Bay's last timeout with 16 seconds left; third down; field goal would have tied; Starr kept it on
+a sneak just right of center, between center Ken Bowman and right guard Jerry Kramer, who blocked Dallas left tackle
+Jethro Pugh; TD left 13 seconds (Buck's TV call said 14); Packers 21-17, then Super Bowl II (Pro Football Hall of
+Fame, NWS Green Bay, Wikipedia). **Corrected:** "a foot from the end zone" -> "inches" (sources say "two-foot line",
+"inches", "about a half-yard"; official play is a 1-yard sneak).
+R24 (AFC Divisional, Jan 12, 2013): Denver No. 1 seed (13-3); 35-28; 3rd and 3 at the BAL 30, snap at 0:41 (some
+outlets 42/44/38), Flacco to Jacoby Jones down the right sideline, 70-yard TD, 35-35 after the PAT with 0:31 left;
+double overtime, Tucker 47 yards, 38-35; Baltimore won Super Bowl XLVII (ESPN summary API 330112007, nflverse PBP).
+**Disputed, so not said:** the catch spot (ESPN 25 / 20, charting implies ~10; the replay uses ~20) and the air
+distance (charted 60 air yards). Denver played two deep safeties; keep any roast on Denver's defense, never on a
+named defender.
+Cards checked in the same pass: cap-29 (2008 Celtics: Pierce, Powe, House real; "Marcus Breckett" no player found;
+Pierce Finals MVP; Banner 17), cap-30 (2015 Royals: Perez, Cain, Davis real; "Tyler Granberry" no MLB player; Perez WS
+MVP over the Mets 4-1), boxscore-19 (Kobe 81, Jan 22, 2006 vs TOR, 55 in the 2nd half, down 18 in the 3rd;
+**corrected:** now 3rd all-time, Bam Adebayo scored 83 on Mar 10, 2026), hilo-17 (Brady 649, Brees 571), rank-18
+(Brodeur 691, Roy 551, Luongo 489, Belfour 484), pain-19 (2013 Game 7: Kadri 4-1 at 5:29 of the 3rd; Horton 9:18,
+Lucic 18:38, Bergeron 19:09, Bergeron 6:05 OT; first team to lose a Game 7 after leading by three in the 3rd).

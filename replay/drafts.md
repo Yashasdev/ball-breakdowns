@@ -188,3 +188,23 @@ Ask: best tackle in Super Bowl history? Thumb up: yes. Thumb down: no.
 6. New England keeps the ball. Adam Vinatieri ties it with a forty-five yarder in the snow.
 7. The Patriots win sixteen to thirteen in overtime.
 Ask: fumble or incomplete? Thumb up: fumble. Thumb down: incomplete.
+
+## replay-23 The Ice Bowl (NFL Championship, Dec 31, 1967, Cowboys at Packers, Lambeau Field)
+1. Thirteen below zero. Sixteen seconds left. Green Bay is inches from the end zone.
+2. The NFL title game. Dallas leads seventeen to fourteen. Green Bay is out of timeouts.
+3. A field goal ties it. Bart Starr keeps the ball on a quarterback sneak.
+4. Jerry Kramer and Ken Bowman drive Jethro Pugh back.
+5. Starr falls over the goal line. Touchdown, Green Bay.
+6. The Packers win twenty-one to seventeen, and head to Super Bowl Two.
+Ask: kick the tying field goal or sneak for the win? Thumb up: sneak. Thumb down: kick.
+
+## replay-24 The Mile High Miracle (AFC Divisional, Jan 12, 2013, Ravens at Broncos, Denver)
+1. Down seven. Forty-one seconds left. Baltimore needs seventy yards.
+2. Denver is the top seed. Thirty-five to twenty-eight. Third and three.
+3. Flacco steps up and throws it deep down the sideline.
+4. Jacoby Jones gets behind the last defender.
+5. He makes the catch and runs it into the end zone.
+6. Seventy yards. Touchdown, Baltimore.
+7. The extra point ties it with thirty-one seconds left. Then come two overtimes.
+8. Justin Tucker hits from forty-seven. Baltimore wins thirty-eight to thirty-five.
+Ask: best throw in playoff history? Thumb up: yes. Thumb down: no.
