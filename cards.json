@@ -4484,5 +4484,240 @@
    "https://www.espn.com/nfl/history/leaders/_/stat/sacks",
    "https://en.wikipedia.org/wiki/List_of_National_Football_League_career_quarterback_sack_leaders"
   ]
+ },
+ {
+  "id": "cap-29",
+  "format": "cap",
+  "sport": "nba",
+  "who": "a Lakers fan",
+  "send": "Send this to a Lakers fan. 2008.",
+  "reason": "tease",
+  "hook": "The 2008 Celtics hung Banner 17. One of these four never played for them.",
+  "group": "The 2008 Celtics",
+  "names": [
+   {
+    "name": "Paul Pierce",
+    "line": "F · 2008 Celtics"
+   },
+   {
+    "name": "Leon Powe",
+    "line": "F · 2008 Celtics"
+   },
+   {
+    "name": "Marcus Breckett",
+    "line": "G · 2008 Celtics"
+   },
+   {
+    "name": "Eddie House",
+    "line": "G · 2008 Celtics"
+   }
+  ],
+  "fake": 2,
+  "proof": "Paul Pierce was the 2008 Finals MVP.",
+  "ask": "Which one did you pick? Be honest.",
+  "sources": [
+   "https://www.basketball-reference.com/teams/BOS/2008.html",
+   "https://en.wikipedia.org/wiki/2008_NBA_Finals"
+  ]
+ },
+ {
+  "id": "cap-30",
+  "format": "cap",
+  "sport": "mlb",
+  "who": "a Mets fan",
+  "send": "Send this to a Mets fan. 2015.",
+  "reason": "tease",
+  "hook": "The 2015 Royals won the World Series. One of these four never played for them.",
+  "group": "The 2015 Royals",
+  "names": [
+   {
+    "name": "Tyler Granberry",
+    "line": "P · 2015 Royals"
+   },
+   {
+    "name": "Salvador Perez",
+    "line": "C · 2015 Royals"
+   },
+   {
+    "name": "Lorenzo Cain",
+    "line": "CF · 2015 Royals"
+   },
+   {
+    "name": "Wade Davis",
+    "line": "P · 2015 Royals"
+   }
+  ],
+  "fake": 0,
+  "proof": "Salvador Perez was the 2015 World Series MVP.",
+  "ask": "Which one did you pick? Be honest.",
+  "sources": [
+   "https://www.baseball-reference.com/teams/KCR/2015.shtml",
+   "https://en.wikipedia.org/wiki/2015_World_Series"
+  ]
+ },
+ {
+  "id": "boxscore-19",
+  "format": "boxscore",
+  "sport": "nba",
+  "who": "the friend who thinks 40 is a big night",
+  "send": "Send this to the friend who thinks 40 is a big night.",
+  "reason": "disbelief",
+  "hook": "81 points. 55 of them after halftime.",
+  "stats": [
+   {
+    "v": "81",
+    "k": "POINTS"
+   },
+   {
+    "v": "55",
+    "k": "2ND HALF"
+   }
+  ],
+  "context": [
+   "Kobe Bryant, Lakers vs Raptors.",
+   "Jan. 22, 2006.",
+   "The Lakers were down 18 in the third."
+  ],
+  "twist": "Only Wilt (100) and Bam Adebayo (83) have scored more.",
+  "ask": "Greatest single game ever?",
+  "sources": [
+   "https://www.basketball-reference.com/boxscores/200601220LAL.html",
+   "https://en.wikipedia.org/wiki/Kobe_Bryant%27s_81-point_game",
+   "https://www.basketball-reference.com/leaders/pts_game.html"
+  ]
+ },
+ {
+  "id": "hilo-17",
+  "format": "hilo",
+  "sport": "nfl",
+  "stat": "Career passing TDs (reg. season)",
+  "as_of": "career",
+  "left": {
+   "name": "Tom Brady",
+   "value": 649
+  },
+  "right": {
+   "name": "Drew Brees",
+   "value": 571
+  },
+  "answer": "lower",
+  "payoff": "Nobody in NFL history has thrown more touchdowns than Brady.",
+  "ask": "Higher or lower? Did you get it?",
+  "sources": [
+   "https://www.espn.com/nfl/history/leaders/_/stat/passing/sort/passingTouchdowns"
+  ]
+ },
+ {
+  "id": "pain-19",
+  "format": "pain",
+  "sport": "nhl",
+  "who": "a Leafs fan",
+  "send": "Send this to a Leafs fan. Just type 4-1.",
+  "reason": "tease",
+  "hook": "Up 4-1 in the third period of Game 7. Guess how it ended.",
+  "kicker": "2013 EAST QUARTERFINAL · GAME 7",
+  "teams": [
+   {
+    "abbr": "TOR",
+    "color": "#00205b"
+   },
+   {
+    "abbr": "BOS",
+    "color": "#2b2b2b"
+   }
+  ],
+  "lead": {
+   "score": [
+    4,
+    1
+   ],
+   "clock": "3RD 14:31",
+   "line": "Up 3 in Game 7. 14:31 to go."
+  },
+  "steps": [
+   {
+    "score": [
+     4,
+     2
+    ],
+    "clock": "3RD 10:42"
+   },
+   {
+    "score": [
+     4,
+     3
+    ],
+    "clock": "3RD 1:22"
+   },
+   {
+    "score": [
+     4,
+     4
+    ],
+    "clock": "3RD 0:51"
+   }
+  ],
+  "final": {
+   "score": [
+    4,
+    5
+   ],
+   "clock": "FINAL/OT"
+  },
+  "record": "Boston scored three in the third, then won it in overtime.",
+  "jabs": [
+   "Still up 2. Relax.",
+   "Up 1. Fine.",
+   "Tied. Oh no."
+  ],
+  "spoken": [
+   0,
+   2
+  ],
+  "stinger": "4-1 in the third. Game 7. Gone.",
+  "stinger_say": "Four to one in the third. Game 7. Gone.",
+  "meter": "Leafs lead",
+  "ask": "Worst collapse you ever watched live?",
+  "sources": [
+   "https://www.nhl.com/gamecenter/2012030117",
+   "https://www.hockey-reference.com/boxscores/201305130BOS.html",
+   "https://en.wikipedia.org/wiki/2013_Stanley_Cup_playoffs"
+  ]
+ },
+ {
+  "id": "rank-18",
+  "format": "rank",
+  "sport": "nhl",
+  "question": "Rank these goalies by career wins",
+  "stat_label": "career wins",
+  "items": [
+   {
+    "name": "Patrick Roy",
+    "value": 551
+   },
+   {
+    "name": "Ed Belfour",
+    "value": 484
+   },
+   {
+    "name": "Martin Brodeur",
+    "value": 691
+   },
+   {
+    "name": "Roberto Luongo",
+    "value": 489
+   }
+  ],
+  "order": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "payoff": "Brodeur's 691 wins are still the NHL record.",
+  "ask": "How many did you get in the right spot?",
+  "sources": [
+   "https://www.hockey-reference.com/leaders/wins_goalie_career.html"
+  ]
  }
 ]
