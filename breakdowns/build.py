@@ -211,7 +211,7 @@ def main() -> None:
     print(f"{len(items) - len(card_items)} stories, {len(card_items)} cards, {len(index)} published, "
           f"building {len(build)}: {[i['id'] for i, _ in build]}")
     if not build:
-        if fixed or {k for k, v in index.items() if v.get("day")} - {i["id"] for i in items}:  # yesterday's report goes
+        if fixed or {k for k, v in index.items() if v.get("day")} - {i["id"] for i in [*season_over(), *items]}:  # yesterday's report goes
             publish_index(items, index)
         return
     from breakdowns import make
@@ -367,12 +367,18 @@ def refresh_info(stories: list[dict], index: dict[str, dict]) -> list[str]:
     return fixed
 
 
+def season_over() -> list[dict]:
+    """Season Over (breakdowns/season_over.py): rendered and uploaded on Yashas's Mac, like the replays, for one day each."""
+    f = ROOT / "season_over.json"
+    return json.loads(f.read_text()) if f.exists() else []
+
+
 def publish_index(items: list[dict], index: dict[str, dict]) -> None:
     """index.json: every published video: the 3D Replays first (replays.json; rendered and uploaded on Yashas's Mac by
     replay/publish.py, never by GitHub's build; listed as "format": "crazy" so Ball's 17:30 story slot posts them
     before the remaining flat stories), then stories in items.json order, then cards in cards.json order."""
     replays = json.loads((ROOT / "replays.json").read_text()) if (ROOT / "replays.json").exists() else []
-    listing = [index[i["id"]] for i in [*replays, *items] if i["id"] in index]
+    listing = [index[i["id"]] for i in [*replays, *season_over(), *items] if i["id"] in index]
     (OUT / "index.json").write_text(json.dumps(listing, indent=1, ensure_ascii=False))
     subprocess.run(["gh", "release", "upload", RELEASE, "-R", REPO, "--clobber", str(OUT / "index.json")], check=True)
 

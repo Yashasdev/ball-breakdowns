@@ -1,0 +1,390 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="common.css">
+<style>
+  /* Season Over: one drawn place, a stadium. The season is its steps (a win up, a loss down), a football walks and falls
+     down them into a grave in the end zone. Canvas draws the place; text sits above it in HTML so it can be measured. */
+  #stage { background: #35406f; }
+  canvas { position: absolute; inset: 0; }
+  #grain { opacity: .07; }
+  .shout { text-shadow: 0 5px 0 rgba(12,10,30,.75), 0 12px 34px rgba(12,10,30,.55); letter-spacing: 1px; line-height: 1.06; }
+  #h1 { position: absolute; left: 60px; width: 960px; top: 250px; height: 330px; color: #fff; }
+  #h2 { position: absolute; left: 60px; width: 960px; top: 588px; height: 104px; color: #ffd60a; }
+  #s1 { position: absolute; left: 60px; width: 960px; top: 262px; height: 110px; color: #ffd60a; }
+  #s2 { position: absolute; left: 60px; width: 960px; top: 372px; height: 260px; color: #fff; }
+  /* the stadium scoreboard: a painted steel box with lit panels */
+  #sb { position: absolute; left: 90px; width: 900px; top: 252px; height: 392px; border-radius: 26px; box-sizing: border-box;
+        box-shadow: 0 0 0 6px #e9e4f5, 0 18px 40px rgba(10,8,30,.45); }
+  #sbTop { position: absolute; left: 30px; right: 30px; top: 6px; height: 74px; display: flex; justify-content: space-between; align-items: center;
+           font-family: Anton; font-size: 56px; color: #fff; letter-spacing: 1px; white-space: nowrap; }
+  #sbTop b { font-weight: normal; border-radius: 10px; padding: 0 14px; }
+  .pane { position: absolute; top: 84px; height: 206px; width: 414px; border-radius: 16px; background: #171428; box-shadow: inset 0 6px 18px #000a; }
+  .pane .who { position: absolute; left: 14px; top: 16px; bottom: 16px; width: 124px; border-radius: 12px; display: flex; align-items: center; justify-content: center;
+               font-family: Anton; font-size: 60px; color: #fff; box-shadow: inset 0 0 0 3px #ffffff66; }
+  .pane .n { position: absolute; left: 146px; right: 8px; top: 0; bottom: 0; display: flex; align-items: center; justify-content: center;
+             font-family: Anton; font-size: 190px; line-height: 1; color: #ffcf33; text-shadow: 0 0 26px #ffb30088; }
+  #sbFoot { position: absolute; left: 24px; right: 24px; bottom: 12px; height: 78px; border-radius: 14px; background: #171428; }
+  #cap { position: absolute; left: 60px; width: 840px; top: 1410px; height: 184px; display: flex; align-items: center; justify-content: center; text-align: center;
+         font-family: Inter; font-weight: 800; font-size: 78px; line-height: 1.12; color: #fff;
+         text-shadow: 0 0 3px #14102a, 0 5px 0 #14102a, 0 10px 28px rgba(12,10,30,.8); }
+  #cap span { display: inline-block; margin: 0 10px; }
+  #cap span.acc { color: #ffd60a; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="c" width="1080" height="1920"></canvas>
+  <div id="sb" data-safe="box"><div id="sbTop"><span id="sbWeek" data-safe="head"></span><b id="sbRec" data-safe="head"></b></div>
+    <div class="pane" style="left:24px"><div class="who" id="usW"></div><div class="n" id="usN" data-safe="text"></div></div>
+    <div class="pane" style="right:24px"><div class="who" id="thW"></div><div class="n" id="thN" data-safe="text"></div></div>
+    <div id="sbFoot" class="fit anton" data-safe="box"></div></div>
+  <div id="h1" class="fit anton shout" data-safe="head"></div><div id="h2" class="fit anton shout" data-safe="text"></div>
+  <div id="s1" class="fit anton shout" data-safe="head"></div><div id="s2" class="fit anton shout" data-safe="text"></div>
+  <div id="cap" data-safe="text"></div>
+  <svg id="grain" width="1160" height="2000"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>
+</div>
+<script src="common.js"></script>
+<script>
+const S = 300, U = 150, BX = 430, FPS = 30;            // a step's width and height; the ball's spot on screen
+let TL, C, CAM = [], CHUNKS = [], GRAVE = {}, LOSSES = 0, LOW = 0;
+const rnd = (k) => { const x = Math.sin(k * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+const mix = (a, b, k) => { const h = (s, i) => parseInt(s.slice(i, i + 2), 16); k = clamp(k);
+  return "rgb(" + [1, 3, 5].map((i) => Math.round(h(a, i) + (h(b, i) - h(a, i)) * k)).join(",") + ")"; };
+const lerp = (a, b, k) => a + (b - a) * k;
+const mid = (g) => g * S + S / 2, top_ = (g) => (g < 0 ? 0 : TL.games[g].h * U);
+
+// where the ball is at t: hopping between steps, then into the grave
+function ballAt(t) {
+  let g = TL.first, x = mid(g), y = top_(g), rot = 0, land = -9, res = TL.games[g].res;
+  for (const h of TL.hops) {
+    const a = h.at - h.dur;
+    if (t < a) break;
+    const k = clamp((t - a) / h.dur), x1 = mid(h.g), y1 = top_(h.g);
+    if (k < 1) {
+      const up = 90 + Math.max(0, y1 - y);
+      return {x: lerp(x, x1, k), y: lerp(y, y1, k * k * (y1 < y ? 1 : 2 - k)) + 4 * up * k * (1 - k) * .8, rot: k * Math.PI * 2, since: -1, g, res: k > .3 ? TL.games[h.g].res : res, air: true};
+    }
+    g = h.g; x = x1; y = y1; land = h.at; res = TL.games[g].res;
+  }
+  const a = TL.grave - .1;
+  if (t >= a) {
+    const k = clamp((t - a) / .55);
+    return {x: lerp(x, GRAVE.x, k), y: lerp(y, GRAVE.y - 165, k * k) + 4 * 150 * k * (1 - k), rot: k * Math.PI * 2, since: -1, g, res: "L", air: true, buried: k >= 1};
+  }
+  return {x, y, rot: 0, since: t - land, g, res, air: false};
+}
+
+function setup(tl) {
+  return FONTS.then(() => {
+    TL = tl; C = $("c").getContext("2d");
+    const G = tl.games;
+    GRAVE = {x: G.length * S + 330, y: top_(G.length - 1)};
+    LOW = top_(G.length - 1);
+    LOSSES = G.slice(tl.peak + 1).filter((g) => g.res === "L").length;
+    const T = tl.team, name = T.name.toUpperCase();
+    fit($("h1"), `THE ${name}${name.endsWith("S") ? "’" : "’S"} SEASON<br>IS OVER.`, 152, 80, true);
+    fit($("h2"), "HERE IS HOW IT DIED.", 88, 50);
+    fit($("s1"), "SEND THIS TO A", 92, 50);
+    fit($("s2"), `${name.replace(/S$/, "")}S FAN.`, 210, 90);
+    $("sb").style.background = T.color; $("usW").style.background = T.color; $("usW").textContent = T.abbr;
+    // captions: whole sentences where they fit, else equal parts of at most five words
+    CHUNKS = tl.beats.map((b, i) => {
+      const sent = []; let cur = [];
+      for (const w of b.words) { cur.push(w); if (/[.!?]$/.test(w.w)) { sent.push(cur); cur = []; } }
+      if (cur.length) sent.push(cur);
+      return sent.flatMap((s) => { const n = Math.ceil(s.length / 5), m = Math.ceil(s.length / n); return Array.from({length: n}, (_, k) => s.slice(k * m, k * m + m)); });
+    });
+    // the camera: follows the ball with a little lag, one position per frame
+    let cx = mid(tl.first), cy = top_(tl.first);
+    const n = Math.ceil(tl.total * FPS) + 60;
+    for (let i = 0; i < n; i++) {
+      const b = ballAt(i / FPS), ty = b.air ? Math.min(b.y, Math.max(top_(b.g), cy)) : b.y;
+      cx += (b.x - cx) * .16; cy += (Math.max(ty, LOW) - cy) * .16;
+      CAM.push([cx, cy]);
+    }
+  });
+}
+
+// the two shots at the grave (start and end) and the walk between them
+// gy: where the ground under the ball sits on screen; lower at the grave, so the stone clears the headline
+const WALK_Y = 1190, GRAVE_Y = 1330, FINAL = () => ({x: GRAVE.x + 118, y: GRAVE.y, z: 1.18, gy: GRAVE_Y});
+function camera(t) {
+  const [x, y] = CAM[Math.min(CAM.length - 1, Math.round(t * FPS))], walk = {x, y, z: 1.2 + .02 * Math.sin(t * .8), gy: WALK_Y}, f = FINAL();
+  const w = clamp((t - TL.whip) / .75);
+  if (w < 1) { const k = easeIO(w), z = f.z - .75 * Math.sin(Math.PI * k), push = .03 * clamp(t / TL.whip);
+    return {x: lerp(f.x, walk.x, k), y: lerp(f.y, walk.y, k), z: z + push * (1 - k), gy: lerp(f.gy, walk.gy, k), whip: k}; }
+  const e = easeIO((t - TL.grave + .2) / .9);
+  return {x: lerp(walk.x, f.x, e), y: lerp(walk.y, f.y, e), z: lerp(walk.z, f.z + .02 * Math.max(0, t - TL.grave - 1), e), gy: lerp(walk.gy, f.gy, e), whip: 1};
+}
+// 0 = a sunny day at the season's best moment, 1 = a rainy night at its end
+function nightAt(t) {
+  const n = TL.hops.filter((h) => h.g > TL.peak);
+  let k = 0;
+  n.forEach((h, i) => { k = lerp(k, (i + 1) / n.length, ease((t - h.at) / .6)); });
+  const w = clamp((t - TL.whip) / .75);
+  return w < 1 ? 1 - easeIO(w) : k;
+}
+const lossesAt = (t) => t < TL.whip + .4 ? LOSSES : TL.hops.filter((h) => h.g > TL.peak && TL.games[h.g].res === "L" && t >= h.at + .05).length;
+
+function sky(N, t) {
+  const g = C.createLinearGradient(0, 0, 0, 1250);
+  const two = (a, b, c) => N < .5 ? mix(a, b, N * 2) : null;
+  const pick = (day, dusk, night) => N < .5 ? mix(day, dusk, N * 2) : mix2(dusk, night, N * 2 - 1);
+  g.addColorStop(0, pick("#4fa9e8", "#5b4a9c", "#232a5c")); g.addColorStop(.62, pick("#bfe6fa", "#f0905a", "#4b4486"));
+  g.addColorStop(1, pick("#e6f6ff", "#f7c07a", "#5d5494"));
+  C.fillStyle = g; C.fillRect(0, 0, 1080, 1920);
+  // one flash of lightning behind the stand in the opening shot
+  const f = t - 1.3;
+  if (f > 0 && f < .5 && t < TL.whip) {
+    const a = Math.pow(1 - f / .5, 2);
+    C.fillStyle = `rgba(214,206,255,${.55 * a})`; C.fillRect(0, 0, 1080, 1920);
+    C.strokeStyle = `rgba(255,255,255,${a})`; C.lineWidth = 10; C.lineJoin = "round"; C.beginPath(); C.moveTo(560, 640); C.lineTo(520, 760); C.lineTo(566, 780); C.lineTo(530, 940); C.stroke();
+  }
+  // clouds: white by day, grey later
+  for (let i = 0; i < 6; i++) {
+    const x = ((rnd(i) * 1500 + t * (14 + 8 * rnd(i + 9))) % 1500) - 200, y = 90 + rnd(i + 40) * 560;
+    C.fillStyle = N < .5 ? `rgba(255,255,255,${.75 - N * .5})` : `rgba(120,118,170,${.35 + N * .3})`;
+    for (const [dx, dy, r] of [[0, 0, 46], [52, -18, 58], [112, 2, 44], [58, 14, 60]]) { C.beginPath(); C.arc(x + dx, y + dy, r, 0, 7); C.fill(); }
+  }
+}
+const mix2 = mix;
+
+function bowl(cam, N, t, out) {
+  const ox = -cam.x * .1, happy = clamp((t - TL.cheer) / .2) * (1 - clamp((t - TL.cheer - 1.5) / .5)), left = clamp(1 - out / Math.max(1, LOSSES));
+  // floodlight towers, one lamp out for every loss since the peak
+  const per = Math.ceil(LOSSES / 2);
+  for (const side of [0, 1]) {
+    const x = side ? 968 : 112;
+    C.fillStyle = mix("#8b93a8", "#3c3d66", N); C.fillRect(x - 9, 720, 18, 330);
+    C.fillStyle = mix("#6f7891", "#2d2e55", N);
+    const rows = Math.ceil(per / 2);
+    C.beginPath(); C.roundRect(x - 66, 742 - 58 * 0, 132, rows * 62 + 14, 12); C.fill();
+    for (let i = 0; i < (side ? LOSSES - per : per); i++) {
+      const id = i * 2 + side, lit = id >= out, lx = x - 31 + (i % 2) * 62, ly = 780 + Math.floor(i / 2) * 62;
+      if (lit) { const r = 120 + 30 * N, g = C.createRadialGradient(lx, ly, 8, lx, ly, r);
+        g.addColorStop(0, `rgba(255,244,190,${.75})`); g.addColorStop(1, "rgba(255,244,190,0)"); C.fillStyle = g; C.fillRect(lx - r, ly - r, 2 * r, 2 * r); }
+      C.fillStyle = lit ? "#fff8d8" : mix("#4a4f66", "#1f2044", N); C.beginPath(); C.arc(lx, ly, 25, 0, 7); C.fill();
+      if (!lit) { C.strokeStyle = "rgba(200,205,235,.35)"; C.lineWidth = 4; C.stroke(); }
+    }
+  }
+  // the far stand: rows of seats, and the people still in them
+  const edge = (x) => 960 + 34 * Math.pow((x - 540) / 540, 2) * -1;
+  C.fillStyle = mix("#c3bfd2", "#3f3b6c", N); C.beginPath(); C.moveTo(0, edge(0)); for (let x = 0; x <= 1080; x += 60) C.lineTo(x, edge(x)); C.lineTo(1080, 1360); C.lineTo(0, 1360); C.fill();
+  C.fillStyle = mix("#ffffff", "#6d67a3", N); for (let x = 0; x <= 1080; x += 20) C.fillRect(x, edge(x) - 10, 20, 12);
+  const cols = 44, gap = 28, colors = [TL.team.color, TL.team.accent, "#ffffff", TL.team.color, "#e8c9a0"];
+  for (let r = 0; r < 11; r++) for (let i = -1; i < cols; i++) {
+    const base = Math.floor(-ox / gap), k = i + base, x = k * gap + ox + (r % 2) * 14, y = edge(x) + 32 + r * 33;
+    if (x < -20 || x > 1100) continue;
+    const id = r * 1000 + ((k % 997) + 997) % 997, here = rnd(id) < .94 * left;
+    C.fillStyle = mix("#8f88ad", "#2f2b58", N); C.beginPath(); C.roundRect(x - 10, y - 2, 20, 17, 5); C.fill();
+    if (!here) continue;
+    const jump = Math.abs(Math.sin(t * (7 + 3 * rnd(id + 5)) + rnd(id) * 6)) * (4 + 20 * happy);
+    C.fillStyle = mix(colors[Math.floor(rnd(id + 3) * 5)].slice(0, 7), "#4a4580", N * .55);
+    C.beginPath(); C.roundRect(x - 10, y - 8 - jump, 20, 22, 7); C.fill();
+    C.fillStyle = mix(["#f0c9a0", "#b57a4c", "#7c4a2b"][Math.floor(rnd(id + 7) * 3)], "#4a4580", N * .5);
+    C.beginPath(); C.arc(x, y - 14 - jump, 8, 0, 7); C.fill();
+    if (happy > .2 && rnd(id + 11) < .4) { C.strokeStyle = C.fillStyle; C.lineWidth = 5; C.beginPath(); C.moveTo(x - 9, y - 6 - jump); C.lineTo(x - 14, y - 26 - jump); C.moveTo(x + 9, y - 6 - jump); C.lineTo(x + 14, y - 26 - jump); C.stroke(); }
+  }
+  // the field behind the steps
+  const g = C.createLinearGradient(0, 1330, 0, 1920); g.addColorStop(0, mix("#3f9b52", "#234f4d", N)); g.addColorStop(1, mix("#2f8344", "#183a40", N));
+  C.fillStyle = mix("#f3f0fa", "#5a558f", N); C.fillRect(0, 1322, 1080, 14);
+  C.fillStyle = g; C.fillRect(0, 1336, 1080, 600);
+  C.strokeStyle = `rgba(255,255,255,${.55 - .3 * N})`; C.lineWidth = 7;
+  for (let i = -8; i < 14; i++) { const x = 540 + (i * 190 + (ox * 1.6) % 190); C.beginPath(); C.moveTo(540 + (x - 540) * .7, 1338); C.lineTo(540 + (x - 540) * 1.9, 1920); C.stroke(); }
+}
+
+function steps(cam, N, t, X, Y, z) {
+  const G = TL.games, n = G.length, seen = t < TL.whip + .55 ? n : ballAt(t).g, landing = [...TL.hops].reverse().find((h) => t >= h.at);
+  const face = (k) => mix("#d8d3e2", "#6a6597", clamp(N * .95 + k)), px = (g) => X(g * S);
+  for (let g = -2; g < n; g++) {
+    const x = px(g), y = Y(top_(g)), w = S * z;
+    if (x > 1100 || x + w < -20) continue;
+    const gr = C.createLinearGradient(0, y, 0, y + 900); gr.addColorStop(0, face(0)); gr.addColorStop(1, mix("#8f89a6", "#37335f", N));
+    C.fillStyle = gr; C.fillRect(x, y, w + 1.5, 2000);
+    C.fillStyle = "rgba(30,24,60,.10)"; for (let j = 1; j < 9; j++) C.fillRect(x, y + j * 75 * z * 1.35, w + 1.5, 4);
+    C.fillRect(x, y, 5, 2000);
+    // the painted edge of each step, in the team's color
+    C.fillStyle = mix(TL.team.color, "#17113f", N * .3); C.fillRect(x, y, w + 1.5, 22 * z);
+    C.fillStyle = mix(TL.team.accent, "#8a7440", N * .4); C.fillRect(x, y, w + 1.5, 7 * z);
+    if (g < 0 || g > seen) continue;
+    const r = G[g], since = landing && landing.g === g ? t - landing.at : 9, p = t < TL.whip + .75 ? 1 : spring(since, 9, 12);
+    const clear = clamp((1450 - (y + 172 * z)) / 40);           // never under the captions
+    if (!clear) continue;
+    C.save(); C.globalAlpha = clear; C.translate(x + w / 2, y + 104 * z); C.scale(z * Math.max(.02, p), z * Math.max(.02, p));
+    C.fillStyle = r.res === "W" ? "#15803d" : r.res === "L" ? "#d62828" : "#a16207";
+    C.beginPath(); C.roundRect(-134, -66, 268, 132, 16); C.fill(); C.lineWidth = 6; C.strokeStyle = "#fff"; C.stroke();
+    C.fillStyle = "#fff"; C.textAlign = "center"; C.textBaseline = "middle"; C.font = "40px Anton";
+    C.fillText(`WK ${r.week} ${r.opp}`, 0, -34); C.font = "68px Anton"; C.fillText(`${r.res} ${r.us}-${r.them}`, 0, 26);
+    C.restore();
+  }
+}
+
+// the ball smiles while the scoreboard has its team ahead, or while it thinks the streak is over
+const boardAt = (t) => TL.board.reduce((a, s) => (t >= s.t ? s : a), TL.board[0]);
+const cheerful = (t) => { const s = boardAt(t); return s.us > s.them || (t >= TL.hope[0] && t < TL.hope[1]); };
+function football(x, y, z, b, t) {
+  const s = b.since, sq = s >= 0 && s < .5 ? Math.exp(-s * 9) * Math.cos(s * 26) * .3 : 0, sad = !cheerful(t), idle = b.air ? 0 : Math.sin(t * 5) * (sad ? .035 : .07);
+  const bob = b.air ? 0 : Math.abs(Math.sin(t * (sad ? 2.6 : 6))) * (sad ? 5 : 20);
+  C.fillStyle = "rgba(20,14,50,.28)"; if (!b.air) { C.beginPath(); C.ellipse(x, y + 4, 92 * z, 13 * z, 0, 0, 7); C.fill(); }
+  C.save(); C.translate(x, y - (72 * (1 - sq) + bob) * z); C.rotate(b.rot + idle); C.scale(z * (1 + sq * .6), z * (1 - sq));
+  // scarf tails behind
+  const wave = Math.sin(t * 9) * 10 + (b.air ? -34 : 0);
+  C.fillStyle = TL.team.accent; C.beginPath(); C.moveTo(-58, 34); C.quadraticCurveTo(-110, 30 + wave, -142, 58 + wave); C.lineTo(-128, 88 + wave); C.quadraticCurveTo(-96, 62 + wave * .6, -46, 60); C.fill();
+  // body
+  const g = C.createRadialGradient(-24, -34, 10, 0, 0, 130); g.addColorStop(0, "#c67a45"); g.addColorStop(1, "#7d4120");
+  const shape = () => { C.beginPath(); C.moveTo(-122, 0); C.bezierCurveTo(-78, -92, 78, -92, 122, 0); C.bezierCurveTo(78, 92, -78, 92, -122, 0); C.closePath(); };
+  shape(); C.fillStyle = g; C.fill(); C.lineWidth = 7; C.strokeStyle = "#4a230e"; C.stroke();
+  C.save(); shape(); C.clip(); C.fillStyle = "#fff"; C.fillRect(-94, -90, 15, 180); C.fillRect(79, -90, 15, 180);
+  C.fillStyle = TL.team.color; C.beginPath(); C.moveTo(-90, 26); C.quadraticCurveTo(0, 60, 90, 26); C.lineTo(90, 52); C.quadraticCurveTo(0, 90, -90, 52); C.fill();
+  C.restore();
+  C.strokeStyle = "#fff"; C.lineWidth = 7; C.lineCap = "round"; C.beginPath(); C.moveTo(-28, -58); C.lineTo(28, -58); for (let i = -20; i <= 20; i += 13) { C.moveTo(i, -66); C.lineTo(i, -50); } C.stroke();
+  // face
+  const blink = (t % 2.3) < .1 ? .12 : 1, big = b.air && sad ? 1.25 : 1;
+  for (const e of [-1, 1]) {
+    C.fillStyle = "#fff"; C.beginPath(); C.ellipse(e * 30, -12, 20 * big, 23 * big * blink, 0, 0, 7); C.fill();
+    C.fillStyle = "#1b1430"; C.beginPath(); C.arc(e * 30 + 5, -12 + (sad ? 6 : -2), 9.5 * blink, 0, 7); C.fill();
+    C.strokeStyle = "#3a1a08"; C.lineWidth = 7; C.beginPath();
+    C.moveTo(e * 14, sad ? -46 : -40); C.lineTo(e * 48, sad ? -32 : -44); C.stroke();
+  }
+  C.strokeStyle = "#2a1005"; C.lineWidth = 7; C.beginPath();
+  if (b.air && sad) { C.fillStyle = "#2a1005"; C.ellipse(0, 26, 13, 15, 0, 0, 7); C.fill(); }
+  else if (sad) { C.arc(0, 36, 15, Math.PI * 1.15, Math.PI * 1.85); C.stroke(); } else { C.arc(0, 10, 20, .15 * Math.PI, .85 * Math.PI); C.stroke(); }
+  C.restore();
+}
+
+function endzone(cam, N, t, X, Y, z, buried, slam) {
+  const x0 = X(TL.games.length * S), y = Y(GRAVE.y), gx = X(GRAVE.x);
+  const soil = C.createLinearGradient(0, y, 0, y + 640); soil.addColorStop(0, mix("#58b368", "#33735f", N)); soil.addColorStop(1, mix("#3b8a4c", "#214a52", N));
+  // the hole's back wall, then (after the ball) the ground in front
+  return {
+    back() {
+      C.fillStyle = soil; C.fillRect(x0, y, 3000, 1500);
+      C.fillStyle = "rgba(255,255,255,.05)"; for (let j = 0; j < 4; j++) C.fillRect(x0, y + 70 + j * 150, 3000, 60 + j * 8);
+      C.fillStyle = "rgba(255,255,255,.7)"; C.fillRect(x0 + 30 * z, y, 12 * z, 1500);
+      C.fillStyle = mix("#ffffff", "#bdb9dc", N); C.fillRect(x0, y, 3000, 9);
+      if (!buried) { const h = C.createLinearGradient(0, y, 0, y + 190 * z); h.addColorStop(0, "#6b4630"); h.addColorStop(1, "#24142c"); C.fillStyle = h; C.beginPath(); C.roundRect(gx - 150 * z, y - 2, 300 * z, 190 * z, [4, 4, 60, 60]); C.fill(); }
+    },
+    front() {
+      if (buried) { C.fillStyle = "#6b4630"; C.beginPath(); C.moveTo(gx - 200 * z, y + 14); C.quadraticCurveTo(gx - 120 * z, y - 62 * z, gx, y - 58 * z); C.quadraticCurveTo(gx + 120 * z, y - 62 * z, gx + 200 * z, y + 14); C.fill();
+        C.fillStyle = "#86593d"; for (let i = 0; i < 16; i++) { C.beginPath(); C.arc(gx + (rnd(i) - .5) * 300 * z, y - (6 + rnd(i + 20) * 34) * z, (5 + 6 * rnd(i + 50)) * z, 0, 7); C.fill(); } }
+      // blades of grass
+      C.strokeStyle = mix("#7ccf86", "#49907a", N); C.lineWidth = 4;
+      for (let i = 0; i < 46; i++) { const wx = TL.games.length * S + 14 + i * 26, sx = X(wx); if (!buried && Math.abs(sx - gx) < 160 * z) continue; if (sx < 1100) { C.beginPath(); C.moveTo(sx, y + 6); C.lineTo(sx + 4 + 3 * Math.sin(t * 3 + i), y - (10 + 10 * rnd(i)) * z); C.stroke(); } }
+    },
+    stone() {
+      const k = clamp(slam / .16), dy = slam < 0 ? 9999 : (1 - k * k) * 900 * z, wob = slam > .16 && slam < .8 ? Math.exp(-(slam - .16) * 8) * Math.sin(slam * 44) * .04 : 0;
+      if (slam < 0) return;
+      C.save(); C.translate(gx, y - 30 * z - dy); C.rotate(wob - .015); C.scale(z, z);
+      const path = () => { C.beginPath(); C.moveTo(-172, 20); C.lineTo(-172, -260); C.arc(0, -260, 172, Math.PI, 0); C.lineTo(172, 20); C.closePath(); };
+      C.save(); C.translate(16, 6); path(); C.fillStyle = mix("#8f8aa3", "#3b3763", N); C.fill(); C.restore();
+      path(); const g = C.createLinearGradient(-170, -430, 170, 0); g.addColorStop(0, mix("#ece9f3", "#cfcbe4", N)); g.addColorStop(1, mix("#b8b3c8", "#8d88b3", N)); C.fillStyle = g; C.fill();
+      C.lineWidth = 7; C.strokeStyle = mix("#7b758f", "#3f3a68", N); C.stroke();
+      C.fillStyle = "#2b2547"; C.textAlign = "center"; C.textBaseline = "middle";
+      C.font = "58px Anton"; C.fillText("R.I.P.", 0, -362); C.font = "50px Anton"; C.fillText(`${TL.season} ${TL.team.name.toUpperCase()}`, 0, -290);
+      C.font = "142px Anton"; C.fillText(TL.record, 0, -178); C.font = "43px Anton"; C.fillText(TL.dates, 0, -76);
+      C.restore();
+    }
+  };
+}
+
+// the last fan in the stadium, under an umbrella; the phone lights up when the send line comes
+function fan(x, y, z, t, ping) {
+  const T = TL.team, sway = Math.sin(t * 1.7) * .025, hop = ping > 0 && ping < .5 ? Math.sin(ping * Math.PI / .5) * 22 : 0;
+  C.save(); C.translate(x, y - hop * z); C.scale(z, z);
+  C.fillStyle = "rgba(15,10,40,.3)"; C.beginPath(); C.ellipse(0, 4 + hop, 74, 11, 0, 0, 7); C.fill();
+  C.rotate(sway);
+  C.fillStyle = "#2c2a4d"; C.beginPath(); C.roundRect(-34, -92, 28, 94, 8); C.roundRect(6, -92, 28, 94, 8); C.fill();
+  C.fillStyle = "#f4f1ea"; C.beginPath(); C.roundRect(-44, -14, 40, 18, 8); C.roundRect(4, -14, 40, 18, 8); C.fill();
+  const coat = mix(T.color, "#ffffff", .22);
+  C.fillStyle = coat; C.beginPath(); C.roundRect(-56, -226, 112, 150, 34); C.fill(); C.lineWidth = 5; C.strokeStyle = mix(T.color, "#ffffff", .55); C.stroke();
+  // the arm with the umbrella
+  C.strokeStyle = "#e8e4f3"; C.lineWidth = 9; C.lineCap = "round"; C.beginPath(); C.moveTo(66, -140); C.lineTo(66, -430); C.stroke();
+  C.strokeStyle = coat; C.lineWidth = 30; C.beginPath(); C.moveTo(40, -196); C.lineTo(66, -164); C.stroke();
+  // head, hat, scarf
+  C.fillStyle = "#d99f73"; C.beginPath(); C.arc(0, -272, 48, 0, 7); C.fill();
+  C.fillStyle = T.accent; C.beginPath(); C.arc(0, -284, 50, Math.PI, 0); C.fill(); C.beginPath(); C.roundRect(-54, -294, 108, 20, 9); C.fill(); C.fillStyle = "#fff"; C.beginPath(); C.arc(0, -340, 14, 0, 7); C.fill();
+  C.fillStyle = T.accent; C.beginPath(); C.roundRect(-46, -236, 92, 26, 13); C.roundRect(-34, -224, 26, 70, 9); C.fill();
+  C.fillStyle = "#1b1430"; for (const e of [-17, 17]) { C.beginPath(); C.arc(e, -262 + (ping > 0 ? 4 : 0), 5.5, 0, 7); C.fill(); }
+  C.strokeStyle = "#1b1430"; C.lineWidth = 5; C.beginPath(); C.arc(0, -232, 11, Math.PI * 1.15, Math.PI * 1.85); C.stroke();
+  // umbrella
+  for (let i = 0; i < 4; i++) { C.fillStyle = i % 2 ? "#fff" : T.accent; C.beginPath(); C.moveTo(66, -470); C.quadraticCurveTo(66 + (i - 2) * 92, -462, 66 + (i - 2) * 88, -386); C.quadraticCurveTo(66 + (i - 1.5) * 88, -410, 66 + (i - 1) * 88, -386); C.quadraticCurveTo(66 + (i - 1) * 92, -462, 66, -470); C.fill(); }
+  // phone
+  const on = ping > 0;
+  C.strokeStyle = coat; C.lineWidth = 28; C.beginPath(); C.moveTo(-42, -194); C.lineTo(-66, -150); C.stroke();
+  if (on) { const g = C.createRadialGradient(-78, -170, 5, -78, -170, 130); g.addColorStop(0, "rgba(255,246,190,.95)"); g.addColorStop(1, "rgba(255,246,190,0)"); C.fillStyle = g; C.fillRect(-210, -300, 264, 264); }
+  C.save(); C.translate(-78, -172); C.rotate(-.15 + (on && ping < .7 ? Math.sin(ping * 60) * .12 : 0)); C.fillStyle = "#16122c"; C.beginPath(); C.roundRect(-22, -38, 44, 76, 9); C.fill(); C.fillStyle = on ? "#fff6c8" : "#4d4a78"; C.fillRect(-16, -31, 32, 60); C.restore();
+  C.restore();
+}
+
+function rain(N, t) {
+  const a = clamp((N - .45) / .4); if (a <= 0) return;
+  C.strokeStyle = `rgba(214,220,255,${.42 * a})`; C.lineWidth = 3.5; C.beginPath();
+  for (let i = 0; i < 130; i++) { const v = 1500 + 700 * rnd(i + 3), y = ((rnd(i) * 2100 + t * v) % 2100) - 90, x = ((rnd(i + 70) * 1300 - (y * .16)) % 1300 + 1300) % 1300 - 100; C.moveTo(x, y); C.lineTo(x - 9, y + 56); }
+  C.stroke();
+}
+function confetti(t) {
+  const s = t - TL.cheer; if (s < 0 || s > 2.4) return;
+  const cs = [TL.team.accent, "#fff", mix(TL.team.color, "#ffffff", .25), "#ffd60a"];
+  for (let i = 0; i < 90; i++) { const x = BX + (rnd(i) - .5) * 1000 * ease(s * 1.6), y = 1000 - (300 + 420 * rnd(i + 8)) * ease(s * 1.8) + 430 * s * s * (.4 + rnd(i + 5));
+    C.save(); C.translate(x, y); C.rotate(s * 8 * (rnd(i) - .5) * 3 + i); C.fillStyle = cs[i % 4]; C.globalAlpha = clamp((2.4 - s) / .5); C.fillRect(-11, -6 * Math.cos(s * 9 + i), 22, 12); C.restore(); }
+}
+
+function scoreboard(t) {
+  const on = clamp((t - TL.whip - .35) / .3), off = clamp((t - TL.grave - .1) / .3), sb = $("sb");
+  sb.style.display = on <= 0 || off >= 1 ? "none" : "block";
+  sb.style.transform = `translateY(${-720 * (1 - spring(t - TL.whip - .35, 8, 9)) - 720 * off * off}px)`;
+  // posts
+  if (on > 0 && off < 1) { const y = 640 - 720 * (1 - ease(on)) - 720 * off * off; C.fillStyle = "#77719c"; for (const x of [270, 792]) C.fillRect(x, y - 10, 22, 420 + 720 * off * off + 720 * (1 - ease(on))); }
+  const s = boardAt(t);
+  const prev = TL.board[TL.board.indexOf(s) - 1], shown = s.run.length ? s.run[Math.min(s.run.length - 1, Math.floor((t - s.t) / .14))] : [s.us, s.them];   // a blown lead: the real scores it went through
+  $("sbWeek").textContent = "WEEK " + s.week;
+  $("sbRec").textContent = "RECORD " + s.rec;
+  const r = t - s.t < .35 && prev && prev.rec !== s.rec;
+  $("sbRec").style.background = r ? (s.foot.startsWith("LOST") || s.run.length ? "#ff3b3b" : "#ffd60a") : "transparent"; $("sbRec").style.color = r && !(s.foot.startsWith("LOST") || s.run.length) ? "#171428" : "#fff";
+  $("usN").textContent = shown[0]; $("thN").textContent = shown[1];
+  $("thW").textContent = s.opp; $("thW").style.background = s.color; $("thW").style.fontSize = $("usW").style.fontSize = "60px";
+  const pop = 1 + .10 * (1 - ease((t - s.t) / .25)); $("sbFoot").style.transform = `scale(${pop})`;
+  if ($("sbFoot").dataset.x !== s.foot) { $("sbFoot").dataset.x = s.foot; fit($("sbFoot"), s.foot, 62, 40); }
+  const bad = /(LOST|LOSSES|ELIM|WERE)/.test(s.foot); $("sbFoot").style.color = bad ? "#ff6b5e" : /^(WON|FIRST)/.test(s.foot) ? "#6ee787" : "#ffcf33";
+}
+
+function captions(t) {
+  const el = $("cap"), last = TL.beats.length - 1; let i = -1; TL.beats.forEach((b, k) => { if (t >= b.start - .02) i = k; });
+  let html = "";
+  if (i > 0 && !(i === last && t > TL.beats[last].end + 99)) {
+    let c = null; for (const ch of CHUNKS[i]) if (t >= ch[0].t - .02) c = ch;
+    if (i === last && t < TL.gentle - .02 || t > TL.grave + .4 && i < last) c = null;     // the send line is already the headline
+    if (c) html = "<div>" + c.map((w) => `<span class="${w.acc ? "acc" : ""}">${esc(w.w)}</span>`).join("") + "</div>";
+  }
+  if (el.dataset.h !== html) { el.dataset.h = html; el.innerHTML = html; }
+}
+
+function render(t) {
+  const cam = camera(t), N = nightAt(t), z = cam.z, b = ballAt(t), slam = t < TL.whip + .75 ? 9 : t - TL.grave - .75, buried = slam > 0;
+  const quake = Math.max(0, .35 - Math.abs(slam - .16)) * (slam > .16 && t > TL.whip + 1 ? 1 : 0) + (b.since >= 0 && b.since < .22 && b.res === "L" ? (.22 - b.since) * .55 : 0);
+  C.save(); C.clearRect(0, 0, 1080, 1920); C.translate(Math.sin(t * 90) * quake * 60, Math.cos(t * 77) * quake * 60);
+  const X = (x) => (x - cam.x) * z + BX, Y = (y) => cam.gy - (y - cam.y) * z;
+  sky(N, t);
+  bowl(cam, N, t, lossesAt(t));
+  scoreboard(t);
+  const e = endzone(cam, N, t, X, Y, z, buried, slam);
+  e.back(); steps(cam, N, t, X, Y, z);
+  if (t > TL.whip + .3 && t < TL.grave + .75) { C.save(); if (b.air && t >= TL.grave - .1) { const gx = X(GRAVE.x), gy = Y(GRAVE.y); C.beginPath(); C.rect(-100, -100, 1300, gy + 100); C.roundRect(gx - 150 * z, gy - 3, 300 * z, 190 * z, [4, 4, 60, 60]); C.clip(); } football(X(b.x), Y(b.y), z, b, t); C.restore(); }
+  e.stone(); e.front();
+  const fx = X(GRAVE.x + 330); if (fx < 1300) fan(fx, Y(GRAVE.y), z, t, t - TL.send - .5);
+  confetti(t); rain(N, t);
+  C.restore();
+  const g = C.createLinearGradient(0, 1340, 0, 1920); g.addColorStop(0, "rgba(28,20,60,0)"); g.addColorStop(.25, "rgba(28,20,60,.42)"); g.addColorStop(1, "rgba(28,20,60,.7)"); C.fillStyle = g; C.fillRect(0, 1340, 1080, 580);
+  const h = 1 - clamp((t - TL.whip) / .2), p = 1 + .035 * Math.sin(Math.min(t, .5) * Math.PI * 2) ;
+  for (const id of ["h1", "h2"]) { $(id).style.display = h > 0 ? "flex" : "none"; $(id).style.opacity = h; }
+  $("h1").style.transform = `scale(${p})`;
+  const y = t - TL.send + .1;
+  for (const id of ["s1", "s2"]) { $(id).style.display = y > 0 ? "flex" : "none"; $(id).style.opacity = clamp(y / .12); }
+  $("s2").style.transform = `scale(${1.25 - .25 * spring(y, 8, 12)})`;
+  captions(t); grain(t);
+}
+</script>
+</body>
+</html>

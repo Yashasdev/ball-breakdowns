@@ -18,6 +18,8 @@ from this repo's [videos release](../../releases/tag/videos).
 - `breakdowns/report.py`: the weekly NFL report ("every NFL team after Week N"), one a day Tuesday to Friday, worked
   out by code from final scores and listed in the index only on its day (`"day"`). Nothing to write or refill. See the
   file's docstring for the rules; `python -m breakdowns.report --day YYYY-MM-DD` prints one.
+- `season_over.json` and `breakdowns/season_over.py`: "Season Over", a football climbing a step for every win and falling
+  one for every loss, worked out from final scores. Rendered on a Mac and listed for one `day` only.
 - `.github/workflows/build.yml`: runs the build when `items.json` changes and once a day. Public repos get free,
   unlimited Actions minutes, which is why this lives outside the private repo.
 
