@@ -29,6 +29,9 @@ caption's first line.
   boxscore This Box Score Is Real: a black card with one absurd stat line in huge type, context lines one at a time,
            a twist line, then the send line and a comment question. No voice.
 
+  report   The Weekly Report (Dec 2026): every NFL team after Week N on one bright sheet, all of it readable on the first
+           frame. Never in cards.json: breakdowns/report.py works it out from the final scores, for one day only.
+
 The last 0.5 s is the cover: the question, never the answer. Items are in cards.json; "placeholder": true items are
 for building and testing the pages only and are never published.
 """
@@ -53,9 +56,9 @@ ROOT = Path(__file__).resolve().parent.parent
 CARDS = ROOT / "cards.json"
 PAGES = Path(__file__).resolve().parent / "cards"
 FORMATS = {"guess": "Guess the player", "hilo": "Higher or lower", "rank": "Rank these", "cap": "Know Ball or Cap",
-           "pain": "The Pain Scoreboard", "boxscore": "This Box Score Is Real"}
-SHARE = ("cap", "pain", "boxscore")  # the share-first formats: each item has "who", "send", "reason" and "hook"
-LENGTHS = {"cap": (10, 16), "pain": (12, 20.5), "boxscore": (8, 12)}  # seconds; the other formats run 12-18
+           "pain": "The Pain Scoreboard", "boxscore": "This Box Score Is Real", "report": "The Weekly Report"}
+SHARE = ("cap", "pain", "boxscore", "report")  # the share-first formats: each item has "who", "send", "reason" and "hook"
+LENGTHS = {"cap": (10, 16), "pain": (12, 20.5), "boxscore": (8, 12), "report": (9, 26)}  # seconds; the other formats run 12-18
 REASONS = ("tease", "disbelief")  # why someone sends it (SHARE_PLAN: tease a rival or a friend; "you won't believe this")
 SPORTS = {"nba": "NBA", "nfl": "NFL", "cfb": "COLLEGE FOOTBALL", "cbb": "COLLEGE HOOPS", "wnba": "WNBA", "mlb": "MLB",
           "nhl": "NHL", "soccer": "SOCCER", "f1": "FORMULA 1", "golf": "GOLF", "tennis": "TENNIS", "boxing": "BOXING",
@@ -184,7 +187,7 @@ def answer(it: dict) -> str:
     """The answer for the bottom of the caption; empty for pain and boxscore, which have nothing to guess."""
     if it["format"] == "cap":
         return f"{'ABCD'[it['fake']]}. {it['names'][it['fake']]['name']} never existed"
-    if it["format"] in ("pain", "boxscore"):
+    if it["format"] in ("pain", "boxscore", "report"):
         return ""
     if it["format"] == "guess":
         return it["answer"]
@@ -205,6 +208,8 @@ def post_info(it: dict, result: dict, item_hash: str) -> dict:
         info["letters"] = letters(it)
     if it["format"] in SHARE:  # the poster's caption opens with the send line
         info.update(send=it["send"], who=it["who"])
+    if it.get("day"):  # the weekly report: the poster uses it on this day only
+        info["day"] = it["day"]
     if narrator.local_only(it):  # narrated in Yashas's cloned voice: the poster adds the credit line
         info["voice"] = narrator.CLONED[it["voice"]]
     return info
@@ -388,7 +393,17 @@ def timeline(it: dict, track: str, voices: list[float] | None = None) -> dict:
             "payoff": why(it)}
     if f in SHARE:
         data.update(opening=opening(it), send=it["send"], ask=it["ask"])
-    if f == "cap":
+    if f == "report":
+        n = len(it.get("tiers") or it["rows"])
+        step = 2.7 if it["kind"] == "all" else 1.0 if n > 8 else 1.8
+        steps = [snap(1.6 + step * k) for k in range(n)]
+        settle = snap(steps[-1] + step)
+        t = {"steps": steps, "settle": settle, "reveal": settle, "endcard": round(settle + 1.2, 3), "end": round(settle + 3.8, 3)}
+        data.update({k: it[k] for k in ("kind", "chip", "headline", "tiers", "rows") if k in it},
+                    lines=[x["line"] for x in it.get("tiers", [])] or ([it["why"]] if n <= 8 else []), t=t)
+        cover = 0.0
+        checks = [0.0, *[x + 0.5 for x in steps], settle + 0.3]
+    elif f == "cap":
         board = snap(1.8) if OPENER else -0.9  # every tile is already in place on the first frame
         timer = round(board + 1.0, 3)
         reveal = round(timer + 5.0, 3)
@@ -502,6 +517,19 @@ def share_sounds(tl: dict, add, dip, rng) -> None:
         add(sound.tick(high=True), t["record"], 0.4)
         add(sound.whoosh(rng, 0.35), t["endcard"] - 0.1, 0.35)
         add(sound.pop(1.2), t["endcard"] + 0.1, 0.4)
+    elif f == "report":
+        add(sound.impact(rng), 0.02, 0.8)
+        add(sound.whoosh(rng, 0.3), 0.0, 0.35)
+        n = len(t["steps"])
+        for k, at in enumerate(t["steps"]):         # the highlighter moves down a line
+            add(sound.pop(1.25 - 0.4 * k / n), at, 0.4)
+            if n <= 8:
+                add(sound.impact(rng), at, 0.35)
+        add(sound.buzzer(), t["steps"][-1] + 0.05, 0.25)
+        add(sound.whoosh(rng, 0.35), t["endcard"] - 0.1, 0.35)
+        add(sound.impact(rng), t["endcard"], 0.6)
+        add(sound.pop(1.2), t["endcard"] + 0.1, 0.4)
+        dip(t["endcard"] - 0.1, 1.0)
     else:  # boxscore
         add(sound.impact(rng), 0.02, 0.9)
         add(sound.bass_drop(), 0.02, 0.6)

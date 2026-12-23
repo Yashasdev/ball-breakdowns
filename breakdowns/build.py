@@ -159,6 +159,18 @@ def wanted(stories: list[dict], card_items: list[dict]) -> list[tuple[dict, str]
     return out
 
 
+def todays_report() -> list[tuple[dict, str]]:
+    """The weekly NFL report for today, if there is one (breakdowns/report.py). It's in the index only on its day; a
+    problem with it (no scores yet, the source is down) never stops the other videos."""
+    from breakdowns import cards, report
+    try:
+        found = [it for it in report.items() if not (bad := report.problems(it)) or print(f"::error::{it['id']}: {bad}")]
+    except Exception as e:
+        print(f"::warning::no weekly report today: {type(e).__name__}: {e}")
+        return []
+    return [(it, cards.card_hash(it)) for it in found]
+
+
 def todo(want: list[tuple[dict, str]], done: set[str], index: dict[str, dict], limit: int) -> list[tuple[dict, str]]:
     """What GitHub's build makes: new videos, and published ones whose script or card was fixed since (their hash
     changed). Never an item voiced on Yashas's Mac ("voice": "yashas"): the build can't voice it, and rebuilding it
@@ -189,7 +201,7 @@ def main() -> None:
     if a.upload_local:
         return upload_local([x for x in a.upload_local.split(",") if x])
     from breakdowns import cards
-    want = wanted(json.loads(ITEMS.read_text()), cards.load())
+    want = todays_report() + wanted(json.loads(ITEMS.read_text()), cards.load())  # the report is for tonight: build it first
     items = [i for i, _ in want]
     card_items = [i for i in items if "beats" not in i]
     done = set() if a.dry else released()
@@ -199,7 +211,7 @@ def main() -> None:
     print(f"{len(items) - len(card_items)} stories, {len(card_items)} cards, {len(index)} published, "
           f"building {len(build)}: {[i['id'] for i, _ in build]}")
     if not build:
-        if fixed:
+        if fixed or {k for k, v in index.items() if v.get("day")} - {i["id"] for i in items}:  # yesterday's report goes
             publish_index(items, index)
         return
     from breakdowns import make
