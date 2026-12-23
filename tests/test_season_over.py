@@ -45,3 +45,11 @@ def test_out_means_seven_teams_already_past_the_best_finish():
     assert season_over.surely_out(names[0], tab)
     tab[names[1]]["w"] = 7                                       # only six are past it now
     assert not season_over.surely_out(names[0], tab)
+
+
+def test_a_published_item_has_its_day_and_caption_and_is_listed():
+    from breakdowns import build
+    for it in build.season_over():
+        meta = season_over.info(it, 30.0, season_over.track_for(it["id"]))
+        assert meta["format"] == "over" and len(meta["day"]) == 10 and meta["send"].startswith("Send this to a")
+        assert all(meta[k] for k in ("title", "hook", "why", "ask", "who"))

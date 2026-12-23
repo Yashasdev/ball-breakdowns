@@ -1,8 +1,9 @@
-"""Season Over (sample, Dec 2026): a short, funny funeral for the season of a team that's out of the playoffs.
+"""Season Over (Dec 2026): a short, funny funeral for the season of a team that's out of the playoffs.
 
     python -m breakdowns.season_over over-01 --check            # facts against final scores (nflverse) and ESPN
     python -m breakdowns.season_over over-01 --stills 0,3,8     # a contact sheet of those seconds
     python -m breakdowns.season_over over-01                    # voice (cached), render into out-over/
+    python -m breakdowns.season_over over-01 --publish          # re-check the facts, then list the rendered video for its "day"
 
 The season is a flight of stadium steps: a win goes up one, a loss goes down one, a tie stays level. A football walks up
 to the team's best moment, then falls down every loss into a grave in the end zone. The steps, signs, record, crowd and
@@ -11,7 +12,9 @@ floodlights all come from the final scores; season_over.json adds the narration 
 
 A beat: say, cap (*accent*), week (the step the ball is on when the beat is done), fall (the caption word it lands on),
 lead [us, them, label] (shown before the fall), run (the real scores from that lead to the final), foot (the scoreboard's bottom line; foot_at: the word it changes on), hope (the word the ball cheers up on),
-open (the bottom line as the beat starts), cheer, grave (the word the ball drops into the grave on). Not part of build.py: nothing here is published.
+open (the bottom line as the beat starts), cheer, grave (the word the ball drops into the grave on). Rendered on Yashas's Mac, never by GitHub's build. An item's "day" is the only day
+it's posted: before the team's next game, because lines like "they have not won since" go stale. title, hook, why, ask
+and send are for the caption.
 """
 
 from __future__ import annotations
@@ -263,10 +266,45 @@ def stills(tl: dict, times: list[float], path: Path) -> list[str]:
     return sorted(bad)
 
 
+def info(it: dict, seconds: float, track: str) -> dict:
+    """What the poster needs (reels/breakdown.py in act-reels)."""
+    return {"id": it["id"], "format": "over", "day": it["day"], "sport": it["sport"],
+            **{k: it[k] for k in ("title", "hook", "why", "ask", "send", "who")},
+            "seconds": seconds, "music": track, "sources": [u for v in it["sources"].values() for u in v if u.startswith("http")]}
+
+
+def track_for(item_id: str) -> str:
+    return [f"stadium-{k}" for k in range(1, 6)][int(item_id.split("-")[-1]) % 5]
+
+
+def publish(it: dict, text: str) -> None:
+    from breakdowns import build, cards
+    from replay.publish import wait_for_build
+    if bad := check(it, text):
+        raise SystemExit("\n".join(bad))
+    video = OUT / f"{it['id']}.mp4"
+    secs = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(video)],
+                                capture_output=True, text=True, check=True).stdout)
+    if secs > 59:
+        raise SystemExit(f"{secs:.1f} s; Shorts must be under 60")
+    wait_for_build()
+    meta = info(it, round(secs, 2), track_for(it["id"]))
+    video.with_suffix(".json").write_text(json.dumps(meta, indent=1, ensure_ascii=False))
+    subprocess.run(["gh", "release", "upload", build.RELEASE, "-R", build.REPO, "--clobber",
+                    *(str(video.with_suffix(x)) for x in (".mp4", ".jpg", ".json"))], check=True)
+    index = build.published_index()
+    index[it["id"]] = meta
+    build.OUT.mkdir(exist_ok=True)
+    build.publish_index([i for i, _ in build.wanted(json.loads(build.ITEMS.read_text()), cards.load())]
+                        + [i for i, _ in build.todays_report()], index)
+    print(f"published {it['id']} ({secs:.1f} s) for {it['day']}")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("id")
     ap.add_argument("--check", action="store_true")
+    ap.add_argument("--publish", action="store_true")
     ap.add_argument("--rough", action="store_true", help="stand-in voice")
     ap.add_argument("--stills")
     ap.add_argument("--scores", type=Path, help="a saved copy of nflverse's games.csv")
@@ -276,6 +314,8 @@ def main() -> None:
     if a.check:
         bad = check(it, text)
         raise SystemExit("\n".join(bad) if bad else print("all facts match"))
+    if a.publish:
+        return publish(it, text)
     games, _ = season(it, text)
     voices = make.rough_voices(it) if a.rough else voice_lines(it)
     tl = timeline(it, games, voices)
@@ -286,8 +326,7 @@ def main() -> None:
     work = Path(tempfile.mkdtemp(prefix="over-"))
     (work / "frames").mkdir()
     make.frames(tl, work / "frames", cover_at=0.6, template=PAGE)
-    options = [f"stadium-{k}" for k in range(1, 6)]
-    track = options[int(a.id.split("-")[-1]) % 5]
+    track = track_for(a.id)
     soundtrack(tl, voices, track, work / "sound.wav")
     make.encode(work, OUT / f"{a.id}.mp4")
     print(json.dumps({"video": str(OUT / f"{a.id}.mp4"), "seconds": round(tl["total"] + make.COVER_TAIL, 2), "music": track}))

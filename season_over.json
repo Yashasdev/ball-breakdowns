@@ -5,6 +5,13 @@
   "season": 2026,
   "team": "BAL",
   "as_of_week": 15,
+  "day": "2026-12-26",
+  "title": "The Ravens' season is over",
+  "hook": "The Ravens were 4-1. They finished Week 15 at 4-9-1.",
+  "why": "One step up for every win, one step down for every loss. Every score is real.",
+  "ask": "Whose season do we bury next?",
+  "send": "Send this to a Ravens fan. Be gentle.",
+  "who": "a Ravens fan",
   "beats": [
    {
     "say": "The Ravens' season is over. Here is how it died.",
