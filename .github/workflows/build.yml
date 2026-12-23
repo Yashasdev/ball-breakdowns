@@ -5,7 +5,9 @@ name: Build breakdown videos
 # Ball Knowledge (Yashasdev/act-reels) downloads finished videos from that release and posts them.
 on:
   schedule:
-    - cron: "41 6 * * *"     # daily safety net; usually there's nothing new to build
+    - cron: "41 6 * * *"     # makes the day's NFL report (breakdowns/report.py), and is the safety net for the rest
+    - cron: "41 12 * * *"    # again, in case Monday night's final score wasn't in nflverse's file yet
+    - cron: "11 17 * * *"    # the last build before Ball Knowledge's 7 PM post is queued
   push:
     branches: [main]
     paths: [items.json, cards.json, breakdowns/**, bk/**, assets/**]

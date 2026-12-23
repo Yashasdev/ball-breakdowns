@@ -15,6 +15,9 @@ from this repo's [videos release](../../releases/tag/videos).
   `"placeholder": true` are only for testing the pages and are never published. Check a file with
   `python -m breakdowns.cards --check --items FILE`; render one with `python -m breakdowns.cards guess-01`.
   Their `<id>.json` adds `format`, `answer` and `why` for the caption (stories have `"format": "crazy"`).
+- `breakdowns/report.py`: the weekly NFL report ("every NFL team after Week N"), one a day Tuesday to Friday, worked
+  out by code from final scores and listed in the index only on its day (`"day"`). Nothing to write or refill. See the
+  file's docstring for the rules; `python -m breakdowns.report --day YYYY-MM-DD` prints one.
 - `.github/workflows/build.yml`: runs the build when `items.json` changes and once a day. Public repos get free,
   unlimited Actions minutes, which is why this lives outside the private repo.
 
@@ -34,4 +37,5 @@ publishes nothing).
 - Music and sound effects: composed by code in `bk/` (nothing sampled or downloaded).
 - Fonts: Inter (SIL Open Font License, `assets/fonts/LICENSE-Inter.txt`) and the fonts in `assets/fonts/breakdown/`
   (see the license files there).
+- Game results for the weekly report: [nflverse](https://github.com/nflverse/nflverse-data) (CC BY 4.0).
 - Team names and scores are facts. No league logos, footage or photos are used.

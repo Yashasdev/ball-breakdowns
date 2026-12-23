@@ -1,0 +1,117 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="common.css">
+<style>
+  /* The weekly report: a bright printed sheet. The whole table is readable on the first frame (that's the cover and the
+     reason to send it); a highlighter walks down it, then the send line covers the bottom. */
+  #stage { background: #f6f3ea; color: #14161b; }
+  #grain { opacity: .05; }
+  .chip { left: 60px; transform: none; background: #14161b; color: #ffd60a; }
+  #head { position: absolute; left: 60px; width: 960px; top: 328px; height: 122px; justify-content: flex-start; text-align: left;
+          color: #14161b; line-height: 1; }
+  .row { position: absolute; left: 60px; width: 840px; border-bottom: 3px solid #ddd6c4; box-sizing: border-box; }
+  .row .bar { position: absolute; left: -14px; right: -10px; top: 1px; bottom: 1px; background: #ffd60a; border-radius: 12px; opacity: 0; }
+  .team { position: absolute; border-radius: 10px; color: #fff; display: flex; align-items: center; justify-content: center;
+          font-family: Anton; letter-spacing: 1px; }
+  .rec { position: absolute; font-family: Anton; display: flex; align-items: center; color: #14161b; }
+  .fact { position: absolute; justify-content: flex-start; text-align: left; line-height: 1.15; }
+  .fact > span { white-space: nowrap; }
+  .tag { position: absolute; right: 0; border-radius: 8px; color: #fff; font-family: Inter; font-weight: 800; display: flex;
+         align-items: center; justify-content: center; }
+  .tier { position: absolute; left: 60px; width: 960px; }
+  .tname { position: absolute; left: 0; top: 6px; bottom: 6px; width: 176px; border-radius: 14px; color: #fff; padding: 0 12px; }
+  .cell { position: absolute; border-radius: 12px; color: #fff; text-align: center; font-family: Anton; }
+  .cell small { display: block; font-family: Inter; font-weight: 800; opacity: .95; }
+  #line { position: absolute; left: 60px; width: 840px; top: 1430px; height: 150px; border-radius: 22px; padding: 8px 34px;
+          background: #14161b; color: #fff; line-height: 1.12; }
+  #endc { background: #ffd60a; z-index: 9; }
+  #endTop { color: #14161b; } #endSend { color: #14161b; } #endAsk { background: #14161b; color: #ffd60a; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="world">
+    <div class="chip" id="chip" data-safe="head"></div>
+    <div id="head" class="fit anton" data-safe="text"></div>
+    <div id="body"></div>
+    <div id="line" class="fit inter" data-safe="box"></div>
+  </div>
+  <svg id="grain" width="1160" height="2000"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>
+</div>
+<script src="common.js"></script>
+<script>
+let TL;
+const TOP = 480;
+function rowsPage(tl) {
+  const n = tl.rows.length, bottom = n > 8 ? 1590 : 1400, h = (bottom - TOP) / n, big = n <= 8;
+  const f = big ? 50 : 36, tw = big ? 140 : 104, rw = big ? 150 : 128, gw = big ? 164 : 142;
+  $("body").innerHTML = tl.rows.map((r, k) => `<div class="row" id="r${k}" data-safe="box" style="top:${TOP + k * h}px;height:${h}px">
+      <div class="bar"></div>
+      <div class="team" style="left:0;top:${h * .12}px;width:${tw}px;height:${h * .76}px;background:${r.color};font-size:${f}px">${r.abbr}</div>
+      <div class="rec" style="left:${tw + 18}px;top:0;height:${h}px;width:${rw}px;font-size:${f + 4}px">${r.record}</div>
+      <div class="fact fit inter" id="f${k}" style="left:${tw + rw + 18}px;top:0;height:${h}px;width:${840 - tw - rw - gw - 32}px"></div>
+      <div class="tag" style="top:${h * .16}px;height:${h * .68}px;width:${gw}px;background:${r.tag_color};font-size:${big ? 31 : 23}px">${r.tag}</div>
+    </div>`).join("");
+  const s = Math.min(...tl.rows.map((r, k) => fit($("f" + k), r.fact, big ? 46 : 34, 22)));
+  tl.rows.forEach((r, k) => fit($("f" + k), r.fact, s, s));
+}
+function tiersPage(tl) {
+  // every chip the same size; a tier gets as many lines as it needs
+  const per = 5, lines = tl.tiers.map((x) => Math.ceil(x.teams.length / per)), total = lines.reduce((a, b) => a + b, 0);
+  const gap = 14, h = Math.min(120, (1400 - TOP - gap * (tl.tiers.length - 1)) / total);
+  let y = TOP;
+  $("body").innerHTML = tl.tiers.map((x, k) => {
+    const H = lines[k] * h, top = y, low = top + H > 1100, w = low ? 840 : 960;
+    y += H + gap;
+    const cw = (840 - 188) / per;                      // the same columns everywhere, inside the lower half's safe width
+    const cells = x.teams.map((t, j) => `<div class="cell" style="left:${188 + (j % per) * cw}px;top:${Math.floor(j / per) * h + 6}px;
+        width:${cw - 8}px;height:${h - 12}px;background:${t.color};font-size:${h * .36}px;line-height:${h * .46}px;padding-top:${h * .03}px;box-sizing:border-box">
+        ${t.abbr}<small style="font-size:${h * .25}px;line-height:${h * .3}px">${t.record}</small></div>`).join("");
+    return `<div class="tier" id="r${k}" data-safe="box" style="top:${top}px;height:${H}px;width:840px">
+        <div class="tname fit anton" id="n${k}" style="background:${x.color}"></div>${cells}</div>`;
+  }).join("");
+  const s = Math.min(...tl.tiers.map((x, k) => fit($("n" + k), x.name, 54, 24)));
+  tl.tiers.forEach((x, k) => fit($("n" + k), x.name, s, s));
+}
+async function setup(tl) {
+  await FONTS;
+  TL = tl;
+  $("chip").textContent = tl.chip;
+  fit($("head"), tl.headline, 118, 60);
+  tl.tiers ? tiersPage(tl) : rowsPage(tl);
+  if (!tl.lines.length) $("line").style.display = "none";
+  shareSetup(tl, "", "");
+  $("open").style.display = "none";
+}
+function render(t) {
+  const T = TL.t, n = T.steps.length;
+  grain(t);
+  let on = -1;
+  T.steps.forEach((s, k) => { if (t >= s) on = k; });
+  if (t >= T.settle) on = -1;                         // the whole sheet again before the send line
+  for (let k = 0; k < n; k++) {
+    const el = $("r" + k), p = k === on ? spring(t - T.steps[k], 9, 12) : 0;
+    el.style.zIndex = k === on ? 2 : 1;
+    el.style.transformOrigin = "0 50%";
+    if (TL.tiers) {
+      el.style.opacity = on < 0 || k === on ? 1 : 0.35;
+      el.style.transform = `scale(${1 + 0.012 * p})`;
+    } else {
+      el.querySelector(".bar").style.opacity = k === on ? 1 : 0;
+      el.querySelector(".team").style.transform = `scale(${1 + 0.08 * p})`;
+    }
+  }
+  if (TL.lines.length) {
+    const k = clamp(on < 0 ? (t < T.steps[0] ? 0 : TL.lines.length - 1) : on, 0, TL.lines.length - 1);
+    if ($("line").dataset.k !== String(k)) { $("line").dataset.k = k; fit($("line"), TL.lines[k], 54, 26); }
+    const since = on < 0 ? 9 : t - T.steps[k];
+    $("line").style.transform = `scale(${0.94 + 0.06 * spring(since, 9, 12)})`;
+  }
+  shareRender(t, -1, T.endcard);
+  $("open").style.display = "none";
+}
+</script>
+</body>
+</html>
