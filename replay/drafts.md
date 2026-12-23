@@ -208,3 +208,20 @@ Ask: kick the tying field goal or sneak for the win? Thumb up: sneak. Thumb down
 7. The extra point ties it with thirty-one seconds left. Then come two overtimes.
 8. Justin Tucker hits from forty-seven. Baltimore wins thirty-eight to thirty-five.
 Ask: best throw in playoff history? Thumb up: yes. Thumb down: no.
+
+## replay-25 The Double Doink (NFC Wild Card, Jan 6, 2019, Eagles at Bears, Soldier Field)
+1. Ten seconds left. The kick hits the upright, then the crossbar.
+2. Wild card round. Philadelphia leads Chicago sixteen to fifteen.
+3. Chicago's first try is good. But the Eagles called timeout just before the snap.
+4. So they kick it again. It gets tipped at the line.
+5. Off the left upright. Down onto the crossbar.
+6. It falls back. No good. The Eagles win sixteen to fifteen.
+Ask: ice the kicker, smart or pointless? Thumb up: smart. Thumb down: pointless.
+
+## replay-26 The Catch II (NFC Wild Card, Jan 3, 1999, Packers at 49ers, 3Com Park)
+1. Down four, eight seconds left, against the team that knocked them out three straight years.
+2. Steve Young stumbles as he drops back, but stays up.
+3. He fires it over the middle to Terrell Owens.
+4. Owens holds on between three defenders. Touchdown.
+5. Three seconds left. The Niners win thirty to twenty-seven.
+Ask: better, The Catch or The Catch II? Thumb up: The Catch. Thumb down: The Catch II.

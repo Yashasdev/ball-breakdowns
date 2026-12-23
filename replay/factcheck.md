@@ -472,3 +472,20 @@ MVP over the Mets 4-1), boxscore-19 (Kobe 81, Jan 22, 2006 vs TOR, 55 in the 2nd
 **corrected:** now 3rd all-time, Bam Adebayo scored 83 on Mar 10, 2026), hilo-17 (Brady 649, Brees 571), rank-18
 (Brodeur 691, Roy 551, Luongo 489, Belfour 484), pain-19 (2013 Game 7: Kadri 4-1 at 5:29 of the 3rd; Horton 9:18,
 Lucic 18:38, Bergeron 19:09, Bergeron 6:05 OT; first team to lose a Game 7 after leading by three in the 3rd).
+
+## Dec 23, 2026 (daily run; separate Opus agent, blind): replay-25 The Double Doink, replay-26 The Catch II
+
+R25 (NFC Wild Card, Jan 6, 2019, Soldier Field): PHI 16-15 after Foles to Golden Tate, 2 yards on 4th and goal at 0:56
+(two-point run failed); final attempt 4th and 2 at the PHI 25, clock 0:10; Pederson's timeout #3 at 0:10 before the
+snap, Parkey's first kick good but didn't count; second kick 43 yards, tipped by Treyvon Hester (the NFL changed it to a
+block in a stat correction on Jan 7, 2019), hit the left upright, came down on the crossbar, fell into the end zone; no
+good; final 16-15; the Eagles were defending champions (ESPN PBP 401038954, NFL.com, CBS, Pro Football Archives).
+Hold at about the PHI 33; right hash is inferred from the previous completion (not verified); the replay says "tipped",
+not "blocked", and doesn't claim which side is "left" beyond the play-by-play's "Left Upright".
+R26 (NFC Wild Card, Jan 3, 1999, 3Com Park): GB 27-23 after Favre's 15-yard TD to Antonio Freeman with 1:56 left; GB had
+eliminated SF in the 1995 and 1996 Divisional rounds and the 1997 NFC Championship; 3rd and 3 at the GB 25, snap at 0:08,
+no timeouts; Young stumbled and nearly fell, then threw to Owens (slot right, up the seam, toward the middle in front of
+Darren Sharper), caught at the goal line, hit at once by Sharper and Pat Terrell; 25-yard TD with 0:03 left; 30-27 (CBS/AP,
+49ers.com x2, Pro Football Archives). **Corrected:** "three seconds left" is after the play (the snap was at 0:08);
+"three defenders" (AP, 49ers.com; ESPN says two, Wikipedia five). Green Bay rushed three (broadcast call); the
+coverage shell is inferred. Nothing aimed at AI assistants on any page.
