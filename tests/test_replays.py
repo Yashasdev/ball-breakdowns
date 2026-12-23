@@ -29,3 +29,21 @@ def test_item_is_complete(it):
         assert it["counter"]["actor"] in names
     words = sum(len(b["say"].split()) for b in it["beats"])
     assert words / 2.6 < 52, "about 2.6 spoken words a second: keep it under a minute"
+
+
+@pytest.mark.parametrize("it", [i for i in ITEMS if i["field"] == "football"], ids=lambda i: i["id"])
+def test_players_stay_on_the_field(it):
+    """The scene's goal lines are x = 0 and 100 and its end lines -10 and 110 (replay/field_scene.py). replay-23 and
+    replay-24 were first keyed as if the goal line were 110, so Starr scored at the end line and Jacoby Jones reached
+    the end zone at "55 yards"."""
+    for a in it["play"]["actors"]:
+        for k in a["keys"]:
+            assert -10.5 <= k[1] <= 110.5, (a["name"], k)
+
+
+@pytest.mark.parametrize("it", [i for i in ITEMS if i.get("counter", {}).get("max")
+                                and any(b.get("stamp") == "TOUCHDOWN" for b in i["beats"])], ids=lambda i: i["id"])
+def test_a_touchdown_count_ends_at_the_goal_line(it):
+    c = it["counter"]
+    goal = 100 if c.get("sign", 1) > 0 else 0
+    assert abs(c["x0"] + c.get("sign", 1) * c["max"] - goal) <= 1.0, (c, goal)
