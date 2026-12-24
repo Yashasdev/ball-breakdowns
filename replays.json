@@ -17871,5 +17871,761 @@
    "https://49ers.com/news/inside-the-catch-ii-the-play-that-catapulted-terrell-owens-hall-of-fame-career",
    "https://www.profootballarchives.com/nflboxscores2/1998nfl244.html"
   ]
+ },
+ {
+  "id": "replay-27",
+  "format": "replay",
+  "title": "Fourth and 26",
+  "kicker": "PACKERS AT EAGLES · JAN 11, 2004",
+  "sport": "nfl",
+  "field": "football",
+  "direction": 1,
+  "headline": "4TH AND 26. 1:12 LEFT.\n*THEY CONVERTED.*",
+  "hook": "Rebuilt in 3D from the play-by-play (positions approximate). Eagles down 17–14, fourth and 26 at their own 26, 1:12 left.",
+  "teams": {
+   "a": {
+    "abbr": "PHI",
+    "color": "#004c54",
+    "trim": "#a5acaf"
+   },
+   "b": {
+    "abbr": "GB",
+    "color": "#203731",
+    "trim": "#ffb612"
+   }
+  },
+  "endzones": {
+   "left": "#004c54",
+   "right": "#004c54"
+  },
+  "bug": {
+   "a": 14,
+   "b": 17,
+   "clock": "4TH 1:12"
+  },
+  "counter": {
+   "label": "YARDS",
+   "actor": "mitchell",
+   "x0": 26.0,
+   "sign": 1,
+   "max": 28
+  },
+  "play": {
+   "actors": [
+    {
+     "name": "mitchell",
+     "team": "a",
+     "role": "carrier",
+     "keys": [
+      [
+       0,
+       26.0,
+       17.5
+      ],
+      [
+       0.9,
+       33.0,
+       18.0
+      ],
+      [
+       1.8,
+       41.0,
+       20.0
+      ],
+      [
+       2.7,
+       48.0,
+       22.8
+      ],
+      [
+       3.6,
+       53.0,
+       25.0
+      ],
+      [
+       4.0,
+       54.0,
+       25.4
+      ]
+     ]
+    },
+    {
+     "name": "mcnabb",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       25.0,
+       26.7
+      ],
+      [
+       0.4,
+       23.5,
+       26.7
+      ],
+      [
+       1.1,
+       19.6,
+       26.6
+      ],
+      [
+       2.3,
+       19.4,
+       26.4
+      ],
+      [
+       4.0,
+       19.9,
+       26.3
+      ]
+     ]
+    },
+    {
+     "name": "wr2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       26.0,
+       7.0
+      ],
+      [
+       1.5,
+       36.0,
+       7.5
+      ],
+      [
+       4.0,
+       49.0,
+       9.5
+      ]
+     ]
+    },
+    {
+     "name": "wr3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       26.0,
+       46.0
+      ],
+      [
+       1.5,
+       36.0,
+       45.5
+      ],
+      [
+       4.0,
+       48.0,
+       43.0
+      ]
+     ]
+    },
+    {
+     "name": "te",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       25.4,
+       33.0
+      ],
+      [
+       1.5,
+       32.0,
+       34.0
+      ],
+      [
+       4.0,
+       41.0,
+       35.0
+      ]
+     ]
+    },
+    {
+     "name": "rb",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       20.5,
+       26.7
+      ],
+      [
+       1.0,
+       21.6,
+       29.6
+      ],
+      [
+       2.3,
+       22.0,
+       30.2
+      ],
+      [
+       4.0,
+       22.2,
+       30.5
+      ]
+     ]
+    },
+    {
+     "name": "o1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       25.3,
+       22.4
+      ],
+      [
+       1.2,
+       23.3,
+       22.4
+      ],
+      [
+       2.3,
+       22.6,
+       22.4
+      ],
+      [
+       4.0,
+       22.6,
+       22.4
+      ]
+     ]
+    },
+    {
+     "name": "o2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       25.3,
+       24.5
+      ],
+      [
+       1.2,
+       23.3,
+       24.5
+      ],
+      [
+       2.3,
+       22.6,
+       24.5
+      ],
+      [
+       4.0,
+       22.6,
+       24.5
+      ]
+     ]
+    },
+    {
+     "name": "o3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       25.3,
+       26.7
+      ],
+      [
+       1.2,
+       23.3,
+       26.7
+      ],
+      [
+       2.3,
+       22.6,
+       26.7
+      ],
+      [
+       4.0,
+       22.6,
+       26.7
+      ]
+     ]
+    },
+    {
+     "name": "o4",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       25.3,
+       28.9
+      ],
+      [
+       1.2,
+       23.3,
+       28.9
+      ],
+      [
+       2.3,
+       22.6,
+       28.9
+      ],
+      [
+       4.0,
+       22.6,
+       28.9
+      ]
+     ]
+    },
+    {
+     "name": "o5",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       25.3,
+       31.0
+      ],
+      [
+       1.2,
+       23.3,
+       31.0
+      ],
+      [
+       2.3,
+       22.6,
+       31.0
+      ],
+      [
+       4.0,
+       22.6,
+       31.0
+      ]
+     ]
+    },
+    {
+     "name": "s1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       43.0,
+       21.0
+      ],
+      [
+       1.8,
+       48.0,
+       22.0
+      ],
+      [
+       3.6,
+       55.6,
+       24.4
+      ],
+      [
+       4.0,
+       55.5,
+       25.2
+      ]
+     ]
+    },
+    {
+     "name": "s2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       44.0,
+       33.0
+      ],
+      [
+       1.8,
+       49.0,
+       30.5
+      ],
+      [
+       3.6,
+       56.2,
+       27.3
+      ],
+      [
+       4.0,
+       55.9,
+       26.1
+      ]
+     ]
+    },
+    {
+     "name": "lbm",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       32.0,
+       26.7
+      ],
+      [
+       1.8,
+       41.0,
+       26.0
+      ],
+      [
+       3.6,
+       51.5,
+       25.6
+      ],
+      [
+       4.0,
+       53.6,
+       25.4
+      ]
+     ]
+    },
+    {
+     "name": "nb",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       32.0,
+       16.0
+      ],
+      [
+       1.8,
+       40.0,
+       18.5
+      ],
+      [
+       3.6,
+       52.0,
+       22.6
+      ],
+      [
+       4.0,
+       54.0,
+       23.8
+      ]
+     ]
+    },
+    {
+     "name": "cbl",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       33.0,
+       8.0
+      ],
+      [
+       2.0,
+       41.0,
+       9.0
+      ],
+      [
+       4.0,
+       49.5,
+       11.5
+      ]
+     ]
+    },
+    {
+     "name": "cbr",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       33.0,
+       45.5
+      ],
+      [
+       2.0,
+       41.0,
+       44.5
+      ],
+      [
+       4.0,
+       49.0,
+       41.0
+      ]
+     ]
+    },
+    {
+     "name": "lbl",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       31.0,
+       20.0
+      ],
+      [
+       2.0,
+       38.0,
+       21.0
+      ],
+      [
+       4.0,
+       46.0,
+       22.5
+      ]
+     ]
+    },
+    {
+     "name": "lbr",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       31.0,
+       33.0
+      ],
+      [
+       2.0,
+       38.0,
+       32.0
+      ],
+      [
+       4.0,
+       46.0,
+       30.5
+      ]
+     ]
+    },
+    {
+     "name": "d1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       26.8,
+       23.6
+      ],
+      [
+       1.2,
+       24.4,
+       23.6
+      ],
+      [
+       2.3,
+       23.6,
+       23.6
+      ],
+      [
+       4.0,
+       23.4,
+       23.6
+      ]
+     ]
+    },
+    {
+     "name": "d2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       26.8,
+       26.7
+      ],
+      [
+       1.2,
+       24.4,
+       26.7
+      ],
+      [
+       2.3,
+       23.6,
+       26.7
+      ],
+      [
+       4.0,
+       23.4,
+       26.7
+      ]
+     ]
+    },
+    {
+     "name": "d3",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       26.8,
+       29.8
+      ],
+      [
+       1.2,
+       24.4,
+       29.8
+      ],
+      [
+       2.3,
+       23.6,
+       29.8
+      ],
+      [
+       4.0,
+       23.4,
+       29.8
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     0,
+     26.0,
+     26.7,
+     0.3
+    ],
+    [
+     0.2,
+     25.2,
+     26.7,
+     1.1
+    ],
+    [
+     0.2,
+     "held",
+     "mcnabb"
+    ],
+    [
+     2.3,
+     19.6,
+     26.4,
+     2.2,
+     6.0
+    ],
+    [
+     3.6,
+     53.0,
+     25.0,
+     1.4
+    ],
+    [
+     3.6,
+     "held",
+     "mitchell"
+    ]
+   ],
+   "trail": {
+    "actor": "mitchell",
+    "from": 0.3,
+    "color": "#ffd23f"
+   },
+   "marks": [
+    {
+     "x": 26.0,
+     "color": "#a5acaf",
+     "from": 0
+    },
+    {
+     "x": 52.0,
+     "color": "#ffd23f",
+     "from": 0
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "Fourth and twenty-six. Down three. Seventy-two seconds left in a playoff game.",
+    "cap": "*Fourth and 26.* Down *3.* *72 seconds* left in a playoff game.",
+    "play": [
+     0,
+     0
+    ],
+    "camfix": [
+     [
+      38,
+      -24,
+      26
+     ],
+     [
+      38,
+      28,
+      0
+     ],
+     30
+    ]
+   },
+   {
+    "say": "Donovan McNabb drops back from his own twenty-six.",
+    "cap": "*Donovan McNabb* drops back from his own *26.*",
+    "play": [
+     0,
+     2.3
+    ],
+    "cam": "skycam",
+    "focus": "mcnabb",
+    "ease": true,
+    "strict": true
+   },
+   {
+    "say": "He fires it deep over the middle to Freddie Mitchell.",
+    "cap": "He fires it *deep* over the middle to *Freddie Mitchell.*",
+    "play": [
+     2.3,
+     3.6
+    ],
+    "cam": "chase",
+    "focus": "mitchell",
+    "counter": true,
+    "strict": true
+   },
+   {
+    "say": "Mitchell holds on. Twenty-eight yards. First down.",
+    "cap": "Mitchell *holds on.* *28 yards.* *First down.*",
+    "play": [
+     3.6,
+     4.0
+    ],
+    "camfix": [
+     [
+      63,
+      16,
+      4
+     ],
+     [
+      54,
+      25.2,
+      1.2
+     ],
+     30
+    ],
+    "counter": true,
+    "stamp": "FIRST DOWN"
+   },
+   {
+    "say": "The Eagles kick the tying field goal with five seconds left.",
+    "cap": "The Eagles kick the *tying field goal* with *5 seconds* left.",
+    "play": [
+     4.0,
+     4.0
+    ],
+    "cam": "wide",
+    "bug": {
+     "a": 17,
+     "clock": "4TH 0:05"
+    }
+   },
+   {
+    "say": "Then they win it in overtime, twenty to seventeen.",
+    "cap": "Then they win it in *overtime,* *20–17.*",
+    "play": [
+     4.0,
+     4.0
+    ],
+    "cam": "wide",
+    "bug": {
+     "a": 20,
+     "clock": "FINAL/OT"
+    },
+    "crowd": true
+   }
+  ],
+  "ask_short": "4TH AND 26 OR PHILLY SPECIAL?",
+  "ask": "Bigger Eagles play: Fourth and 26 or the Philly Special? 👍 4th and 26, 👎 Philly Special. Comment 👇",
+  "who": "a Packers fan",
+  "send": "Send this to a Packers fan. Fourth and twenty-six.",
+  "sources": [
+   "https://static.www.nfl.com/image/upload/v1677631962/gamecenter/10012004-0111-008c-ae62-1f94dd2e6da9.pdf",
+   "https://en.wikipedia.org/wiki/4th_and_26",
+   "https://inquirer.com/philly/sports/eagles/20110106_Recalling_Eagles_Fourth_and_26.html"
+  ]
  }
 ]

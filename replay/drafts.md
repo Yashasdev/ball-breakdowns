@@ -225,3 +225,12 @@ Ask: ice the kicker, smart or pointless? Thumb up: smart. Thumb down: pointless.
 4. Owens holds on between three defenders. Touchdown.
 5. Three seconds left. The Niners win thirty to twenty-seven.
 Ask: better, The Catch or The Catch II? Thumb up: The Catch. Thumb down: The Catch II.
+
+## replay-27 Fourth and 26 (NFC Divisional, Jan 11, 2004, Packers at Eagles, Lincoln Financial Field)
+1. Fourth and twenty-six. Down three. Seventy-two seconds left in a playoff game.
+2. Donovan McNabb drops back from his own twenty-six.
+3. He fires it deep over the middle to Freddie Mitchell.
+4. Mitchell holds on. Twenty-eight yards. First down.
+5. The Eagles kick the tying field goal with five seconds left.
+6. Then they win it in overtime, twenty to seventeen.
+Ask: bigger Eagles play, Fourth and 26 or the Philly Special? Thumb up: 4th and 26. Thumb down: Philly Special.
