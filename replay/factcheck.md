@@ -489,3 +489,13 @@ Darren Sharper), caught at the goal line, hit at once by Sharper and Pat Terrell
 49ers.com x2, Pro Football Archives). **Corrected:** "three seconds left" is after the play (the snap was at 0:08);
 "three defenders" (AP, 49ers.com; ESPN says two, Wikipedia five). Green Bay rushed three (broadcast call); the
 coverage shell is inferred. Nothing aimed at AI assistants on any page.
+
+## Dec 24, 2026 (daily run; separate Opus agent, blind): replay-27 Fourth and 26
+R27 (NFC Divisional, Sun Jan 11, 2004, Lincoln Financial Field): GB 17-14 after Longwell's 21-yard FG at 10:22 of the 4th;
+a 16-yard sack (B. Jue) put PHI at its own 26; 4th and 26 at the PHI 26 with 1:12 left (NFL game book: "(1:12) D.McNabb
+pass to F.Mitchell ... to GB 46 for 28 yards (M.Anderson)"); marker at the GB 48; Mitchell curled just past the marker
+and went down at once; Akers 37-yard FG snapped at 0:10, good, 0:05 left, 17-17; OT: Favre intercepted by Brian Dawkins on
+GB's first play; Akers 31-yard FG at 10:18, Eagles 20-17 (NFL game book PDF, Wikipedia, Philadelphia Inquirer).
+**Corrected:** the snap was at the PHI 26, not the 25 (Wikipedia's legacy section also says 25); down at the GB 46, not
+the 47; "five seconds left" is after the kick. Catch spot is approximate (not in the game book). PFR returned 403.
+Nothing aimed at AI assistants on any page.
