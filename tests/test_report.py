@@ -81,3 +81,12 @@ def test_every_kind_fits_the_phone_all_season(weeks):
     except Exception as e:
         pytest.skip(f"needs Chromium: {e}")
     assert found == {i["id"]: [] for i in its}
+
+
+def test_the_index_publishes_when_nothing_was_built(tmp_path, monkeypatch):
+    """Dec 26, 2026: a run that built nothing had no out/ and failed writing index.json."""
+    monkeypatch.setattr(build, "OUT", tmp_path / "out")
+    sent = []
+    monkeypatch.setattr(build.subprocess, "run", lambda cmd, **kw: sent.append(cmd))
+    build.publish_index([], {})
+    assert (tmp_path / "out" / "index.json").exists() and sent

@@ -379,6 +379,7 @@ def publish_index(items: list[dict], index: dict[str, dict]) -> None:
     before the remaining flat stories), then stories in items.json order, then cards in cards.json order."""
     replays = json.loads((ROOT / "replays.json").read_text()) if (ROOT / "replays.json").exists() else []
     listing = [index[i["id"]] for i in [*replays, *season_over(), *items] if i["id"] in index]
+    OUT.mkdir(exist_ok=True)  # a run that builds nothing has no out/ yet (Dec 26, 2026: the build failed here)
     (OUT / "index.json").write_text(json.dumps(listing, indent=1, ensure_ascii=False))
     subprocess.run(["gh", "release", "upload", RELEASE, "-R", REPO, "--clobber", str(OUT / "index.json")], check=True)
 
