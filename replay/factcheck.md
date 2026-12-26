@@ -499,3 +499,20 @@ GB's first play; Akers 31-yard FG at 10:18, Eagles 20-17 (NFL game book PDF, Wik
 **Corrected:** the snap was at the PHI 26, not the 25 (Wikipedia's legacy section also says 25); down at the GB 46, not
 the 47; "five seconds left" is after the kick. Catch spot is approximate (not in the game book). PFR returned 403.
 Nothing aimed at AI assistants on any page.
+
+## Dec 26, 2026 (daily run; separate Opus agent, blind): replay-28 Wide Right, replay-29 Hail Murray
+R28 (Super Bowl XXV, Jan 27, 1991, Tampa Stadium): NYG 20-19 after Bahr's 21-yard FG (7:20 left); Norwood's 47-yard try
+with 0:08 left (UPI "with eight seconds left"; Wikipedia; ESPN Classic's "four seconds" is most likely the clock after),
+right hash (Yahoo Sports, Wikipedia), holder Frank Reich, snapper Adam Lingner; had the distance (UPI quoting Norwood),
+wide right, 20-19 final (UPI, ESPN/Garber); first of four straight Super Bowl losses (Wikipedia; XXVI-XXVIII).
+Line of scrimmage: UPI/ESPN Classic say the drive reached the 29, the 47-yard distance and Wikipedia ("right hash of the
+37") imply the 30: rendered at the 30, hold at the 37. Clock after the miss disputed (0:04 then a kneel vs "as time
+expired"): not said, the bug goes to FINAL. Distance wide ("about a foot" / "less than a yard") uncited: drawn just
+outside the right upright. PFR and footballdb 403; Buffalo News behind a paid bot gateway (not used).
+R29 (Nov 15, 2020, State Farm Stadium): NFL game book: "1-10-BUF 43 (:11) (Shotgun) K.Murray pass deep left to
+D.Hopkins for 43 yards, TOUCHDOWN"; BUF 30-26 after Allen to Diggs, 21 yards, at 0:34; Murray rolled left (AP; ESPN
+"designed for Murray to roll left"), threw just before the sideline; three defenders (White, Hyde, Poyer: AP, ESPN,
+NFL.com "a trio of DBs"); far left side of the end zone (ESPN). **Corrected:** 0:02 left after the play (game book,
+AP, ESPN), not 0:01; no extra point: the two-point try was a kneel and failed, the touchdown made it 32-30; "on the run"
+-> "toward the end zone" (AP: he squared up). Right hash inferred from the prior play going out of bounds right;
+Murray's release spot approximate. Nothing aimed at AI assistants on any page.
