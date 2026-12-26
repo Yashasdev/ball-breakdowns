@@ -18627,5 +18627,1304 @@
    "https://en.wikipedia.org/wiki/4th_and_26",
    "https://inquirer.com/philly/sports/eagles/20110106_Recalling_Eagles_Fourth_and_26.html"
   ]
+ },
+ {
+  "id": "replay-28",
+  "format": "replay",
+  "title": "Wide Right",
+  "kicker": "SUPER BOWL XXV · JAN 27, 1991",
+  "sport": "nfl",
+  "field": "football",
+  "direction": 1,
+  "headline": "8 SECONDS. 47 YARDS.\n*WIDE RIGHT.*",
+  "hook": "Rebuilt in 3D from the play-by-play (positions approximate). Bills down 20–19 in the Super Bowl, a 47-yard field goal, 8 seconds left.",
+  "teams": {
+   "a": {
+    "abbr": "BUF",
+    "color": "#00338d",
+    "trim": "#c60c30"
+   },
+   "b": {
+    "abbr": "NYG",
+    "color": "#a71930",
+    "trim": "#0b2265"
+   }
+  },
+  "endzones": {
+   "left": "#1d2f55",
+   "right": "#1d2f55"
+  },
+  "bug": {
+   "a": 19,
+   "b": 20,
+   "clock": "4TH 0:08"
+  },
+  "ball_glow": 2.5,
+  "play": {
+   "actors": [
+    {
+     "name": "kicker",
+     "team": "a",
+     "role": "carrier",
+     "keys": [
+      [
+       0,
+       59.3,
+       26.19
+      ],
+      [
+       0.45,
+       60.4,
+       25.29
+      ],
+      [
+       0.65,
+       62.4,
+       23.99
+      ],
+      [
+       1.3,
+       66.0,
+       23.59
+      ],
+      [
+       3.4,
+       68.0,
+       22.99
+      ]
+     ]
+    },
+    {
+     "name": "holder",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       63.0,
+       22.69
+      ],
+      [
+       3.4,
+       63.0,
+       22.69
+      ]
+     ]
+    },
+    {
+     "name": "snapper",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       70.0,
+       23.59
+      ],
+      [
+       3.4,
+       69.0,
+       23.59
+      ]
+     ]
+    },
+    {
+     "name": "o1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       70.0,
+       17.59
+      ],
+      [
+       3.4,
+       68.8,
+       17.59
+      ]
+     ]
+    },
+    {
+     "name": "d1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       71.0,
+       17.09
+      ],
+      [
+       3.4,
+       69.6,
+       17.59
+      ]
+     ]
+    },
+    {
+     "name": "o2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       70.0,
+       19.59
+      ],
+      [
+       3.4,
+       68.8,
+       19.59
+      ]
+     ]
+    },
+    {
+     "name": "d2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       71.0,
+       19.09
+      ],
+      [
+       3.4,
+       69.6,
+       19.59
+      ]
+     ]
+    },
+    {
+     "name": "o3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       70.0,
+       21.59
+      ],
+      [
+       3.4,
+       68.8,
+       21.59
+      ]
+     ]
+    },
+    {
+     "name": "d3",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       71.0,
+       21.09
+      ],
+      [
+       3.4,
+       69.6,
+       21.59
+      ]
+     ]
+    },
+    {
+     "name": "o4",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       70.0,
+       25.59
+      ],
+      [
+       3.4,
+       68.8,
+       25.59
+      ]
+     ]
+    },
+    {
+     "name": "d4",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       71.0,
+       26.09
+      ],
+      [
+       3.4,
+       69.6,
+       25.59
+      ]
+     ]
+    },
+    {
+     "name": "o5",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       70.0,
+       27.59
+      ],
+      [
+       3.4,
+       68.8,
+       27.59
+      ]
+     ]
+    },
+    {
+     "name": "d5",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       71.0,
+       28.09
+      ],
+      [
+       3.4,
+       69.6,
+       27.59
+      ]
+     ]
+    },
+    {
+     "name": "o6",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       70.0,
+       29.59
+      ],
+      [
+       3.4,
+       68.8,
+       29.59
+      ]
+     ]
+    },
+    {
+     "name": "d6",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       71.0,
+       30.09
+      ],
+      [
+       3.4,
+       69.6,
+       29.59
+      ]
+     ]
+    },
+    {
+     "name": "w1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       69.2,
+       14.59
+      ],
+      [
+       3.4,
+       68.6,
+       14.59
+      ]
+     ]
+    },
+    {
+     "name": "e1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       71.2,
+       13.79
+      ],
+      [
+       0.7,
+       69.0,
+       14.39
+      ],
+      [
+       3.4,
+       67.0,
+       15.59
+      ]
+     ]
+    },
+    {
+     "name": "w2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       69.2,
+       32.59
+      ],
+      [
+       3.4,
+       68.6,
+       32.59
+      ]
+     ]
+    },
+    {
+     "name": "e2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       71.2,
+       33.39
+      ],
+      [
+       0.7,
+       69.0,
+       32.79
+      ],
+      [
+       3.4,
+       67.0,
+       31.59
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     0,
+     70.0,
+     23.59,
+     0.3
+    ],
+    [
+     0.4,
+     63.0,
+     23.59,
+     0.5
+    ],
+    [
+     0.65,
+     63.0,
+     23.59,
+     0.3,
+     9.0
+    ],
+    [
+     2.45,
+     110.0,
+     22.9,
+     6.2
+    ],
+    [
+     3.3,
+     116.0,
+     22.6,
+     0.3
+    ]
+   ],
+   "marks": [
+    {
+     "x": 70.0,
+     "color": "#c60c30",
+     "from": 0
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "Eight seconds left in the Super Bowl. Forty-seven yards to win it.",
+    "cap": "*8 seconds* left in the *Super Bowl.* *47 yards* to win it.",
+    "play": [
+     0,
+     0
+    ],
+    "camfix": [
+     [
+      50,
+      21.5,
+      4.5
+     ],
+     [
+      110,
+      25.5,
+      4.0
+     ],
+     30
+    ]
+   },
+   {
+    "say": "The Bills trail the Giants twenty to nineteen.",
+    "cap": "The Bills trail the Giants *20–19.*",
+    "play": [
+     0,
+     0
+    ],
+    "cam": "setup",
+    "focus": [
+     66,
+     25
+    ]
+   },
+   {
+    "say": "Scott Norwood's kick has the distance.",
+    "cap": "*Scott Norwood's* kick has the *distance.*",
+    "play": [
+     0,
+     1.5
+    ],
+    "camfix": [
+     [
+      54,
+      13,
+      6
+     ],
+     [
+      78,
+      24,
+      3
+     ],
+     32
+    ],
+    "strict": true
+   },
+   {
+    "say": "But it drifts wide right. No good.",
+    "cap": "But it drifts *wide right.* *No good.*",
+    "play": [
+     1.5,
+     2.7
+    ],
+    "camfix": [
+     [
+      78,
+      23.3,
+      7.5
+     ],
+     [
+      110,
+      24.0,
+      6.0
+     ],
+     38
+    ]
+   },
+   {
+    "say": "The Giants win the Super Bowl, twenty to nineteen.",
+    "cap": "The Giants win the *Super Bowl,* *20–19.*",
+    "play": [
+     2.7,
+     3.4
+    ],
+    "cam": "wide",
+    "bug": {
+     "clock": "FINAL"
+    },
+    "crowd": true,
+    "stamp": "NO GOOD"
+   },
+   {
+    "say": "Buffalo made the next three Super Bowls. They lost all three.",
+    "cap": "Buffalo made the *next three* Super Bowls. They lost *all three.*",
+    "play": [
+     3.4,
+     3.4
+    ],
+    "cam": "wide"
+   }
+  ],
+  "ask_short": "WIDE RIGHT OR DOUBLE DOINK?",
+  "ask": "More painful: Wide Right or the Double Doink? 👍 Wide Right, 👎 Double Doink. Comment 👇",
+  "who": "a Bills fan",
+  "send": "Send this to a Bills fan. Wide right.",
+  "sources": [
+   "https://www.upi.com/Archives/1991/01/27/Norwood-has-distance-but-not-accuracy/5055664952400/",
+   "https://www.espn.com/classic/s/moment0127giantssuper.html",
+   "https://www.espn.com/nfl/playoffs00/010127garber/norwood.html",
+   "https://en.wikipedia.org/wiki/Super_Bowl_XXV"
+  ]
+ },
+ {
+  "id": "replay-29",
+  "format": "replay",
+  "title": "Hail Murray",
+  "kicker": "BILLS AT CARDINALS · NOV 15, 2020",
+  "sport": "nfl",
+  "field": "football",
+  "direction": 1,
+  "headline": "DOWN 4. 0:11 LEFT.\n*CAUGHT OVER THREE.*",
+  "hook": "Rebuilt in 3D from the play-by-play (positions approximate). Cardinals down 30–26, first and 10 at the Buffalo 43, 11 seconds left.",
+  "teams": {
+   "a": {
+    "abbr": "ARI",
+    "color": "#97233f",
+    "trim": "#ffb612"
+   },
+   "b": {
+    "abbr": "BUF",
+    "color": "#00338d",
+    "trim": "#c60c30"
+   }
+  },
+  "endzones": {
+   "left": "#97233f",
+   "right": "#97233f"
+  },
+  "bug": {
+   "a": 26,
+   "b": 30,
+   "clock": "4TH 0:11"
+  },
+  "counter": {
+   "label": "YARDS",
+   "actor": "hopkins",
+   "x0": 57.0,
+   "sign": 1,
+   "max": 43
+  },
+  "play": {
+   "actors": [
+    {
+     "name": "hopkins",
+     "team": "a",
+     "role": "carrier",
+     "keys": [
+      [
+       0,
+       56.6,
+       45.5
+      ],
+      [
+       1.0,
+       64,
+       45.8
+      ],
+      [
+       2.0,
+       73,
+       46.2
+      ],
+      [
+       3.2,
+       85,
+       46.4
+      ],
+      [
+       4.4,
+       97,
+       46.2
+      ],
+      [
+       5.0,
+       101.8,
+       46.2
+      ],
+      [
+       5.2,
+       103.2,
+       46.3
+      ],
+      [
+       5.8,
+       104.2,
+       46.5
+      ]
+     ]
+    },
+    {
+     "name": "murray",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       52.0,
+       23.59
+      ],
+      [
+       0.6,
+       50.8,
+       27.5
+      ],
+      [
+       1.4,
+       51.4,
+       35.5
+      ],
+      [
+       2.0,
+       52.6,
+       43.0
+      ],
+      [
+       2.6,
+       54.0,
+       48.5
+      ],
+      [
+       3.0,
+       54.6,
+       50.2
+      ],
+      [
+       5.8,
+       54.8,
+       50.6
+      ]
+     ]
+    },
+    {
+     "name": "white",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       70,
+       43.5
+      ],
+      [
+       2.0,
+       82,
+       45
+      ],
+      [
+       3.5,
+       95,
+       45.6
+      ],
+      [
+       4.6,
+       100.6,
+       45.9
+      ],
+      [
+       5.2,
+       102.3,
+       46.0
+      ],
+      [
+       5.8,
+       102.8,
+       46.1
+      ]
+     ]
+    },
+    {
+     "name": "hyde",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       86,
+       38
+      ],
+      [
+       2.0,
+       95,
+       42.5
+      ],
+      [
+       3.5,
+       102.5,
+       45.6
+      ],
+      [
+       4.6,
+       105.2,
+       46.6
+      ],
+      [
+       5.2,
+       104.8,
+       46.7
+      ],
+      [
+       5.8,
+       104.9,
+       47.0
+      ]
+     ]
+    },
+    {
+     "name": "poyer",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       86,
+       22
+      ],
+      [
+       2.0,
+       94,
+       30
+      ],
+      [
+       3.5,
+       99.5,
+       38
+      ],
+      [
+       4.6,
+       102.2,
+       43.4
+      ],
+      [
+       5.2,
+       103.4,
+       45.0
+      ],
+      [
+       5.8,
+       103.7,
+       45.4
+      ]
+     ]
+    },
+    {
+     "name": "addison",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       58.2,
+       30.5
+      ],
+      [
+       1.0,
+       55.5,
+       32.5
+      ],
+      [
+       2.0,
+       54.8,
+       40.5
+      ],
+      [
+       2.6,
+       55.5,
+       46.6
+      ],
+      [
+       3.0,
+       55.8,
+       48.6
+      ],
+      [
+       5.8,
+       56.0,
+       49.0
+      ]
+     ]
+    },
+    {
+     "name": "o1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       56.6,
+       19.19
+      ],
+      [
+       1.2,
+       55.0,
+       19.69
+      ],
+      [
+       5.8,
+       54.4,
+       20.19
+      ]
+     ]
+    },
+    {
+     "name": "o2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       56.6,
+       21.39
+      ],
+      [
+       1.2,
+       55.0,
+       21.89
+      ],
+      [
+       5.8,
+       54.4,
+       22.39
+      ]
+     ]
+    },
+    {
+     "name": "o3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       56.6,
+       23.59
+      ],
+      [
+       1.2,
+       55.0,
+       24.09
+      ],
+      [
+       5.8,
+       54.4,
+       24.59
+      ]
+     ]
+    },
+    {
+     "name": "o4",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       56.6,
+       25.79
+      ],
+      [
+       1.2,
+       55.0,
+       26.29
+      ],
+      [
+       5.8,
+       54.4,
+       26.79
+      ]
+     ]
+    },
+    {
+     "name": "o5",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       56.6,
+       27.99
+      ],
+      [
+       1.2,
+       55.0,
+       28.49
+      ],
+      [
+       5.8,
+       54.4,
+       28.99
+      ]
+     ]
+    },
+    {
+     "name": "d1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       58.0,
+       20.29
+      ],
+      [
+       1.2,
+       56.0,
+       21.09
+      ],
+      [
+       5.8,
+       55.4,
+       22.09
+      ]
+     ]
+    },
+    {
+     "name": "d2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       58.0,
+       22.49
+      ],
+      [
+       1.2,
+       56.0,
+       23.29
+      ],
+      [
+       5.8,
+       55.4,
+       24.29
+      ]
+     ]
+    },
+    {
+     "name": "d3",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       58.0,
+       25.39
+      ],
+      [
+       1.2,
+       56.0,
+       26.19
+      ],
+      [
+       5.8,
+       55.4,
+       27.19
+      ]
+     ]
+    },
+    {
+     "name": "rb",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       52.0,
+       21.39
+      ],
+      [
+       1.0,
+       53.6,
+       26.59
+      ],
+      [
+       5.8,
+       53.8,
+       27.59
+      ]
+     ]
+    },
+    {
+     "name": "wr2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       56.6,
+       6.0
+      ],
+      [
+       2.5,
+       78,
+       8.0
+      ],
+      [
+       5.8,
+       99,
+       14.0
+      ]
+     ]
+    },
+    {
+     "name": "wr3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       56.0,
+       14.0
+      ],
+      [
+       2.5,
+       76,
+       18.0
+      ],
+      [
+       5.8,
+       97,
+       24.0
+      ]
+     ]
+    },
+    {
+     "name": "wr4",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       56.0,
+       37.0
+      ],
+      [
+       2.5,
+       76,
+       39.0
+      ],
+      [
+       5.8,
+       98,
+       40.5
+      ]
+     ]
+    },
+    {
+     "name": "cbr",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       68,
+       9.0
+      ],
+      [
+       2.5,
+       84,
+       11.0
+      ],
+      [
+       5.8,
+       100,
+       15.0
+      ]
+     ]
+    },
+    {
+     "name": "dbm",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       80,
+       27.0
+      ],
+      [
+       2.5,
+       90,
+       28.0
+      ],
+      [
+       5.8,
+       100,
+       31.0
+      ]
+     ]
+    },
+    {
+     "name": "lb1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       66,
+       20.0
+      ],
+      [
+       2.5,
+       78,
+       24.0
+      ],
+      [
+       5.8,
+       92,
+       28.0
+      ]
+     ]
+    },
+    {
+     "name": "lb2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       66,
+       33.0
+      ],
+      [
+       2.5,
+       78,
+       37.0
+      ],
+      [
+       5.8,
+       92,
+       39.0
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     0,
+     57.0,
+     23.59,
+     0.3
+    ],
+    [
+     0.25,
+     52.0,
+     23.59,
+     1.2
+    ],
+    [
+     0.25,
+     "held",
+     "murray"
+    ],
+    [
+     2.7,
+     54.2,
+     49.2,
+     2.2,
+     15.0
+    ],
+    [
+     5.2,
+     103.2,
+     46.3,
+     3.1
+    ],
+    [
+     5.2,
+     "held",
+     "hopkins"
+    ]
+   ],
+   "trail": {
+    "actor": "hopkins",
+    "from": 0.3,
+    "color": "#ffd23f"
+   },
+   "marks": [
+    {
+     "x": 57.0,
+     "color": "#ffb612",
+     "from": 0
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "Eleven seconds left. Down four. Forty-three yards to go.",
+    "cap": "*11 seconds* left. Down *4.* *43 yards* to go.",
+    "play": [
+     0,
+     0
+    ],
+    "camfix": [
+     [
+      38,
+      22,
+      24
+     ],
+     [
+      78,
+      34,
+      0
+     ],
+     30
+    ]
+   },
+   {
+    "say": "Kyler Murray scrambles to his left.",
+    "cap": "*Kyler Murray* scrambles to his *left.*",
+    "play": [
+     0,
+     2.7
+    ],
+    "cam": "skycam",
+    "focus": "murray",
+    "ease": true,
+    "strict": true
+   },
+   {
+    "say": "He heaves it toward the end zone.",
+    "cap": "He *heaves it* toward the *end zone.*",
+    "play": [
+     2.7,
+     4.6
+    ],
+    "cam": "broadcast",
+    "focus": "hopkins",
+    "counter": true
+   },
+   {
+    "say": "DeAndre Hopkins goes up over three Bills defenders.",
+    "cap": "*DeAndre Hopkins* goes up over *three* Bills defenders.",
+    "play": [
+     4.6,
+     5.3
+    ],
+    "camfix": [
+     [
+      109.5,
+      39.0,
+      4.0
+     ],
+     [
+      103.5,
+      46.2,
+      2.3
+     ],
+     30
+    ],
+    "counter": true,
+    "strict": true
+   },
+   {
+    "say": "He comes down with it. Touchdown.",
+    "cap": "He comes down with it. *TOUCHDOWN.*",
+    "play": [
+     5.3,
+     5.8
+    ],
+    "camfix": [
+     [
+      109.5,
+      39.0,
+      4.0
+     ],
+     [
+      103.5,
+      46.2,
+      2.3
+     ],
+     30
+    ],
+    "counter": true,
+    "stamp": "TOUCHDOWN",
+    "bug": {
+     "a": 32,
+     "clock": "4TH 0:02"
+    },
+    "crowd": true,
+    "strict": true
+   },
+   {
+    "say": "Two seconds left. The Cardinals win thirty-two to thirty.",
+    "cap": "*2 seconds* left. The Cardinals win *32–30.*",
+    "play": [
+     5.8,
+     5.8
+    ],
+    "cam": "wide",
+    "bug": {
+     "clock": "FINAL"
+    }
+   }
+  ],
+  "ask_short": "HAIL MURRAY OR THE ORIGINAL?",
+  "ask": "Better Hail Mary: Hail Murray or Staubach to Pearson? 👍 Hail Murray, 👎 Staubach. Comment 👇",
+  "who": "a Bills fan",
+  "send": "Send this to a Bills fan. Hail Murray.",
+  "sources": [
+   "https://static.www.nfl.com/image/upload/v1677629275/gamecenter/10012020-1115-06ac-0455-ecb8d1122b39.pdf",
+   "https://www.ksl.com/article/sports/nfl/hail-murray-cardinals-stun-bills-32-30-in-final-seconds/50049430",
+   "https://www.foxsports.com/articles/nfl/bills-baffled-bitter-after-hopkins-lastsecond-td-catch",
+   "https://www.espn.com/nfl/game/_/gameId/401220341"
+  ]
  }
 ]

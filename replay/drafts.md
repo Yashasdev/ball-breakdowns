@@ -234,3 +234,21 @@ Ask: better, The Catch or The Catch II? Thumb up: The Catch. Thumb down: The Cat
 5. The Eagles kick the tying field goal with five seconds left.
 6. Then they win it in overtime, twenty to seventeen.
 Ask: bigger Eagles play, Fourth and 26 or the Philly Special? Thumb up: 4th and 26. Thumb down: Philly Special.
+
+## replay-28 Wide Right (Super Bowl XXV, Jan 27, 1991, Bills vs Giants, Tampa Stadium)
+1. Eight seconds left in the Super Bowl. Forty-seven yards to win it.
+2. The Bills trail the Giants twenty to nineteen.
+3. Scott Norwood's kick has the distance.
+4. But it drifts wide right. No good.
+5. The Giants win the Super Bowl, twenty to nineteen.
+6. Buffalo made the next three Super Bowls. They lost all three.
+Ask: more painful, Wide Right or the Double Doink? Thumb up: Wide Right. Thumb down: Double Doink.
+
+## replay-29 Hail Murray (Nov 15, 2020, Bills at Cardinals, State Farm Stadium)
+1. Eleven seconds left. Down four. Forty-three yards to go.
+2. Kyler Murray scrambles to his left.
+3. He heaves it toward the end zone.
+4. DeAndre Hopkins goes up over three Bills defenders.
+5. He comes down with it. Touchdown.
+6. Two seconds left. The Cardinals win thirty-two to thirty.
+Ask: better Hail Mary, Hail Murray or Staubach to Pearson? Thumb up: Hail Murray. Thumb down: Staubach.

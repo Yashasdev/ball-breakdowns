@@ -403,9 +403,23 @@ def rough_voices(it: dict, wps: float = 3.0) -> list[np.ndarray]:
     return [(rng.standard_normal(int(len(b["say"].split()) / wps * SR)) * 0.15).astype(np.float32) for b in it["beats"]]
 
 
+def stale_voice(it: dict, vdir: Path) -> bool:
+    """True when vdir holds lines voiced for a different script: script.json (the spoken lines, written with the voice)
+    differs, or, for voices cached before script.json existed, the number of lines differs."""
+    if not (vdir / "meta.json").exists():
+        return False
+    says = [b["say"] for b in it["beats"]]
+    if (vdir / "script.json").exists():
+        return json.loads((vdir / "script.json").read_text()) != says
+    return len(json.loads((vdir / "meta.json").read_text())) != len(says)
+
+
 def voice_lines(it: dict, vdir: Path) -> list[np.ndarray]:
     """Chatterbox with the am_onyx reference (the narrator Yashas picked for Ball breakdowns), every line checked by
     faster-whisper and redone if a word is off (breakdowns.build.voice). Runs in the voice venv."""
+    if stale_voice(it, vdir):  # Dec 26, 2026: an unpublished draft's cached lines were reused for a new script
+        print(f"{it['id']}: the cached voice is for another script; voicing again")
+        (vdir / "meta.json").unlink()
     if not (vdir / "meta.json").exists():
         py = os.environ.get("BK_VOICE_PYTHON", str(Path.home() / ".venvs/voice/bin/python"))
         lines = {"id": it["id"], "beats": [{"say": b["say"], "strict": b.get("strict", False)} for b in it["beats"]]}
@@ -420,6 +434,7 @@ def voice_lines(it: dict, vdir: Path) -> list[np.ndarray]:
         r = subprocess.run([py, "-c", code], cwd=ROOT, env=env)
         if r.returncode:
             raise SystemExit(f"{it['id']}: a line never matched its script")
+    (vdir / "script.json").write_text(json.dumps([b["say"] for b in it["beats"]]))
     meta = json.loads((vdir / "meta.json").read_text())
     out = []
     for m in meta:
