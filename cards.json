@@ -4719,5 +4719,69 @@
   "sources": [
    "https://www.hockey-reference.com/leaders/wins_goalie_career.html"
   ]
+ },
+ {
+  "id": "boxscore-20",
+  "format": "boxscore",
+  "sport": "nba",
+  "who": "the friend who says assists are easy",
+  "send": "Send this to the friend who says assists are easy.",
+  "reason": "disbelief",
+  "hook": "30 assists in one game. Still the NBA record.",
+  "stats": [
+   {
+    "v": "30",
+    "k": "ASSISTS"
+   },
+   {
+    "v": "155",
+    "k": "TEAM POINTS"
+   }
+  ],
+  "context": [
+   "Scott Skiles, Orlando Magic.",
+   "Dec. 30, 1990, vs the Nuggets.",
+   "Orlando won 155-116."
+  ],
+  "twist": "Magic Johnson's best was 24. Stockton's was 28.",
+  "ask": "Best passer you ever saw?",
+  "sources": [
+   "https://www.basketball-reference.com/boxscores/199012300ORL.html",
+   "https://www.basketball-reference.com/leaders/ast_game.html",
+   "https://www.nba.com/news/most-assists-by-a-player-in-a-single-nba-game"
+  ]
+ },
+ {
+  "id": "boxscore-21",
+  "format": "boxscore",
+  "sport": "mlb",
+  "who": "the friend who thinks his ace is the GOAT",
+  "send": "Send this to the friend who thinks his ace is the GOAT.",
+  "reason": "disbelief",
+  "hook": "511 wins. Second place has 417.",
+  "stats": [
+   {
+    "v": "511",
+    "k": "WINS"
+   },
+   {
+    "v": "749",
+    "k": "COMPLETE GAMES"
+   }
+  ],
+  "context": [
+   "Cy Young, 1890-1911.",
+   "749 complete games: also the record.",
+   "The pitching award is named for him."
+  ],
+  "twist": "He also lost more games than anyone ever.",
+  "ask": "Will anyone ever win 400?",
+  "sources": [
+   "https://www.baseball-reference.com/players/y/youngcy01.shtml",
+   "https://www.baseball-reference.com/leaders/W_career.shtml",
+   "https://www.baseball-reference.com/leaders/CG_career.shtml",
+   "https://www.baseball-reference.com/leaders/L_career.shtml",
+   "https://sabr.org/bioproj/person/cy-young/"
+  ]
  }
 ]
