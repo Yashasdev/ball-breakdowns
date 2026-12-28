@@ -4783,5 +4783,82 @@
    "https://www.baseball-reference.com/leaders/L_career.shtml",
    "https://sabr.org/bioproj/person/cy-young/"
   ]
+ },
+ {
+  "id": "pain-20",
+  "format": "pain",
+  "sport": "nfl",
+  "who": "a Bills fan",
+  "send": "Send this to a Bills fan. Just say 13 seconds.",
+  "reason": "tease",
+  "hook": "Up 3 with 13 seconds left in a playoff game. Guess how it ended.",
+  "kicker": "AFC DIVISIONAL · JAN 23, 2022",
+  "teams": [
+   {
+    "abbr": "BUF",
+    "color": "#00338d"
+   },
+   {
+    "abbr": "KC",
+    "color": "#e31837"
+   }
+  ],
+  "lead": {
+   "score": [
+    29,
+    26
+   ],
+   "clock": "4TH 1:54",
+   "line": "Up 3 with 1:54 left."
+  },
+  "steps": [
+   {
+    "score": [
+     29,
+     33
+    ],
+    "clock": "4TH 1:02"
+   },
+   {
+    "score": [
+     36,
+     33
+    ],
+    "clock": "4TH 0:13"
+   },
+   {
+    "score": [
+     36,
+     36
+    ],
+    "clock": "4TH 0:00"
+   }
+  ],
+  "final": {
+   "score": [
+    36,
+    42
+   ],
+   "clock": "FINAL/OT"
+  },
+  "record": "Buffalo never touched the ball in overtime.",
+  "jabs": [
+   "Down 4. Oh no.",
+   "Up 3. 13 seconds. Relax.",
+   "Tied. Overtime. Breathe."
+  ],
+  "spoken": [
+   1,
+   2
+  ],
+  "stinger": "13 seconds. Up 3. Gone.",
+  "stinger_say": "Thirteen seconds. Up three. Gone.",
+  "meter": "Bills lead",
+  "ask": "Worst 13 seconds your team ever played?",
+  "sources": [
+   "https://www.espn.com/nfl/game/_/gameId/401326633",
+   "https://www.cbssports.com/nfl/gametracker/playbyplay/NFL_20220123_BUF@KC/",
+   "https://www.cbsnews.com/dfw/news/chiefs-rally-past-buffalo-42-36-in-ot-in-wild-playoff-game/"
+  ]
  }
 ]

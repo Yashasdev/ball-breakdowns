@@ -19926,5 +19926,715 @@
    "https://www.foxsports.com/articles/nfl/bills-baffled-bitter-after-hopkins-lastsecond-td-catch",
    "https://www.espn.com/nfl/game/_/gameId/401220341"
   ]
+ },
+ {
+  "id": "replay-30",
+  "format": "replay",
+  "title": "The Miracle at the New Meadowlands",
+  "kicker": "EAGLES AT GIANTS · DEC 19, 2010",
+  "sport": "nfl",
+  "field": "football",
+  "direction": 1,
+  "headline": "GIANTS UP 31–10.\n*THEY LOST 38–31.*",
+  "hook": "Rebuilt in 3D from the play-by-play (positions approximate). Tied 31–31, 14 seconds left, the Giants punt to DeSean Jackson.",
+  "teams": {
+   "a": {
+    "abbr": "PHI",
+    "color": "#004c54",
+    "trim": "#a5acaf"
+   },
+   "b": {
+    "abbr": "NYG",
+    "color": "#0b2265",
+    "trim": "#a71930"
+   }
+  },
+  "endzones": {
+   "left": "#0b2265",
+   "right": "#0b2265"
+  },
+  "bug": {
+   "a": 31,
+   "b": 31,
+   "clock": "4TH 0:14"
+  },
+  "counter": {
+   "label": "YARDS",
+   "actor": "jackson",
+   "x0": 35.0,
+   "sign": 1,
+   "max": 65
+  },
+  "play": {
+   "actors": [
+    {
+     "name": "jackson",
+     "team": "a",
+     "role": "carrier",
+     "keys": [
+      [
+       0,
+       35,
+       27
+      ],
+      [
+       3.4,
+       35,
+       27.2
+      ],
+      [
+       3.7,
+       35.6,
+       27.6
+      ],
+      [
+       4.1,
+       35.4,
+       27.4
+      ],
+      [
+       4.6,
+       33.5,
+       27.0
+      ],
+      [
+       5.6,
+       38,
+       26
+      ],
+      [
+       6.8,
+       50,
+       24.5
+      ],
+      [
+       8.0,
+       62,
+       20
+      ],
+      [
+       9.2,
+       74,
+       14
+      ],
+      [
+       10.4,
+       86,
+       10
+      ],
+      [
+       11.4,
+       95.5,
+       9
+      ],
+      [
+       12.0,
+       98.4,
+       11
+      ],
+      [
+       13.2,
+       98.6,
+       21
+      ],
+      [
+       14.2,
+       98.8,
+       29
+      ],
+      [
+       14.8,
+       101.5,
+       32.5
+      ],
+      [
+       15.4,
+       103.5,
+       33.5
+      ]
+     ]
+    },
+    {
+     "name": "dodge",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       85,
+       26.7
+      ],
+      [
+       1.2,
+       84,
+       26.7
+      ],
+      [
+       6,
+       74,
+       28
+      ],
+      [
+       10,
+       76,
+       30
+      ],
+      [
+       15,
+       84,
+       26
+      ]
+     ]
+    },
+    {
+     "name": "g1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       71.5,
+       4
+      ],
+      [
+       3.4,
+       40,
+       18
+      ],
+      [
+       4.6,
+       38,
+       24
+      ],
+      [
+       8,
+       54,
+       22
+      ],
+      [
+       15,
+       88,
+       28
+      ]
+     ]
+    },
+    {
+     "name": "g2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       71.5,
+       49
+      ],
+      [
+       3.4,
+       40,
+       37
+      ],
+      [
+       4.6,
+       37,
+       32
+      ],
+      [
+       8,
+       52,
+       30
+      ],
+      [
+       15,
+       86,
+       34
+      ]
+     ]
+    },
+    {
+     "name": "c1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       71.6,
+       18
+      ],
+      [
+       1.2,
+       67,
+       18
+      ],
+      [
+       4.2,
+       46,
+       20.7
+      ],
+      [
+       6.6,
+       47,
+       26
+      ],
+      [
+       11,
+       70,
+       18
+      ],
+      [
+       15,
+       90,
+       24
+      ]
+     ]
+    },
+    {
+     "name": "c2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       71.6,
+       23
+      ],
+      [
+       1.2,
+       67,
+       23
+      ],
+      [
+       4.2,
+       46,
+       24.2
+      ],
+      [
+       6.6,
+       48,
+       24
+      ],
+      [
+       11,
+       72,
+       17
+      ],
+      [
+       15,
+       90,
+       24
+      ]
+     ]
+    },
+    {
+     "name": "c3",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       71.6,
+       30
+      ],
+      [
+       1.2,
+       67,
+       30
+      ],
+      [
+       4.2,
+       46,
+       29.1
+      ],
+      [
+       6.6,
+       49,
+       22
+      ],
+      [
+       11,
+       74,
+       16
+      ],
+      [
+       15,
+       90,
+       24
+      ]
+     ]
+    },
+    {
+     "name": "c4",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       71.6,
+       35
+      ],
+      [
+       1.2,
+       67,
+       35
+      ],
+      [
+       4.2,
+       46,
+       32.6
+      ],
+      [
+       6.6,
+       50,
+       20
+      ],
+      [
+       11,
+       76,
+       15
+      ],
+      [
+       15,
+       90,
+       24
+      ]
+     ]
+    },
+    {
+     "name": "e1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       70.4,
+       16
+      ],
+      [
+       1.5,
+       62,
+       16
+      ],
+      [
+       4.2,
+       48,
+       18.2
+      ],
+      [
+       6.6,
+       50,
+       27
+      ],
+      [
+       15,
+       62,
+       22
+      ]
+     ]
+    },
+    {
+     "name": "e2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       70.4,
+       22
+      ],
+      [
+       1.5,
+       62,
+       22
+      ],
+      [
+       4.2,
+       48,
+       23.0
+      ],
+      [
+       6.6,
+       52,
+       24
+      ],
+      [
+       15,
+       62,
+       22
+      ]
+     ]
+    },
+    {
+     "name": "e3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       70.4,
+       31
+      ],
+      [
+       1.5,
+       62,
+       31
+      ],
+      [
+       4.2,
+       48,
+       30.2
+      ],
+      [
+       6.6,
+       54,
+       21
+      ],
+      [
+       15,
+       62,
+       22
+      ]
+     ]
+    },
+    {
+     "name": "e4",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       70.4,
+       37
+      ],
+      [
+       1.5,
+       62,
+       37
+      ],
+      [
+       4.2,
+       48,
+       35.0
+      ],
+      [
+       6.6,
+       56,
+       18
+      ],
+      [
+       15,
+       62,
+       22
+      ]
+     ]
+    },
+    {
+     "name": "e5",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       45,
+       24
+      ],
+      [
+       3.4,
+       39,
+       26
+      ],
+      [
+       6,
+       45,
+       31
+      ],
+      [
+       15,
+       52,
+       30
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     0,
+     71,
+     26.7,
+     0.3
+    ],
+    [
+     0.9,
+     85,
+     26.7,
+     1.0
+    ],
+    [
+     0.9,
+     "held",
+     "dodge"
+    ],
+    [
+     1.3,
+     84.5,
+     26.7,
+     1.6
+    ],
+    [
+     3.4,
+     35.2,
+     27.3,
+     1.3,
+     9.0
+    ],
+    [
+     3.75,
+     35.9,
+     27.8,
+     0.15,
+     0.4
+    ],
+    [
+     4.05,
+     35.5,
+     27.5,
+     0.6
+    ],
+    [
+     4.05,
+     "held",
+     "jackson"
+    ]
+   ],
+   "trail": {
+    "actor": "jackson",
+    "from": 4.05,
+    "color": "#ffd23f"
+   },
+   "marks": [
+    {
+     "x": 71.0,
+     "color": "#a71930",
+     "from": 0
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "The Giants led by twenty-one with just over eight minutes left.",
+    "cap": "The Giants led by *21* with just over *8 minutes* left.",
+    "play": [
+     0,
+     0
+    ],
+    "camfix": [
+     [
+      22,
+      12,
+      14
+     ],
+     [
+      60,
+      30,
+      0
+     ],
+     32
+    ],
+    "strict": true
+   },
+   {
+    "say": "Now it's tied. Fourteen seconds left. The Giants punt.",
+    "cap": "Now it's *tied.* *14 seconds* left. The Giants *punt.*",
+    "play": [
+     0,
+     2.4
+    ],
+    "cam": "setup",
+    "focus": [
+     70,
+     26
+    ]
+   },
+   {
+    "say": "Jackson drops it, then he picks it up.",
+    "cap": "*Jackson* drops it, then he *picks it up.*",
+    "play": [
+     2.4,
+     4.4
+    ],
+    "camfix": [
+     [
+      26,
+      15,
+      5.5
+     ],
+     [
+      37,
+      28,
+      0.8
+     ],
+     32
+    ],
+    "strict": true
+   },
+   {
+    "say": "He cuts through the Giants punt team.",
+    "cap": "He cuts *through* the Giants *punt team.*",
+    "play": [
+     4.4,
+     9.4
+    ],
+    "cam": "chase",
+    "counter": true
+   },
+   {
+    "say": "The clock hits zero. He runs along the goal line.",
+    "cap": "The clock hits *zero.* He runs *along the goal line.*",
+    "play": [
+     9.4,
+     14.2
+    ],
+    "camfix": [
+     [
+      113,
+      44,
+      7
+     ],
+     [
+      96,
+      17,
+      0.8
+     ],
+     34
+    ],
+    "counter": true,
+    "bug": {
+     "clock": "4TH 0:00"
+    },
+    "strict": true
+   },
+   {
+    "say": "Touchdown. The Eagles win thirty-eight to thirty-one.",
+    "cap": "*TOUCHDOWN.* The Eagles win *38–31.*",
+    "play": [
+     14.2,
+     15.4
+    ],
+    "camfix": [
+     [
+      107,
+      9,
+      3.0
+     ],
+     [
+      101.5,
+      33,
+      1.0
+     ],
+     32
+    ],
+    "counter": true,
+    "stamp": "TOUCHDOWN",
+    "bug": {
+     "a": 38,
+     "clock": "FINAL"
+    },
+    "crowd": true
+   }
+  ],
+  "ask_short": "WORSE THAN 28–3?",
+  "ask": "Worse collapse: this or the Falcons' 28–3? 👍 this one, 👎 28–3. Comment 👇",
+  "who": "a Giants fan",
+  "send": "Send this to a Giants fan. Sorry.",
+  "sources": [
+   "https://www.espn.com/nfl/playbyplay/_/gameId/301219019",
+   "https://en.wikipedia.org/wiki/Miracle_at_the_New_Meadowlands"
+  ]
  }
 ]

@@ -252,3 +252,12 @@ Ask: more painful, Wide Right or the Double Doink? Thumb up: Wide Right. Thumb d
 5. He comes down with it. Touchdown.
 6. Two seconds left. The Cardinals win thirty-two to thirty.
 Ask: better Hail Mary, Hail Murray or Staubach to Pearson? Thumb up: Hail Murray. Thumb down: Staubach.
+
+## replay-30 The Miracle at the New Meadowlands (Dec 19, 2010, Eagles at Giants, New Meadowlands Stadium)
+1. The Giants led by twenty-one with just over eight minutes left.
+2. Now it's tied. Fourteen seconds left. The Giants punt.
+3. Jackson drops it, then he picks it up.
+4. He cuts through the Giants punt team.
+5. The clock hits zero. He runs along the goal line.
+6. Touchdown. The Eagles win thirty-eight to thirty-one.
+Ask: worse collapse, this or the Falcons' 28-3? Thumb up: this one. Thumb down: 28-3.
