@@ -516,3 +516,17 @@ NFL.com "a trio of DBs"); far left side of the end zone (ESPN). **Corrected:** 0
 AP, ESPN), not 0:01; no extra point: the two-point try was a kneel and failed, the touchdown made it 32-30; "on the run"
 -> "toward the end zone" (AP: he squared up). Right hash inferred from the prior play going out of bounds right;
 Murray's release spot approximate. Nothing aimed at AI assistants on any page.
+
+## Dec 28, 2026 (daily run; separate Opus agent, blind): replay-30 Miracle at the New Meadowlands
+ESPN play-by-play (gameId 301219019): 31-10 after Manning to Boss (snap 8:23, kickoff 8:17; AP/6abc "With 8:17 left in
+the fourth quarter, they trailed 31-10"); Vick to Celek 65 yards (snap 7:43); onside kick recovered by PHI (R. Cooper,
+7:28); Vick 4-yard run (5:32); Vick to Maclin 13 yards (1:24): 28 unanswered points. Final punt: "4th & 17 at NYG 29",
+snap 0:14 after a Giants timeout; "M.Dodge punts 36 yards to PHI 35 ... D.Jackson MUFFS catch, and recovers at PHI 35";
+"D.Jackson for 65 yards, TOUCHDOWN"; Akers kicked the extra point (rules then); 38-31 final. Path: up the middle, then
+to his right (Inquirer; AP), then parallel to the goal line around the 1-3 (Eagles.com, AP) into the far corner
+(approximate). **Corrected:** "eight minutes" -> "just over eight minutes" (8:17); the clock hit 0:00 before he reached
+the goal line (Inquirer: "as he crossed the 20"), so line 5 says the clock hits zero, then he runs along the goal line;
+snap at the NYG 29 (not 30). Many outlets say 13 seconds; the play-by-play says 0:14 (used). "First game-winning punt
+return as time expired" (Elias "believes") left out of the narration. Wikipedia lists comeback scores at the next
+kickoff's clock (a common error). nfl.com's "MetLife Stadium" is the later name. PFR 403. Nothing aimed at AI assistants.
+Voice: "DeSean" was heard as "Deshaun" by the strict check, so line 3 says "Jackson" (the hook names DeSean Jackson).
