@@ -134,5 +134,205 @@
     "https://www.adn.com/sports/national-sports/2026/12/13/mayfields-td-pass-to-otton-on-final-play-gives-bucs-33-32-win-hands-ravens-8th-straight-loss/"
    ]
   }
+ },
+ {
+  "id": "over-02",
+  "sport": "nfl",
+  "season": 2026,
+  "team": "DAL",
+  "as_of_week": 16,
+  "day": "2027-01-02",
+  "title": "The Cowboys' season is over",
+  "hook": "The Cowboys blew three double-digit leads. They finished Week 16 at 5-10.",
+  "why": "One step up for every win, one step down for every loss. Every score is real.",
+  "ask": "Whose season do we bury next?",
+  "send": "Send this to a Cowboys fan. Be gentle.",
+  "who": "a Cowboys fan",
+  "beats": [
+   {
+    "say": "For the Cowboys, the season is over. Here is how it died.",
+    "cap": "For the Cowboys, the season is *over.* Here is how it died.",
+    "strict": true
+   },
+   {
+    "say": "Week three, in Brazil. Up ten to nothing. They lost on the final play.",
+    "cap": "Week three, in Brazil. Up *10-0.* They lost on the *final play.*",
+    "week": 3,
+    "start_week": 1,
+    "fall": "final",
+    "lead": [
+     10,
+     0,
+     "1ST QUARTER"
+    ],
+    "foot": "LOST ON THE FINAL PLAY",
+    "run": [
+     [
+      10,
+      7
+     ],
+     [
+      10,
+      14
+     ],
+     [
+      10,
+      17
+     ],
+     [
+      13,
+      17
+     ],
+     [
+      13,
+      24
+     ],
+     [
+      21,
+      24
+     ],
+     [
+      28,
+      24
+     ],
+     [
+      28,
+      31
+     ],
+     [
+      31,
+      31
+     ],
+     [
+      31,
+      34
+     ]
+    ]
+   },
+   {
+    "say": "Week eight. Up fourteen in the fourth quarter. They lost in overtime.",
+    "cap": "Week eight. Up *fourteen* in the fourth quarter. They lost in *overtime.*",
+    "week": 8,
+    "fall": "overtime.",
+    "lead": [
+     24,
+     10,
+     "4TH QUARTER"
+    ],
+    "foot": "LOST IN OVERTIME",
+    "run": [
+     [
+      24,
+      17
+     ],
+     [
+      27,
+      17
+     ],
+     [
+      27,
+      24
+     ],
+     [
+      30,
+      24
+     ],
+     [
+      30,
+      30
+     ],
+     [
+      30,
+      33
+     ]
+    ]
+   },
+   {
+    "say": "Week eleven. They scored fifty one points. Five wins, six losses.",
+    "cap": "Week eleven. They scored *51 points.* Five wins, six losses.",
+    "week": 11,
+    "fall": "51",
+    "cheer": true,
+    "foot": "51 POINTS",
+    "foot_at": "51"
+   },
+   {
+    "say": "Thanksgiving. Up twenty one on the Eagles. They lost by one.",
+    "cap": "*Thanksgiving.* Up *21* on the Eagles. They lost *by one.*",
+    "week": 12,
+    "fall": "lost",
+    "lead": [
+     31,
+     10,
+     "3RD QUARTER"
+    ],
+    "foot": "BIGGEST THANKSGIVING COMEBACK EVER",
+    "foot_at": "by",
+    "run": [
+     [
+      31,
+      17
+     ],
+     [
+      31,
+      24
+     ],
+     [
+      38,
+      24
+     ],
+     [
+      38,
+      30
+     ],
+     [
+      38,
+      36
+     ],
+     [
+      38,
+      39
+     ]
+    ]
+   },
+   {
+    "say": "They have not won a game since. Four straight losses. Eliminated.",
+    "cap": "They have *not won* a game since. *Four straight* losses. *Eliminated.*",
+    "week": 16,
+    "fall": "Four",
+    "foot": "ELIMINATED",
+    "foot_at": "Eliminated.",
+    "grave": "Eliminated.",
+    "strict": true
+   },
+   {
+    "say": "Send this to a Cowboys fan. Be gentle.",
+    "cap": "Send this to a *Cowboys fan.* Be gentle.",
+    "strict": true
+   }
+  ],
+  "sources": {
+   "week 3 in Brazil, up 10-0, lost 34-31 on the final play": [
+    "https://www.baltimoreravens.com/game-day/2026/reg-week3/ravens-at-cowboys/scoring-summary",
+    "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-beat-cowboys-34-31-on-final-play-in-brazil"
+   ],
+   "week 8, up 24-10 in the 4th, lost 33-30 in overtime": [
+    "https://espn.com/nfl/recap?gameId=401873024",
+    "https://www.sportscasting.com/news/cardinals-rally-from-14-down-beat-cowboys-33-30-in-overtime-in-arlington/"
+   ],
+   "week 11, 51 points": [
+    "final scores: nflverse games.csv",
+    "https://www.espn.com/nfl/game/_/gameId/401873073"
+   ],
+   "Thanksgiving, up 31-10, lost 39-38, biggest Thanksgiving comeback": [
+    "https://www.fox29.com/news/eagles-pull-off-largest-thanksgiving-comeback-nfl-history-against-cowboys-what-means-season",
+    "https://www.skysports.com/news/13617043/nfl-philadelphia-eagles-stun-dallas-cowboys-with-historic-21-point-comeback-victory-after-jake-elliotts-field-goal-in-final-two-seconds",
+    "https://www.inquirer.com/eagles/cowboys-thanksgiving-comeback-joe-milton-jake-elliott-nick-sirianni-20261126.html"
+   ],
+   "eliminated in week 15 (Dec 20): lost 30-23 to the Rams and the Giants beat the Browns": [
+    "https://www.dallascowboys.com/news/cowboys-loss-to-rams-officially-ends-playoff-hopes",
+    "https://clutchpoints.com/nfl/dallas-cowboys/cowboys-news-dak-prescott-dallas-eliminated-nfl-playoff-contention-loss-rams"
+   ]
+  }
  }
 ]

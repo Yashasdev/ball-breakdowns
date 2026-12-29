@@ -41,7 +41,7 @@ PAGE = Path(__file__).resolve().parent / "cards" / "season_over.html"
 OUT = ROOT / "out-over"
 SR = sound.SR
 LEAD_IN, GAP, TAIL, HOLD, PACE = 0.12, 0.13, 0.95, 1.05, 1.06         # HOLD: the headstone lands in silence; PACE: a bit quicker
-ACCENT = {"BAL": "#c9a227"}                              # a team-like second color; gold is the fallback
+ACCENT = {"BAL": "#c9a227", "DAL": "#869397"}                            # a team-like second color; gold is the fallback
 ESPN = "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event="
 
 
