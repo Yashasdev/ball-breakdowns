@@ -20636,5 +20636,1336 @@
    "https://www.espn.com/nfl/playbyplay/_/gameId/301219019",
    "https://en.wikipedia.org/wiki/Miracle_at_the_New_Meadowlands"
   ]
+ },
+ {
+  "id": "replay-31",
+  "format": "replay",
+  "title": "Trouble with the Snap",
+  "kicker": "MICHIGAN STATE AT MICHIGAN · OCT 17, 2015",
+  "sport": "cfb",
+  "field": "football",
+  "direction": 1,
+  "headline": "UP 2. 10 SECONDS LEFT.\n*THEY LOST 27–23.*",
+  "hook": "Rebuilt in 3D from the play-by-play (positions approximate). Michigan up 23–21, 10 seconds left, all they have to do is punt.",
+  "teams": {
+   "a": {
+    "abbr": "MSU",
+    "color": "#18453b",
+    "trim": "#ffffff"
+   },
+   "b": {
+    "abbr": "MICH",
+    "color": "#00274c",
+    "trim": "#ffcb05"
+   }
+  },
+  "endzones": {
+   "left": "#00274c",
+   "right": "#00274c"
+  },
+  "bug": {
+   "a": 21,
+   "b": 23,
+   "clock": "4TH 0:10"
+  },
+  "counter": {
+   "label": "YARDS",
+   "actor": "wj",
+   "x0": 62.0,
+   "sign": 1,
+   "max": 38
+  },
+  "play": {
+   "actors": [
+    {
+     "name": "wj",
+     "team": "a",
+     "role": "carrier",
+     "keys": [
+      [
+       0,
+       45.8,
+       21
+      ],
+      [
+       0.3,
+       46.5,
+       21.2
+      ],
+      [
+       1.2,
+       53,
+       22.5
+      ],
+      [
+       2.2,
+       59.5,
+       24
+      ],
+      [
+       2.6,
+       61.4,
+       24.4
+      ],
+      [
+       3.4,
+       66,
+       22
+      ],
+      [
+       4.4,
+       74,
+       19
+      ],
+      [
+       5.4,
+       82,
+       16
+      ],
+      [
+       6.4,
+       91,
+       13
+      ],
+      [
+       7.2,
+       98.5,
+       11.5
+      ],
+      [
+       7.8,
+       103,
+       11
+      ]
+     ]
+    },
+    {
+     "name": "oneill",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       61,
+       26.7
+      ],
+      [
+       0.75,
+       60.9,
+       26.5
+      ],
+      [
+       1.6,
+       61.2,
+       26.2
+      ],
+      [
+       1.9,
+       61.5,
+       25.8
+      ],
+      [
+       2.4,
+       62.2,
+       26.4
+      ],
+      [
+       3.2,
+       63,
+       25.5
+      ],
+      [
+       5,
+       68,
+       22
+      ],
+      [
+       7.8,
+       76,
+       19
+      ]
+     ]
+    },
+    {
+     "name": "snap",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       47.6,
+       26.7
+      ],
+      [
+       0.4,
+       47.6,
+       26.7
+      ],
+      [
+       1.9,
+       41,
+       26.7
+      ],
+      [
+       3,
+       43,
+       25
+      ],
+      [
+       7.8,
+       62,
+       20
+      ]
+     ]
+    },
+    {
+     "name": "b1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       47.6,
+       22.5
+      ],
+      [
+       0.4,
+       47.6,
+       22.5
+      ],
+      [
+       1.9,
+       42,
+       20
+      ],
+      [
+       3,
+       44,
+       19
+      ],
+      [
+       7.8,
+       66,
+       15
+      ]
+     ]
+    },
+    {
+     "name": "b2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       47.6,
+       31
+      ],
+      [
+       0.4,
+       47.6,
+       31
+      ],
+      [
+       1.9,
+       42,
+       33
+      ],
+      [
+       3,
+       44,
+       31
+      ],
+      [
+       7.8,
+       64,
+       22
+      ]
+     ]
+    },
+    {
+     "name": "b3",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       48,
+       14
+      ],
+      [
+       0.4,
+       47.8,
+       14
+      ],
+      [
+       1.9,
+       38,
+       13
+      ],
+      [
+       3,
+       41,
+       13
+      ],
+      [
+       7.8,
+       70,
+       12
+      ]
+     ]
+    },
+    {
+     "name": "b4",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       48,
+       39.5
+      ],
+      [
+       0.4,
+       47.8,
+       39.5
+      ],
+      [
+       1.9,
+       38,
+       41
+      ],
+      [
+       3,
+       41,
+       39
+      ],
+      [
+       7.8,
+       60,
+       30
+      ]
+     ]
+    },
+    {
+     "name": "pp",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       55,
+       26.7
+      ],
+      [
+       0.5,
+       55,
+       26.7
+      ],
+      [
+       1.6,
+       56,
+       24.5
+      ],
+      [
+       2.6,
+       58.5,
+       23.5
+      ],
+      [
+       4,
+       66,
+       20
+      ],
+      [
+       7.8,
+       80,
+       17
+      ]
+     ]
+    },
+    {
+     "name": "a1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       46.2,
+       25
+      ],
+      [
+       0.4,
+       46.6,
+       25
+      ],
+      [
+       1.4,
+       54,
+       26
+      ],
+      [
+       2.4,
+       58.5,
+       27
+      ],
+      [
+       4,
+       67,
+       23
+      ],
+      [
+       7.8,
+       84,
+       19
+      ]
+     ]
+    },
+    {
+     "name": "a2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       46.2,
+       29
+      ],
+      [
+       0.4,
+       46.6,
+       29
+      ],
+      [
+       1.4,
+       52,
+       29.5
+      ],
+      [
+       2.4,
+       57,
+       28.5
+      ],
+      [
+       4,
+       66,
+       25
+      ],
+      [
+       7.8,
+       82,
+       22
+      ]
+     ]
+    },
+    {
+     "name": "a3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       46.2,
+       33
+      ],
+      [
+       0.4,
+       46.6,
+       33
+      ],
+      [
+       1.4,
+       50,
+       33
+      ],
+      [
+       2.6,
+       55,
+       30
+      ],
+      [
+       4.5,
+       70,
+       20
+      ],
+      [
+       7.8,
+       88,
+       16
+      ]
+     ]
+    },
+    {
+     "name": "a4",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       46.2,
+       17
+      ],
+      [
+       0.4,
+       46.6,
+       17
+      ],
+      [
+       1.4,
+       51,
+       17
+      ],
+      [
+       2.6,
+       56,
+       18
+      ],
+      [
+       4.5,
+       72,
+       15
+      ],
+      [
+       7.8,
+       92,
+       12
+      ]
+     ]
+    },
+    {
+     "name": "ret",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       8,
+       26.7
+      ],
+      [
+       1.6,
+       9,
+       26.7
+      ],
+      [
+       3,
+       14,
+       26
+      ],
+      [
+       7.8,
+       34,
+       24
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     0,
+     47.3,
+     26.7,
+     0.3
+    ],
+    [
+     0.75,
+     60.8,
+     26.5,
+     0.25
+    ],
+    [
+     0.75,
+     "held",
+     "oneill"
+    ],
+    [
+     1.9,
+     61.7,
+     25.9,
+     0.7
+    ],
+    [
+     2.25,
+     61.9,
+     25.0,
+     2.4
+    ],
+    [
+     2.6,
+     61.6,
+     24.5,
+     1.3,
+     0.4
+    ],
+    [
+     2.6,
+     "held",
+     "wj"
+    ]
+   ],
+   "trail": {
+    "actor": "wj",
+    "from": 2.6,
+    "color": "#ffd23f"
+   },
+   "marks": [
+    {
+     "x": 47.0,
+     "color": "#ffcb05",
+     "from": 0
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "Ten seconds left. Michigan leads by two. All they have to do is punt.",
+    "cap": "*10 seconds* left. Michigan leads by *2.* All they have to do is *punt.*",
+    "play": [
+     0,
+     0
+    ],
+    "cam": "setup",
+    "focus": [
+     55,
+     26
+    ],
+    "strict": true
+   },
+   {
+    "say": "The snap is low. The punter can't handle it.",
+    "cap": "The snap is *low.* The punter *can't handle it.*",
+    "play": [
+     0,
+     1.9
+    ],
+    "camfix": [
+     [
+      72,
+      31,
+      4.5
+     ],
+     [
+      60,
+      25.5,
+      0.6
+     ],
+     32
+    ],
+    "strict": true
+   },
+   {
+    "say": "The ball pops loose, right to Michigan State.",
+    "cap": "The ball *pops loose,* right to *Michigan State.*",
+    "play": [
+     1.9,
+     2.8
+    ],
+    "camfix": [
+     [
+      54,
+      13,
+      7
+     ],
+     [
+      61.5,
+      25,
+      1.4
+     ],
+     30
+    ],
+    "strict": true
+   },
+   {
+    "say": "Jalen Watts-Jackson grabs it and runs.",
+    "cap": "*Jalen Watts-Jackson* grabs it and *runs.*",
+    "play": [
+     2.8,
+     5.2
+    ],
+    "cam": "chase",
+    "counter": true,
+    "strict": true
+   },
+   {
+    "say": "The clock hits zero. Touchdown.",
+    "cap": "The clock hits *zero.* *TOUCHDOWN.*",
+    "play": [
+     5.2,
+     7.4
+    ],
+    "camfix": [
+     [
+      109,
+      3,
+      6
+     ],
+     [
+      95,
+      15,
+      1
+     ],
+     32
+    ],
+    "counter": true,
+    "bug": {
+     "clock": "4TH 0:00"
+    }
+   },
+   {
+    "say": "Michigan State wins twenty-seven to twenty-three.",
+    "cap": "Michigan State wins *27–23.*",
+    "play": [
+     7.4,
+     7.8
+    ],
+    "cam": "wide",
+    "counter": true,
+    "bug": {
+     "a": 27,
+     "clock": "FINAL"
+    },
+    "crowd": true,
+    "stamp": "TOUCHDOWN"
+   }
+  ],
+  "ask_short": "WORSE THAN THE KICK SIX?",
+  "ask": "Worse ending: this or the Kick Six? 👍 this one, 👎 Kick Six. Comment 👇",
+  "who": "a Michigan fan",
+  "send": "Send this to a Michigan fan. Just say punt.",
+  "sources": [
+   "https://michstate_ftp.sidearmsports.com/custompages/sports/m-footbl/stats/2015-2016/michmsu.html",
+   "https://www.si.com/college/2015/10/17/michigan-state-beats-michigan-fumble-return-touchdown"
+  ]
+ },
+ {
+  "id": "replay-32",
+  "format": "replay",
+  "title": "The Snow Bowl",
+  "kicker": "DOLPHINS AT COWBOYS · NOV 25, 1993",
+  "sport": "nfl",
+  "field": "football",
+  "direction": 1,
+  "headline": "KICK BLOCKED. UP 1.\n*COWBOYS LOST 16–14.*",
+  "hook": "Rebuilt in 3D from the play-by-play (positions approximate). Cowboys up 14–13 on Thanksgiving, 15 seconds left, and Miami's 41-yard field goal is blocked.",
+  "teams": {
+   "a": {
+    "abbr": "MIA",
+    "color": "#008e97",
+    "trim": "#fc4c02"
+   },
+   "b": {
+    "abbr": "DAL",
+    "color": "#041e42",
+    "trim": "#869397"
+   }
+  },
+  "endzones": {
+   "left": "#c9d3d8",
+   "right": "#c9d3d8"
+  },
+  "bug": {
+   "a": 13,
+   "b": 14,
+   "clock": "4TH 0:15"
+  },
+  "play": {
+   "actors": [
+    {
+     "name": "lett",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       77.2,
+       24.4
+      ],
+      [
+       0.4,
+       77.2,
+       24.4
+      ],
+      [
+       1.0,
+       75.9,
+       24.8
+      ],
+      [
+       2.0,
+       79,
+       24.4
+      ],
+      [
+       3.0,
+       84,
+       24
+      ],
+      [
+       4.2,
+       88,
+       23.9
+      ],
+      [
+       4.9,
+       89.3,
+       23.8
+      ],
+      [
+       5.4,
+       89.9,
+       23.9
+      ],
+      [
+       6.6,
+       90.6,
+       24.2
+      ]
+     ]
+    },
+    {
+     "name": "dell",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       75.8,
+       22.5
+      ],
+      [
+       0.6,
+       76.6,
+       22.5
+      ],
+      [
+       2.5,
+       82,
+       23
+      ],
+      [
+       4.5,
+       90,
+       23.6
+      ],
+      [
+       5.7,
+       97.4,
+       24.1
+      ],
+      [
+       6.25,
+       98.7,
+       24.3
+      ],
+      [
+       6.6,
+       98.9,
+       24.3
+      ]
+     ]
+    },
+    {
+     "name": "jones",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       77.2,
+       27.4
+      ],
+      [
+       0.5,
+       75.7,
+       26.4
+      ],
+      [
+       0.85,
+       75.4,
+       25.8
+      ],
+      [
+       3,
+       78.5,
+       26
+      ],
+      [
+       6.6,
+       85,
+       27
+      ]
+     ]
+    },
+    {
+     "name": "holder",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       69,
+       25.5
+      ],
+      [
+       0.9,
+       69,
+       25.5
+      ],
+      [
+       6.6,
+       73,
+       25
+      ]
+     ]
+    },
+    {
+     "name": "kicker",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       65.6,
+       27.6
+      ],
+      [
+       0.45,
+       66.9,
+       26.6
+      ],
+      [
+       0.65,
+       68.5,
+       25.8
+      ],
+      [
+       2,
+       72,
+       25
+      ],
+      [
+       6.6,
+       83,
+       24
+      ]
+     ]
+    },
+    {
+     "name": "snapper",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       75.8,
+       25.5
+      ],
+      [
+       1,
+       76.5,
+       25.5
+      ],
+      [
+       6.6,
+       87,
+       25.5
+      ]
+     ]
+    },
+    {
+     "name": "o0",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       75.8,
+       18.5
+      ],
+      [
+       0.6,
+       76.39999999999999,
+       18.5
+      ],
+      [
+       6.6,
+       84,
+       17.0
+      ]
+     ]
+    },
+    {
+     "name": "o1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       75.8,
+       20.5
+      ],
+      [
+       0.6,
+       76.39999999999999,
+       20.5
+      ],
+      [
+       6.6,
+       85,
+       20.5
+      ]
+     ]
+    },
+    {
+     "name": "o2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       75.8,
+       28.5
+      ],
+      [
+       0.6,
+       76.39999999999999,
+       28.5
+      ],
+      [
+       6.6,
+       86,
+       30.0
+      ]
+     ]
+    },
+    {
+     "name": "o3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       75.8,
+       30.5
+      ],
+      [
+       0.6,
+       76.39999999999999,
+       30.5
+      ],
+      [
+       6.6,
+       87,
+       29.0
+      ]
+     ]
+    },
+    {
+     "name": "o4",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       75.8,
+       32.5
+      ],
+      [
+       0.6,
+       76.39999999999999,
+       32.5
+      ],
+      [
+       6.6,
+       88,
+       32.5
+      ]
+     ]
+    },
+    {
+     "name": "d0",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       77.2,
+       19.5
+      ],
+      [
+       0.6,
+       76.4,
+       19.5
+      ],
+      [
+       6.6,
+       82,
+       18.0
+      ]
+     ]
+    },
+    {
+     "name": "d1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       77.2,
+       21.5
+      ],
+      [
+       0.6,
+       76.4,
+       21.5
+      ],
+      [
+       6.6,
+       83,
+       21.5
+      ]
+     ]
+    },
+    {
+     "name": "d2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       77.2,
+       29.5
+      ],
+      [
+       0.6,
+       76.4,
+       29.5
+      ],
+      [
+       6.6,
+       84,
+       31.0
+      ]
+     ]
+    },
+    {
+     "name": "d3",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       77.2,
+       31.5
+      ],
+      [
+       0.6,
+       76.4,
+       31.5
+      ],
+      [
+       6.6,
+       85,
+       30.0
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     0,
+     76,
+     25.5,
+     0.3
+    ],
+    [
+     0.4,
+     69,
+     25.5,
+     0.5
+    ],
+    [
+     0.65,
+     69,
+     25.5,
+     0.3
+    ],
+    [
+     0.85,
+     75.3,
+     25.4,
+     2.0,
+     0.6
+    ],
+    [
+     1.5,
+     80,
+     24.6,
+     0.15,
+     2.5
+    ],
+    [
+     2.3,
+     85,
+     24.1,
+     0.15,
+     1.0
+    ],
+    [
+     3.2,
+     88.8,
+     23.8,
+     0.15,
+     0.4
+    ],
+    [
+     4.9,
+     89.5,
+     23.8,
+     0.15
+    ],
+    [
+     5.0,
+     89.8,
+     23.8,
+     0.15
+    ],
+    [
+     5.8,
+     98.5,
+     24.2,
+     0.15,
+     0.8
+    ],
+    [
+     6.25,
+     98.9,
+     24.3,
+     0.15
+    ],
+    [
+     6.25,
+     "held",
+     "dell"
+    ]
+   ],
+   "marks": [
+    {
+     "x": 76.0,
+     "color": "#fc4c02",
+     "from": 0
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "Snow on Thanksgiving in Dallas. The Cowboys are up fourteen to thirteen.",
+    "cap": "*Snow* on Thanksgiving in Dallas. The Cowboys are up *14–13.*",
+    "play": [
+     0,
+     0
+    ],
+    "camfix": [
+     [
+      57,
+      21,
+      5
+     ],
+     [
+      100,
+      25.5,
+      2.5
+     ],
+     30
+    ],
+    "strict": true
+   },
+   {
+    "say": "Fifteen seconds left. Miami tries a forty-one yard field goal.",
+    "cap": "*15 seconds* left. Miami tries a *41-yard* field goal.",
+    "play": [
+     0,
+     0.6
+    ],
+    "camfix": [
+     [
+      62,
+      7,
+      9
+     ],
+     [
+      74,
+      25,
+      1
+     ],
+     30
+    ]
+   },
+   {
+    "say": "Blocked. Dallas just has to leave it alone.",
+    "cap": "*BLOCKED.* Dallas just has to *leave it alone.*",
+    "play": [
+     0.6,
+     3.4
+    ],
+    "camfix": [
+     [
+      75,
+      3,
+      8
+     ],
+     [
+      82.5,
+      24.5,
+      0.5
+     ],
+     30
+    ],
+    "stamp": "BLOCKED"
+   },
+   {
+    "say": "A Dallas lineman slides into it. Now it's live.",
+    "cap": "A Dallas lineman *slides into it.* Now it's *live.*",
+    "play": [
+     3.4,
+     5.4
+    ],
+    "camfix": [
+     [
+      97,
+      11,
+      2.6
+     ],
+     [
+      89.5,
+      24,
+      0.4
+     ],
+     32
+    ],
+    "strict": true
+   },
+   {
+    "say": "Miami falls on it at the one.",
+    "cap": "Miami falls on it at the *1.*",
+    "play": [
+     5.4,
+     6.6
+    ],
+    "camfix": [
+     [
+      105,
+      12,
+      4
+     ],
+     [
+      97.5,
+      24.2,
+      0.3
+     ],
+     32
+    ],
+    "bug": {
+     "clock": "4TH 0:03"
+    },
+    "stamp": "MIAMI BALL"
+   },
+   {
+    "say": "Three seconds left, a chip shot. The Dolphins win sixteen to fourteen.",
+    "cap": "*3 seconds* left, a chip shot. The Dolphins win *16–14.*",
+    "play": [
+     6.6,
+     6.6
+    ],
+    "cam": "wide",
+    "bug": {
+     "a": 16,
+     "clock": "FINAL"
+    },
+    "crowd": true
+   }
+  ],
+  "ask_short": "1993 OR THIS YEAR?",
+  "ask": "Worse Cowboys Thanksgiving: 1993 or this year's 31–10 collapse? 👍 1993, 👎 this year. Comment 👇",
+  "who": "a Cowboys fan",
+  "send": "Send this to a Cowboys fan. Just leave it alone.",
+  "sources": [
+   "https://www.espn.com/blog/dallas-cowboys/post/_/id/4768049/cowboys-leon-lett-defined-by-more-than-one-play-25-years-ago",
+   "https://www.nfl.com/news/nfl-network-to-air-dolphins-cowboys-thanksgiving-classic-09000d5d814703d6",
+   "https://www.miamidolphins.com/news/ac-in-the-am-a-lifetime-of-memories-a-thanksgiving-in-dallas",
+   "https://amp.foxsports.com/stories/nfl/5-things-you-forgot-about-dallas-and-miamis-epic-1993-snow-bowl"
+  ]
  }
 ]
