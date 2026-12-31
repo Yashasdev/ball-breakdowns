@@ -21967,5 +21967,853 @@
    "https://www.miamidolphins.com/news/ac-in-the-am-a-lifetime-of-memories-a-thanksgiving-in-dallas",
    "https://amp.foxsports.com/stories/nfl/5-things-you-forgot-about-dallas-and-miamis-epic-1993-snow-bowl"
   ]
+ },
+ {
+  "id": "replay-33",
+  "format": "replay",
+  "title": "The Statue of Liberty",
+  "kicker": "FIESTA BOWL · JAN 1, 2007",
+  "sport": "cfb",
+  "field": "football",
+  "direction": 1,
+  "headline": "DOWN 1 IN OVERTIME.\n*THEY WENT FOR 2 AND WON.*",
+  "hook": "Rebuilt in 3D from the play-by-play (positions approximate). Boise State down 42–41 to Oklahoma in overtime of the Fiesta Bowl, and they go for two.",
+  "teams": {
+   "a": {
+    "abbr": "BSU",
+    "color": "#0033a0",
+    "trim": "#d64309"
+   },
+   "b": {
+    "abbr": "OU",
+    "color": "#841617",
+    "trim": "#fdf9d8"
+   }
+  },
+  "endzones": {
+   "left": "#c9d3d8",
+   "right": "#c9d3d8"
+  },
+  "bug": {
+   "a": 41,
+   "b": 42,
+   "clock": "OT"
+  },
+  "play": {
+   "actors": [
+    {
+     "name": "zab",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       92.0,
+       26.65
+      ],
+      [
+       0.4,
+       92.0,
+       26.65
+      ],
+      [
+       0.8,
+       91.6,
+       25.6
+      ],
+      [
+       1.3,
+       91.5,
+       24.8
+      ],
+      [
+       2.2,
+       91.8,
+       24.0
+      ],
+      [
+       4.2,
+       92.5,
+       23.5
+      ]
+     ]
+    },
+    {
+     "name": "johnson",
+     "team": "a",
+     "role": "carrier",
+     "keys": [
+      [
+       0,
+       92.0,
+       23.8
+      ],
+      [
+       0.35,
+       92.0,
+       23.8
+      ],
+      [
+       0.8,
+       90.9,
+       25.4
+      ],
+      [
+       1.15,
+       90.7,
+       26.6
+      ],
+      [
+       1.5,
+       91.3,
+       28.6
+      ],
+      [
+       2.1,
+       93.2,
+       32.8
+      ],
+      [
+       2.7,
+       95.8,
+       36.8
+      ],
+      [
+       3.3,
+       98.6,
+       39.6
+      ],
+      [
+       3.8,
+       100.8,
+       40.6
+      ],
+      [
+       4.2,
+       102.2,
+       40.8
+      ]
+     ]
+    },
+    {
+     "name": "o0",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       96.4,
+       22.0
+      ],
+      [
+       0.4,
+       96.4,
+       22.0
+      ],
+      [
+       4.2,
+       96.9,
+       21.4
+      ]
+     ]
+    },
+    {
+     "name": "o1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       96.4,
+       24.3
+      ],
+      [
+       0.4,
+       96.4,
+       24.3
+      ],
+      [
+       4.2,
+       97.10000000000001,
+       23.7
+      ]
+     ]
+    },
+    {
+     "name": "o2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       96.4,
+       26.65
+      ],
+      [
+       0.4,
+       96.4,
+       26.65
+      ],
+      [
+       4.2,
+       96.9,
+       26.049999999999997
+      ]
+     ]
+    },
+    {
+     "name": "o3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       96.4,
+       29.0
+      ],
+      [
+       0.4,
+       96.4,
+       29.0
+      ],
+      [
+       4.2,
+       97.10000000000001,
+       28.4
+      ]
+     ]
+    },
+    {
+     "name": "o4",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       96.4,
+       31.3
+      ],
+      [
+       0.4,
+       96.4,
+       31.3
+      ],
+      [
+       4.2,
+       96.9,
+       30.7
+      ]
+     ]
+    },
+    {
+     "name": "w1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       96.6,
+       8.0
+      ],
+      [
+       0.4,
+       96.6,
+       8.0
+      ],
+      [
+       1.4,
+       100.5,
+       7.0
+      ],
+      [
+       2.4,
+       103.5,
+       6.5
+      ],
+      [
+       4.2,
+       105.5,
+       6.0
+      ]
+     ]
+    },
+    {
+     "name": "w2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       96.0,
+       12.5
+      ],
+      [
+       0.4,
+       96.0,
+       12.5
+      ],
+      [
+       1.4,
+       100.0,
+       13.5
+      ],
+      [
+       2.4,
+       103.0,
+       16.0
+      ],
+      [
+       4.2,
+       104.5,
+       18.0
+      ]
+     ]
+    },
+    {
+     "name": "w3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       96.4,
+       18.5
+      ],
+      [
+       0.4,
+       96.4,
+       18.5
+      ],
+      [
+       1.4,
+       99.5,
+       19.5
+      ],
+      [
+       2.4,
+       101.5,
+       22.0
+      ],
+      [
+       4.2,
+       103.0,
+       23.0
+      ]
+     ]
+    },
+    {
+     "name": "te",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       96.4,
+       34.0
+      ],
+      [
+       0.4,
+       96.4,
+       34.0
+      ],
+      [
+       1.2,
+       97.6,
+       35.0
+      ],
+      [
+       2.4,
+       98.4,
+       36.0
+      ],
+      [
+       4.2,
+       98.6,
+       36.2
+      ]
+     ]
+    },
+    {
+     "name": "d0",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       98.3,
+       23.0
+      ],
+      [
+       0.4,
+       98.3,
+       23.0
+      ],
+      [
+       1.4,
+       97.6,
+       21.5
+      ],
+      [
+       4.2,
+       97.4,
+       20.5
+      ]
+     ]
+    },
+    {
+     "name": "d1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       98.3,
+       26.0
+      ],
+      [
+       0.4,
+       98.3,
+       26.0
+      ],
+      [
+       1.4,
+       97.6,
+       24.5
+      ],
+      [
+       4.2,
+       97.4,
+       23.5
+      ]
+     ]
+    },
+    {
+     "name": "d2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       98.3,
+       29.5
+      ],
+      [
+       0.4,
+       98.3,
+       29.5
+      ],
+      [
+       1.4,
+       97.6,
+       28.0
+      ],
+      [
+       4.2,
+       97.4,
+       27.0
+      ]
+     ]
+    },
+    {
+     "name": "d3",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       98.3,
+       33.0
+      ],
+      [
+       0.4,
+       98.3,
+       33.0
+      ],
+      [
+       1.4,
+       97.6,
+       31.5
+      ],
+      [
+       4.2,
+       97.4,
+       30.5
+      ]
+     ]
+    },
+    {
+     "name": "lb1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       100.5,
+       21.5
+      ],
+      [
+       0.5,
+       100.3,
+       21.0
+      ],
+      [
+       1.5,
+       99.0,
+       18.5
+      ],
+      [
+       4.2,
+       98.5,
+       17.5
+      ]
+     ]
+    },
+    {
+     "name": "lb2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       100.5,
+       30.5
+      ],
+      [
+       0.5,
+       100.3,
+       29.5
+      ],
+      [
+       1.5,
+       99.6,
+       26.5
+      ],
+      [
+       2.6,
+       99.0,
+       30.0
+      ],
+      [
+       4.2,
+       99.5,
+       36.0
+      ]
+     ]
+    },
+    {
+     "name": "cb1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       98.6,
+       8.0
+      ],
+      [
+       0.4,
+       98.6,
+       8.0
+      ],
+      [
+       1.4,
+       101.5,
+       7.5
+      ],
+      [
+       4.2,
+       105.0,
+       6.5
+      ]
+     ]
+    },
+    {
+     "name": "cb2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       99.0,
+       13.0
+      ],
+      [
+       0.4,
+       99.0,
+       13.0
+      ],
+      [
+       1.4,
+       101.0,
+       14.0
+      ],
+      [
+       4.2,
+       104.0,
+       17.5
+      ]
+     ]
+    },
+    {
+     "name": "s1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       103.0,
+       19.0
+      ],
+      [
+       0.5,
+       103.0,
+       18.5
+      ],
+      [
+       1.5,
+       102.5,
+       17.0
+      ],
+      [
+       4.2,
+       103.5,
+       21.0
+      ]
+     ]
+    },
+    {
+     "name": "s2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       103.0,
+       33.0
+      ],
+      [
+       0.5,
+       102.8,
+       31.0
+      ],
+      [
+       1.6,
+       102.0,
+       27.5
+      ],
+      [
+       2.8,
+       102.0,
+       31.0
+      ],
+      [
+       4.2,
+       103.0,
+       37.5
+      ]
+     ]
+    },
+    {
+     "name": "cb3",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       99.5,
+       37.5
+      ],
+      [
+       0.5,
+       99.4,
+       36.5
+      ],
+      [
+       1.6,
+       99.2,
+       34.0
+      ],
+      [
+       2.8,
+       99.4,
+       35.5
+      ],
+      [
+       4.2,
+       99.4,
+       37.0
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     0,
+     97.0,
+     26.65,
+     0.3
+    ],
+    [
+     0.35,
+     92.0,
+     26.65,
+     1.2
+    ],
+    [
+     0.35,
+     "held",
+     "zab"
+    ],
+    [
+     1.1,
+     90.8,
+     26.4,
+     1.0
+    ],
+    [
+     1.1,
+     "held",
+     "johnson"
+    ]
+   ],
+   "trail": {
+    "actor": "johnson",
+    "from": 1.1,
+    "color": "#d64309"
+   },
+   "marks": [
+    {
+     "x": 97.0,
+     "color": "#d64309",
+     "from": 0
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "Overtime in the Fiesta Bowl. Boise State is down one, and goes for two.",
+    "cap": "Overtime, *Fiesta Bowl.* Boise State is *down 1* and goes for *2.*",
+    "play": [
+     0,
+     0
+    ],
+    "camfix": [
+     [
+      80,
+      14,
+      9
+     ],
+     [
+      99,
+      27,
+      1
+     ],
+     30
+    ]
+   },
+   {
+    "say": "They only got here on a fourth and eighteen hook and lateral.",
+    "cap": "They only got here on a *4th-and-18* hook and lateral.",
+    "play": [
+     0,
+     0
+    ],
+    "camfix": [
+     [
+      83,
+      22,
+      6
+     ],
+     [
+      98,
+      28,
+      1
+     ],
+     32
+    ],
+    "strict": true
+   },
+   {
+    "say": "The quarterback fakes a throw to the right.",
+    "cap": "The QB *fakes a throw* to the right.",
+    "play": [
+     0,
+     0.95
+    ],
+    "camfix": [
+     [
+      85.5,
+      21,
+      4
+     ],
+     [
+      93,
+      25.5,
+      1.2
+     ],
+     30
+    ]
+   },
+   {
+    "say": "Behind his back, he hands it to Ian Johnson.",
+    "cap": "*Behind his back,* he hands it to *Ian Johnson.*",
+    "play": [
+     0.95,
+     1.5
+    ],
+    "camfix": [
+     [
+      86.5,
+      20.5,
+      2.8
+     ],
+     [
+      91.3,
+      27,
+      1.0
+     ],
+     30
+    ],
+    "strict": true
+   },
+   {
+    "say": "Johnson goes around the left side, untouched.",
+    "cap": "Johnson goes around the left, *untouched.*",
+    "play": [
+     1.5,
+     3.6
+    ],
+    "camfix": [
+     [
+      104.5,
+      47,
+      4
+     ],
+     [
+      96,
+      33,
+      1
+     ],
+     30
+    ]
+   },
+   {
+    "say": "Two points. Boise State beats Oklahoma forty-three to forty-two.",
+    "cap": "*2 points.* Boise State beats Oklahoma *43–42.*",
+    "play": [
+     3.6,
+     4.2
+    ],
+    "camfix": [
+     [
+      95,
+      48,
+      2.5
+     ],
+     [
+      102,
+      40.5,
+      1.0
+     ],
+     30
+    ],
+    "stamp": "2 POINTS",
+    "bug": {
+     "a": 43,
+     "clock": "FINAL"
+    },
+    "crowd": true
+   }
+  ],
+  "ask_short": "STATUE OR PHILLY SPECIAL?",
+  "ask": "Best trick play ever: the Statue of Liberty or the Philly Special? 👍 Statue, 👎 Philly Special. Comment 👇",
+  "who": "an Oklahoma fan",
+  "send": "Send this to an Oklahoma fan.",
+  "sources": [
+   "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=270010201",
+   "https://archives-new.honoluluadvertiser.com/article/2007/Jan/02/sp/FP701020339.html",
+   "https://www.si.com/college/2016/12/21/2007-fiesta-bowl-oral-history-boise-state-oklahoma",
+   "https://broncosports.com/news/2015/12/14/Bowl_Countdown_2007_Fiesta_Bowl",
+   "https://www.cfbhall.com/about/blog/greatest-moments-in-college-football-boise-state-vs-oklahoma-2007-fiesta-bowl-game/"
+  ]
  }
 ]

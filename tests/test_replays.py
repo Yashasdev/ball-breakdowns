@@ -60,3 +60,21 @@ def test_a_cached_voice_for_another_script_is_not_reused(tmp_path):
     assert not stale_voice(it, tmp_path)                       # same script
     it["beats"][1]["say"] = "Five six seven nine."
     assert stale_voice(it, tmp_path)                           # a line changed
+
+
+SHORT_FROM = 34  # weekly experiment, Dec 31, 2026 (act-reels docs/ball-log.md): replay length, one variable
+
+
+@pytest.mark.parametrize("it", [i for i in ITEMS if int(i["id"].split("-")[1]) >= SHORT_FROM],
+                         ids=lambda i: i["id"])
+def test_length_experiment_even_replays_are_short(it):
+    """From replay-34, even-numbered replays are short cuts (at most 4 lines, about 12-14 s: one decision and the
+    result) and odd ones keep the full 5-6 lines, so the two lengths alternate in the 17:30 slot. Research Dec 31
+    (~/virality-research/sports-weekly-2026-12-31.md, goalpov3d): 11-14 s 3D clips beat full rebuilds. Judge after
+    10 posts (5 each) on IG/TikTok views at 1 day and share watched (metrics w%)."""
+    n = int(it["id"].split("-")[1])
+    words = sum(len(b["say"].split()) for b in it["beats"])
+    if n % 2 == 0:
+        assert len(it["beats"]) <= 4 and words <= 34, (len(it["beats"]), words)
+    else:
+        assert len(it["beats"]) >= 5, len(it["beats"])
