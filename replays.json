@@ -22815,5 +22815,1576 @@
    "https://broncosports.com/news/2015/12/14/Bowl_Countdown_2007_Fiesta_Bowl",
    "https://www.cfbhall.com/about/blog/greatest-moments-in-college-football-boise-state-vs-oklahoma-2007-fiesta-bowl-game/"
   ]
+ },
+ {
+  "id": "replay-34",
+  "format": "replay",
+  "title": "The Toe-Tap",
+  "kicker": "SUPER BOWL XLIII · FEB 1, 2009",
+  "sport": "nfl",
+  "field": "football",
+  "direction": 1,
+  "headline": "DOWN 3. 0:42 LEFT.\n*TOES DOWN. CHAMPIONS.*",
+  "hook": "Rebuilt in 3D from the play-by-play (positions approximate). Steelers down 23–20 in Super Bowl XLIII, second and goal at the Arizona 6, 42 seconds left.",
+  "teams": {
+   "a": {
+    "abbr": "PIT",
+    "color": "#101820",
+    "trim": "#ffb612"
+   },
+   "b": {
+    "abbr": "ARI",
+    "color": "#97233f",
+    "trim": "#ffffff"
+   }
+  },
+  "endzones": {
+   "left": "#c9d3d8",
+   "right": "#c9d3d8"
+  },
+  "bug": {
+   "a": 20,
+   "b": 23,
+   "clock": "4TH 0:42"
+  },
+  "play": {
+   "actors": [
+    {
+     "name": "ben",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       89.0,
+       23.59
+      ],
+      [
+       0.5,
+       88.5,
+       23.59
+      ],
+      [
+       1.4,
+       87.5,
+       22.09
+      ],
+      [
+       2.3,
+       87.8,
+       20.59
+      ],
+      [
+       4.0,
+       88.0,
+       20.39
+      ]
+     ]
+    },
+    {
+     "name": "holmes",
+     "team": "a",
+     "role": "carrier",
+     "keys": [
+      [
+       0,
+       93.6,
+       12.0
+      ],
+      [
+       0.4,
+       93.6,
+       12.0
+      ],
+      [
+       1.2,
+       101.0,
+       9.5
+      ],
+      [
+       2.0,
+       105.5,
+       5.5
+      ],
+      [
+       2.8,
+       107.8,
+       2.6
+      ],
+      [
+       3.2,
+       108.4,
+       1.6
+      ],
+      [
+       3.5,
+       108.7,
+       1.3
+      ],
+      [
+       4.0,
+       108.6,
+       1.6
+      ]
+     ]
+    },
+    {
+     "name": "o0",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       93.6,
+       19.189999999999998
+      ],
+      [
+       0.4,
+       93.6,
+       19.189999999999998
+      ],
+      [
+       4.0,
+       92.6,
+       19.189999999999998
+      ]
+     ]
+    },
+    {
+     "name": "o1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       93.6,
+       21.39
+      ],
+      [
+       0.4,
+       93.6,
+       21.39
+      ],
+      [
+       4.0,
+       92.6,
+       21.39
+      ]
+     ]
+    },
+    {
+     "name": "o2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       93.6,
+       23.59
+      ],
+      [
+       0.4,
+       93.6,
+       23.59
+      ],
+      [
+       4.0,
+       92.6,
+       23.59
+      ]
+     ]
+    },
+    {
+     "name": "o3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       93.6,
+       25.79
+      ],
+      [
+       0.4,
+       93.6,
+       25.79
+      ],
+      [
+       4.0,
+       92.6,
+       25.79
+      ]
+     ]
+    },
+    {
+     "name": "o4",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       93.6,
+       27.990000000000002
+      ],
+      [
+       0.4,
+       93.6,
+       27.990000000000002
+      ],
+      [
+       4.0,
+       92.6,
+       27.990000000000002
+      ]
+     ]
+    },
+    {
+     "name": "rb",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       89.0,
+       25.59
+      ],
+      [
+       0.6,
+       90.0,
+       27.09
+      ],
+      [
+       4.0,
+       90.5,
+       27.59
+      ]
+     ]
+    },
+    {
+     "name": "w2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       93.6,
+       44.0
+      ],
+      [
+       0.4,
+       93.6,
+       44.0
+      ],
+      [
+       2.0,
+       104.0,
+       40.0
+      ],
+      [
+       4.0,
+       106.0,
+       36.0
+      ]
+     ]
+    },
+    {
+     "name": "w3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       93.0,
+       38.0
+      ],
+      [
+       0.4,
+       93.0,
+       38.0
+      ],
+      [
+       2.0,
+       103.0,
+       33.0
+      ],
+      [
+       4.0,
+       104.5,
+       30.0
+      ]
+     ]
+    },
+    {
+     "name": "te",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       93.4,
+       16.990000000000002
+      ],
+      [
+       0.4,
+       93.4,
+       16.990000000000002
+      ],
+      [
+       2.0,
+       102.5,
+       17.59
+      ],
+      [
+       4.0,
+       103.5,
+       18.59
+      ]
+     ]
+    },
+    {
+     "name": "d0",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       94.8,
+       20.29
+      ],
+      [
+       0.4,
+       94.8,
+       20.29
+      ],
+      [
+       4.0,
+       93.2,
+       20.29
+      ]
+     ]
+    },
+    {
+     "name": "d1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       94.8,
+       22.49
+      ],
+      [
+       0.4,
+       94.8,
+       22.49
+      ],
+      [
+       4.0,
+       93.2,
+       22.49
+      ]
+     ]
+    },
+    {
+     "name": "d2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       94.8,
+       24.69
+      ],
+      [
+       0.4,
+       94.8,
+       24.69
+      ],
+      [
+       4.0,
+       93.2,
+       24.69
+      ]
+     ]
+    },
+    {
+     "name": "d3",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       94.8,
+       26.89
+      ],
+      [
+       0.4,
+       94.8,
+       26.89
+      ],
+      [
+       4.0,
+       93.2,
+       26.89
+      ]
+     ]
+    },
+    {
+     "name": "cb1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       97.0,
+       11.0
+      ],
+      [
+       0.4,
+       97.0,
+       11.0
+      ],
+      [
+       1.4,
+       102.5,
+       8.0
+      ],
+      [
+       2.4,
+       106.0,
+       4.0
+      ],
+      [
+       3.2,
+       107.6,
+       2.6
+      ],
+      [
+       3.5,
+       107.9,
+       2.5
+      ],
+      [
+       4.0,
+       107.7,
+       2.8
+      ]
+     ]
+    },
+    {
+     "name": "s1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       104.0,
+       18.0
+      ],
+      [
+       0.4,
+       104.0,
+       18.0
+      ],
+      [
+       1.6,
+       106.0,
+       10.0
+      ],
+      [
+       2.6,
+       107.4,
+       5.0
+      ],
+      [
+       3.3,
+       107.5,
+       3.2
+      ],
+      [
+       4.0,
+       107.4,
+       3.4
+      ]
+     ]
+    },
+    {
+     "name": "lb1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       99.0,
+       18.59
+      ],
+      [
+       0.5,
+       99.0,
+       18.59
+      ],
+      [
+       1.6,
+       104.0,
+       10.0
+      ],
+      [
+       2.6,
+       106.2,
+       5.2
+      ],
+      [
+       3.3,
+       106.6,
+       3.4
+      ],
+      [
+       4.0,
+       106.5,
+       3.5
+      ]
+     ]
+    },
+    {
+     "name": "cb2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       96.0,
+       43.0
+      ],
+      [
+       0.4,
+       96.0,
+       43.0
+      ],
+      [
+       2.0,
+       104.5,
+       39.0
+      ],
+      [
+       4.0,
+       106.0,
+       35.5
+      ]
+     ]
+    },
+    {
+     "name": "lb2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       98.5,
+       26.59
+      ],
+      [
+       0.5,
+       98.5,
+       26.59
+      ],
+      [
+       2.0,
+       101.0,
+       28.59
+      ],
+      [
+       4.0,
+       101.5,
+       28.59
+      ]
+     ]
+    },
+    {
+     "name": "s2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       105.0,
+       33.0
+      ],
+      [
+       0.4,
+       105.0,
+       33.0
+      ],
+      [
+       2.0,
+       106.0,
+       32.0
+      ],
+      [
+       4.0,
+       105.8,
+       31.0
+      ]
+     ]
+    },
+    {
+     "name": "lb3",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       98.5,
+       31.59
+      ],
+      [
+       0.5,
+       98.5,
+       31.59
+      ],
+      [
+       2.0,
+       102.0,
+       32.59
+      ],
+      [
+       4.0,
+       102.5,
+       31.59
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     0,
+     94.0,
+     23.59,
+     0.3
+    ],
+    [
+     0.3,
+     89.0,
+     23.59,
+     1.2
+    ],
+    [
+     0.3,
+     "held",
+     "ben"
+    ],
+    [
+     2.3,
+     87.8,
+     20.59,
+     2.0,
+     6.5
+    ],
+    [
+     3.35,
+     108.7,
+     1.35,
+     2.4
+    ],
+    [
+     3.35,
+     "held",
+     "holmes"
+    ]
+   ],
+   "trail": {
+    "actor": "holmes",
+    "from": 0.3,
+    "color": "#ffb612"
+   },
+   "marks": [
+    {
+     "x": 94.0,
+     "color": "#ffb612",
+     "from": 0
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "Forty-two seconds left in the Super Bowl. Down three, at the six.",
+    "cap": "*42 seconds* left in the *Super Bowl.* Down *3,* at the *6.*",
+    "play": [
+     0,
+     0
+    ],
+    "camfix": [
+     [
+      84,
+      36,
+      17
+     ],
+     [
+      104,
+      12,
+      0
+     ],
+     30
+    ]
+   },
+   {
+    "say": "The quarterback throws to the back corner, over three defenders.",
+    "cap": "The QB throws to the *back corner,* over *three defenders.*",
+    "play": [
+     0,
+     2.75
+    ],
+    "cam": "broadcast",
+    "focus": "holmes",
+    "ease": true
+   },
+   {
+    "say": "Santonio Holmes gets both toes down. Touchdown.",
+    "cap": "*Santonio Holmes* gets both *toes down.* *TOUCHDOWN.*",
+    "play": [
+     2.75,
+     3.8
+    ],
+    "camfix": [
+     [
+      102,
+      12,
+      5.5
+     ],
+     [
+      108.3,
+      1.8,
+      0.8
+     ],
+     32
+    ],
+    "crowd": true,
+    "strict": true
+   },
+   {
+    "say": "Steelers win twenty-seven to twenty-three.",
+    "cap": "Steelers win *27–23.*",
+    "play": [
+     3.8,
+     3.8
+    ],
+    "cam": "wide",
+    "bug": {
+     "a": 27,
+     "clock": "FINAL"
+    },
+    "stamp": "TOUCHDOWN"
+   }
+  ],
+  "ask_short": "TOE-TAP OR HELMET CATCH?",
+  "ask": "Best Super Bowl catch: Holmes's toe-tap or the Helmet Catch? 👍 Toe-tap, 👎 Helmet Catch. Comment 👇",
+  "who": "a Cardinals fan",
+  "send": "Send this to a Cardinals fan.",
+  "sources": [
+   "https://static.www.nfl.com/image/upload/v1677631650/gamecenter/10012009-0201-005b-8ea3-b4ab4e2b8bea.pdf",
+   "https://www.mprnews.org/story/2009/02/01/super-bowl-steelers-rally-to-beat-cardinals-27-23",
+   "https://sports.yahoo.com/50-most-memorable-super-bowl-moments--no--5--santonio-holmes--corner-td-154449900.html",
+   "https://www.espn.com/blog/pittsburgh-steelers/post/_/id/30055/steelers-perfect-catch-turns-10-when-santonio-holmes-won-a-super-bowl"
+  ]
+ },
+ {
+  "id": "replay-35",
+  "format": "replay",
+  "title": "The Sea of Hands",
+  "kicker": "AFC DIVISIONAL · DEC 21, 1974",
+  "sport": "nfl",
+  "field": "football",
+  "direction": 1,
+  "headline": "TWO-TIME CHAMPS. UP 5.\n*THEN A SEA OF HANDS.*",
+  "hook": "Rebuilt in 3D from the play-by-play (positions approximate). The two-time champion Dolphins lead the Raiders 26–21, under a minute left, Oakland first and goal at the Miami 8.",
+  "teams": {
+   "a": {
+    "abbr": "OAK",
+    "color": "#101820",
+    "trim": "#a5acaf"
+   },
+   "b": {
+    "abbr": "MIA",
+    "color": "#008e97",
+    "trim": "#fc4c02"
+   }
+  },
+  "endzones": {
+   "left": "#c9d3d8",
+   "right": "#c9d3d8"
+  },
+  "bug": {
+   "a": 21,
+   "b": 26,
+   "clock": "4TH QTR"
+  },
+  "play": {
+   "actors": [
+    {
+     "name": "stabler",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       91.0,
+       26.65
+      ],
+      [
+       0.3,
+       91.0,
+       26.65
+      ],
+      [
+       1.8,
+       85.2,
+       26.65
+      ],
+      [
+       2.4,
+       84.8,
+       28.15
+      ],
+      [
+       3.2,
+       84.6,
+       30.25
+      ],
+      [
+       3.5,
+       84.7,
+       30.549999999999997
+      ],
+      [
+       4.2,
+       85.2,
+       30.65
+      ],
+      [
+       5.6,
+       85.2,
+       30.65
+      ]
+     ]
+    },
+    {
+     "name": "denherder",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       92.8,
+       21.15
+      ],
+      [
+       0.4,
+       92.8,
+       21.15
+      ],
+      [
+       1.6,
+       88.5,
+       22.15
+      ],
+      [
+       2.6,
+       86.0,
+       26.65
+      ],
+      [
+       3.2,
+       85.0,
+       29.25
+      ],
+      [
+       3.5,
+       84.9,
+       29.95
+      ],
+      [
+       5.6,
+       85.1,
+       30.15
+      ]
+     ]
+    },
+    {
+     "name": "davis",
+     "team": "a",
+     "role": "carrier",
+     "keys": [
+      [
+       0,
+       86.0,
+       26.65
+      ],
+      [
+       0.4,
+       86.0,
+       26.65
+      ],
+      [
+       1.2,
+       88.5,
+       29.65
+      ],
+      [
+       2.2,
+       93.0,
+       31.65
+      ],
+      [
+       3.2,
+       98.5,
+       32.25
+      ],
+      [
+       4.2,
+       101.6,
+       32.55
+      ],
+      [
+       4.6,
+       102.2,
+       32.55
+      ],
+      [
+       5.6,
+       102.6,
+       32.65
+      ]
+     ]
+    },
+    {
+     "name": "babb",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       98.0,
+       28.65
+      ],
+      [
+       0.4,
+       98.0,
+       28.65
+      ],
+      [
+       2.2,
+       100.0,
+       30.65
+      ],
+      [
+       3.6,
+       101.4,
+       32.05
+      ],
+      [
+       4.6,
+       102.0,
+       33.25
+      ],
+      [
+       5.6,
+       102.2,
+       33.449999999999996
+      ]
+     ]
+    },
+    {
+     "name": "kolen",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       96.5,
+       28.65
+      ],
+      [
+       0.4,
+       96.5,
+       28.65
+      ],
+      [
+       2.2,
+       98.0,
+       31.15
+      ],
+      [
+       3.6,
+       101.0,
+       32.25
+      ],
+      [
+       4.6,
+       101.6,
+       31.849999999999998
+      ],
+      [
+       5.6,
+       101.8,
+       31.65
+      ]
+     ]
+    },
+    {
+     "name": "d3",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       97.0,
+       35.65
+      ],
+      [
+       0.4,
+       97.0,
+       35.65
+      ],
+      [
+       2.2,
+       99.0,
+       35.15
+      ],
+      [
+       3.6,
+       102.0,
+       33.85
+      ],
+      [
+       4.6,
+       102.8,
+       33.05
+      ],
+      [
+       5.6,
+       103.0,
+       32.85
+      ]
+     ]
+    },
+    {
+     "name": "o0",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       91.6,
+       22.25
+      ],
+      [
+       0.4,
+       91.6,
+       22.25
+      ],
+      [
+       5.6,
+       89.8,
+       22.25
+      ]
+     ]
+    },
+    {
+     "name": "o1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       91.6,
+       24.45
+      ],
+      [
+       0.4,
+       91.6,
+       24.45
+      ],
+      [
+       5.6,
+       89.8,
+       24.45
+      ]
+     ]
+    },
+    {
+     "name": "o2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       91.6,
+       26.65
+      ],
+      [
+       0.4,
+       91.6,
+       26.65
+      ],
+      [
+       5.6,
+       89.8,
+       26.65
+      ]
+     ]
+    },
+    {
+     "name": "o3",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       91.6,
+       28.849999999999998
+      ],
+      [
+       0.4,
+       91.6,
+       28.849999999999998
+      ],
+      [
+       5.6,
+       89.8,
+       28.849999999999998
+      ]
+     ]
+    },
+    {
+     "name": "o4",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       91.6,
+       31.049999999999997
+      ],
+      [
+       0.4,
+       91.6,
+       31.049999999999997
+      ],
+      [
+       5.6,
+       89.8,
+       31.049999999999997
+      ]
+     ]
+    },
+    {
+     "name": "dl0",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       92.8,
+       25.049999999999997
+      ],
+      [
+       0.4,
+       92.8,
+       25.049999999999997
+      ],
+      [
+       5.6,
+       90.4,
+       25.049999999999997
+      ]
+     ]
+    },
+    {
+     "name": "dl1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       92.8,
+       28.25
+      ],
+      [
+       0.4,
+       92.8,
+       28.25
+      ],
+      [
+       5.6,
+       90.4,
+       28.25
+      ]
+     ]
+    },
+    {
+     "name": "dl2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       92.8,
+       31.45
+      ],
+      [
+       0.4,
+       92.8,
+       31.45
+      ],
+      [
+       5.6,
+       90.4,
+       31.45
+      ]
+     ]
+    },
+    {
+     "name": "wr1",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       91.6,
+       8.0
+      ],
+      [
+       0.4,
+       91.6,
+       8.0
+      ],
+      [
+       2.4,
+       103.0,
+       10.0
+      ],
+      [
+       5.6,
+       106.0,
+       14.0
+      ]
+     ]
+    },
+    {
+     "name": "cb1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       95.0,
+       8.5
+      ],
+      [
+       0.4,
+       95.0,
+       8.5
+      ],
+      [
+       2.4,
+       104.0,
+       10.5
+      ],
+      [
+       5.6,
+       106.5,
+       14.5
+      ]
+     ]
+    },
+    {
+     "name": "s1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       104.0,
+       16.0
+      ],
+      [
+       0.4,
+       104.0,
+       16.0
+      ],
+      [
+       2.4,
+       105.0,
+       12.0
+      ],
+      [
+       5.6,
+       106.0,
+       15.5
+      ]
+     ]
+    },
+    {
+     "name": "te",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       91.4,
+       20.049999999999997
+      ],
+      [
+       0.4,
+       91.4,
+       20.049999999999997
+      ],
+      [
+       2.4,
+       101.0,
+       18.65
+      ],
+      [
+       5.6,
+       103.0,
+       18.65
+      ]
+     ]
+    },
+    {
+     "name": "lb1",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       96.5,
+       21.65
+      ],
+      [
+       0.4,
+       96.5,
+       21.65
+      ],
+      [
+       2.4,
+       100.0,
+       19.65
+      ],
+      [
+       5.6,
+       102.0,
+       19.15
+      ]
+     ]
+    },
+    {
+     "name": "wr2",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       91.6,
+       45.0
+      ],
+      [
+       0.4,
+       91.6,
+       45.0
+      ],
+      [
+       2.4,
+       102.0,
+       43.0
+      ],
+      [
+       5.6,
+       105.0,
+       40.0
+      ]
+     ]
+    },
+    {
+     "name": "cb2",
+     "team": "b",
+     "keys": [
+      [
+       0,
+       95.0,
+       44.5
+      ],
+      [
+       0.4,
+       95.0,
+       44.5
+      ],
+      [
+       2.4,
+       103.0,
+       42.5
+      ],
+      [
+       5.6,
+       105.5,
+       39.5
+      ]
+     ]
+    },
+    {
+     "name": "fb",
+     "team": "a",
+     "keys": [
+      [
+       0,
+       88.0,
+       25.15
+      ],
+      [
+       0.5,
+       88.0,
+       25.15
+      ],
+      [
+       1.4,
+       89.5,
+       22.65
+      ],
+      [
+       5.6,
+       89.0,
+       22.15
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     0,
+     92.0,
+     26.65,
+     0.3
+    ],
+    [
+     0.2,
+     91.0,
+     26.65,
+     1.1
+    ],
+    [
+     0.2,
+     "held",
+     "stabler"
+    ],
+    [
+     3.45,
+     84.7,
+     30.549999999999997,
+     1.3,
+     6.5
+    ],
+    [
+     4.6,
+     102.2,
+     32.55,
+     1.9
+    ],
+    [
+     4.6,
+     "held",
+     "davis"
+    ]
+   ],
+   "trail": {
+    "actor": "davis",
+    "from": 0.3,
+    "color": "#a5acaf"
+   },
+   "marks": [
+    {
+     "x": 92.0,
+     "color": "#a5acaf",
+     "from": 0
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "The two-time champion Dolphins lead by five, with under a minute left.",
+    "cap": "The *two-time champion* Dolphins lead by *5,* under a *minute* left.",
+    "play": [
+     0,
+     0
+    ],
+    "camfix": [
+     [
+      74,
+      40,
+      16
+     ],
+     [
+      96,
+      24,
+      0
+     ],
+     30
+    ]
+   },
+   {
+    "say": "The Raiders have first and goal at the Miami eight.",
+    "cap": "The Raiders have *1st and goal* at the *Miami 8.*",
+    "play": [
+     0,
+     0.3
+    ],
+    "cam": "broadcast",
+    "focus": [
+     92,
+     26.65
+    ]
+   },
+   {
+    "say": "Ken Stabler is grabbed by the legs, and throws as he falls.",
+    "cap": "*Ken Stabler* is grabbed by the legs, and *throws as he falls.*",
+    "play": [
+     0.3,
+     3.45
+    ],
+    "cam": "broadcast",
+    "focus": "stabler",
+    "ease": true,
+    "strict": true
+   },
+   {
+    "say": "Clarence Davis catches it in a crowd of three Dolphins.",
+    "cap": "*Clarence Davis* catches it in a crowd of *three Dolphins.*",
+    "play": [
+     3.45,
+     4.8
+    ],
+    "camfix": [
+     [
+      90,
+      50,
+      10
+     ],
+     [
+      102,
+      31,
+      0.8
+     ],
+     34
+    ],
+    "strict": true
+   },
+   {
+    "say": "Touchdown. The Raiders win twenty-eight to twenty-six.",
+    "cap": "*TOUCHDOWN.* The Raiders win *28–26.*",
+    "play": [
+     4.8,
+     5.6
+    ],
+    "camfix": [
+     [
+      90,
+      50,
+      10
+     ],
+     [
+      101,
+      31,
+      4.5
+     ],
+     34
+    ],
+    "stamp": "TOUCHDOWN",
+    "bug": {
+     "a": 28,
+     "clock": "FINAL"
+    },
+    "crowd": true
+   },
+   {
+    "say": "The two-time champions are out.",
+    "cap": "The *two-time champions* are *out.*",
+    "play": [
+     5.6,
+     5.6
+    ],
+    "cam": "wide",
+    "strict": true
+   }
+  ],
+  "ask_short": "SEA OF HANDS OR IMMACULATE RECEPTION?",
+  "ask": "Wilder playoff ending: the Sea of Hands or the Immaculate Reception? 👍 Sea of Hands, 👎 Immaculate. Comment 👇",
+  "who": "a Dolphins fan",
+  "send": "Send this to a Dolphins fan.",
+  "sources": [
+   "https://raiders.com/news/sea-of-hands-game-50th-anniversary-raiders-vs-miami-dolphins-john-madden-clarence-davis-ken-stabler",
+   "https://raiders.com/news/the-sea-of-hands-game-987019",
+   "https://www.ultimate70s.com/nflbox/19741221/MIA/N",
+   "https://profootballarchives.com/nflboxscores1/1974nfl183.html",
+   "https://www.cbssports.com/nfl/news/nfl-week-3-throwback-john-maddens-raiders-end-the-70s-dolphins-dynasty-in-legendary-sea-of-hands-game",
+   "https://www.si.com/nfl/raiders/onsi/the-black-hole-plus/las-vegas-raiders-miami-dolphins-daryle-lamonica-derek-carr-davante-adams-don-shula"
+  ]
  }
 ]
