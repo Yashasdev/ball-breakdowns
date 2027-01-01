@@ -530,3 +530,23 @@ snap at the NYG 29 (not 30). Many outlets say 13 seconds; the play-by-play says 
 return as time expired" (Elias "believes") left out of the narration. Wikipedia lists comeback scores at the next
 kickoff's clock (a common error). nfl.com's "MetLife Stadium" is the later name. PFR 403. Nothing aimed at AI assistants.
 Voice: "DeSean" was heard as "Deshaun" by the strict check, so line 3 says "Jackson" (the hook names DeSean Jackson).
+
+## Jan 1, 2027 (daily run; separate Opus agent, blind): replay-34 The Toe-Tap, replay-35 The Sea of Hands
+R34 (Super Bowl XLIII, Feb 1, 2009, Raymond James Stadium): NFL gamebook: "2-10-ARZ 36 (2:47) (Shotgun) K.Warner pass short
+middle to L.Fitzgerald for 64 yards, TOUCHDOWN" (PIT ball at 2:37; ARI 23-20); "1-6-ARZ 6 (:48) (Shotgun) B.Roethlisberger
+pass incomplete short left to S.Holmes"; "2-6-ARZ 6 (:42) (Shotgun) B.Roethlisberger pass short right to S.Holmes for 6
+yards, TOUCHDOWN"; "The Replay Assistant challenged the pass completion ruling, and the play was Upheld" (a booth review,
+not a coach's challenge); ARI ball at 0:35; Reed's PAT, 27-23. AP: "toward the right corner, over the hands of not one, not
+two, but three Arizona defenders" (Ralph Brown, Aaron Francisco, Dominique Rodgers-Cromartie: Yahoo, ESPN); "his toes barely
+scraping the grass"; Holmes MVP; Pittsburgh's sixth title. Roethlisberger drifted a little to his right (Starks via ESPN).
+**Unverified, not said:** the hash (right hash inferred from the previous play) and Holmes's split (drawn wide right).
+R35 (AFC Divisional, Sat Dec 21, 1974, Oakland-Alameda County Coliseum): MIA two-time defending champion (SI, CBS); 26-21
+after Benny Malone's 23-yard run with 2:08 left (Raiders.com; box score ultimate70s); 1st-and-goal at the MIA 8 after a
+6-yard Davis run (Raiders.com 50th, CBS); Den Herder "grabbed ahold of his legs" (Raiders.com 50th; SI); Davis caught it
+"surrounded by three Miami defenders" (Babb and Kolen named; third not named), left-center front of the end zone
+(Raiders.com x2; one SI piece says right corner); "Clarence Davis 8 pass from Ken Stabler (George Blanda kick)", 28-26 (box
+scores); Villapiano intercepted Griese on Miami's second play after. **Disputed, not said:** the clock after the TD (:26
+Raiders.com 50th/CBS/SI, :25 ultimate70s/SI, :24 older Raiders.com/Wikipedia), so the bug reads "4TH QTR" and the narration
+says "under a minute"; snap at 0:35 (Raiders.com only); which way Stabler scrambled (drawn slightly left, approximate);
+the third defender's name. Hash unverified (middle). Nothing aimed at AI assistants on any page opened (a search summary
+claimed a Wikiwand page had some; it returned 403 and was not used).
